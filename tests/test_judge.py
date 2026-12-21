@@ -16,14 +16,14 @@ class FakeModel:
     """질문 종류를 스키마로 알아보고 정한 답을 준다. 회차마다 다른 답도 줄 수 있다."""
 
     def __init__(self, covered=None, wrong=None, caveat=False):
-        self.covered, self.wrong, self.caveat, self.runs = covered or {}, wrong or {}, caveat, []
+        self.covered, self.wrong, self.caveat, self.runs, self.kind = covered or {}, wrong or {}, caveat, [], "product"
 
     def __call__(self, prompt, schema, run=0, check=None):
         props = schema["properties"]
         if "slots" in props:
             quotes = ["전선이 바닥에 뒤엉켜 걸린다", "집게로 고정한다", "가격은 21,000원이다", "두께 5cm가 넘는 상판에는 달 수 없다"]
             slots = [{"number": n, "in_source": True, "answer": q, "quote": q} for n, q in enumerate(quotes, 1)]
-            return {"kind": "product", "slots": slots, "caveats": [{"text": "두꺼운 상판 제한", "quote": quotes[3]}] if self.caveat else []}
+            return {"kind": self.kind, "slots": slots, "caveats": [{"text": "두꺼운 상판 제한", "quote": quotes[3]}] if self.caveat else []}
         ids = props["answers"]["items"]["properties"]["id"]["enum"]
         if ids[0].startswith("S"):
             return {"answers": [{"id": i, "needed": False, "scene": 0, "script_quote": "", "advice": ""} for i in ids]}
@@ -69,6 +69,17 @@ class JudgeTest(unittest.TestCase):
         gone = {**MISSING, "misleads": True}
         result = run(FakeModel(covered={"C1": gone, "N4": MISSING, "N1": MISSING}, caveat=True))
         self.assertEqual([i["id"] for i in result["issues"]], ["F4", "F8"])
+
+    def test_news_needs_why_or_effect_not_both(self):
+        def news(**covered):
+            model = FakeModel(covered=covered)
+            model.kind = "news"
+            return run(model, kind="news")["verdict"]
+        self.assertEqual(news(N3=MISSING), "pass")
+        self.assertEqual(news(N4=MISSING), "pass")
+        self.assertEqual(news(N3=MISSING, N4=MISSING), "fix")
+        self.assertEqual(news(N1=MISSING), "fix")
+        self.assertEqual(run(FakeModel(covered={"N3": MISSING}))["verdict"], "fix")
 
     def test_made_up_quote_is_dropped(self):
         self.assertEqual(run(FakeModel(wrong={"F1": MADE_UP}))["verdict"], "fix")

@@ -1,9 +1,10 @@
 """판정기 결과를 사람 라벨과 견준다.
 
-주요 기능: 조정용은 여러 번 재고, 시험용은 기준을 고정한 뒤 한 번만 잰다.
+주요 기능: 조정용(지난 라벨 20개)은 여러 번 재고, 시험용(새 라벨 10개)은 판정기를 고정한 뒤 한 번만 잰다.
 불리는 곳: python3 -m evals.labels --split dev | --freeze | --split test
-입력: data/labels/round1.json · split.json, data/scripts/. 출력: 표준 출력과 data/evals/labels-<split>.json.
-부작용: 모델 호출. --freeze 는 data/labels/freeze.json 을 쓴다.
+입력: data/labels/round1.json · round2.json · split2.json, data/scripts/.
+출력: 표준 출력과 data/evals/labels-v6-<split>.json. 버전 5 의 결과는 labels-v5-*.json 에 있다(git 태그 judge-v5).
+부작용: 모델 호출. --freeze 는 data/labels/freeze-v6.json 을 쓴다.
 """
 import argparse
 import hashlib
@@ -19,6 +20,7 @@ from judge.core import judge, load
 
 ROOT = Path(__file__).resolve().parents[1]
 FROZEN = ("judge/prompts.py", "judge/core.py", "judge/rules.py", "judge/llm.py")
+FREEZE, OUT = "data/labels/freeze-v6.json", "data/evals/labels-v6-{}.json"
 
 
 def fingerprint() -> str:
@@ -68,7 +70,7 @@ def main() -> int:
     parser.add_argument("--split", choices=["dev", "test"])
     parser.add_argument("--freeze", action="store_true")
     args = parser.parse_args()
-    frozen, out = ROOT / "data/labels/freeze.json", ROOT / f"data/evals/labels-{args.split}.json"
+    frozen = ROOT / FREEZE
     if args.freeze:
         if frozen.exists():
             print("이미 고정했다", file=sys.stderr)
@@ -78,14 +80,21 @@ def main() -> int:
         return 0
     if not args.split:
         parser.error("--split 이나 --freeze 가 필요하다")
+    out = ROOT / OUT.format(args.split)
     if args.split == "test":
-        if not frozen.exists() or read("data/labels/freeze.json")["sha256"] != fingerprint():
+        if not frozen.exists() or read(FREEZE)["sha256"] != fingerprint():
             print("판정기가 고정되지 않았거나 고정한 뒤에 바뀌었다", file=sys.stderr)
             return 2
         if out.exists():
             print(f"시험용은 이미 쟀다. 결과는 {out} 에 있다", file=sys.stderr)
             return 2
-    ids, labels = read("data/labels/split.json")[args.split], read("data/labels/round1.json")
+        ids, labels = read("data/labels/split2.json")["order"], read("data/labels/round2.json")
+        if sorted(ids) != sorted(labels):
+            print("새 라벨이 다 붙지 않았다", file=sys.stderr)
+            return 2
+    else:
+        labels = read("data/labels/round1.json")
+        ids = sorted(labels)
     with ThreadPoolExecutor(4) as pool:
         rows = list(pool.map(run, ids))
     out.parent.mkdir(parents=True, exist_ok=True)

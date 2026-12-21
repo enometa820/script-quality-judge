@@ -142,9 +142,12 @@ def judge(item: dict, ask=ask) -> dict:
         i["state"], i["votes"] = result["value"], result["votes"]
         row = {"scene": None, "script_quote": "", "source_quote": i["quote"], "votes": result["votes"]}
         if i["type"] == "slot" and result["value"] in ("없음", "오해"):
-            blanks.append({"id": "F8", "name": NAMES["F8"], **row, "reason": f"「{i['question']}」의 답이 없다: {i['text']}"})
+            blanks.append({"id": "F8", "name": NAMES["F8"], "item": i["id"], **row, "reason": f"「{i['question']}」의 답이 없다: {i['text']}"})
         elif i["type"] == "caveat" and result["value"] == "오해":
             issues.append({"id": "F4", "name": NAMES["F4"], **row, "reason": f"{i['text']} {result['answer']['reason']}"})
+    # 뉴스는 「왜」(N3)와 「영향」(N4) 가운데 하나만 있으면 된다. 둘 다 요구하면 멀쩡한 뉴스 대본을 막는다.
+    if read["kind"] == "news" and any(i["id"] in ("N3", "N4") and i["state"] == "있음" for i in items):
+        blanks = [b for b in blanks if b["item"] not in ("N3", "N4")]
     # 같은 원문 구절이 빠진 것을 F4 가 이미 지적했으면 F8 로 되풀이하지 않는다.
     told = [rules.squash(i["source_quote"]) for i in issues if i["id"] == "F4"]
     blanks = [b for b in blanks if not any(q in t or t in q for t in told for q in [rules.squash(b["source_quote"])])]
