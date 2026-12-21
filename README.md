@@ -9,6 +9,7 @@
 | 1. 코드와 실행 방법 | 이 문서. 저장소는 https://github.com/enometa820/script-quality-judge , 배포 주소는 https://winlaptop-wsl.tail989cac.ts.net:8443 이다 |
 | 2. 기준 → 판정 방식 → 검증 | [docs/submission.md](docs/submission.md), 설계서 [docs/design.md](docs/design.md) |
 | 3. 결정 기록과 사용 시간 | [docs/decision-log.md](docs/decision-log.md) |
+| 항상 열리는 사본 | https://enometa820.github.io/script-quality-judge/ 예시 53개와 설계서를 본다. 새 대본 판정은 배포 주소에서 한다 |
 | 2 · 3 을 한 장으로 | 배포 주소의 「설계서」 메뉴(`/doc`), 파일은 `docs/doc-page.html` |
 
 ## 결과 예

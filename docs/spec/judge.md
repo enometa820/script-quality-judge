@@ -47,6 +47,7 @@ python3 -m judge data/scripts/s003.json --json     JSON
 `python3 -m web.server` 는 예시 53개의 저장된 결과와 새 대본 판정을 준다.
 
 - 메뉴는 판정 · 기준 · 판정 방식 · 검증이다. 과제 문서의 순서와 같다. 메뉴 끝에 설계서와 GitHub 저장소 링크를 둔다.
+- 정적 사본: `python3 -m tools.static_site <폴더>` 가 화면, 설계서, 예시의 저장된 판정을 파일로 쓴다. GitHub Pages 에 올린다. 사본에서는 「판정하기」를 끄고 서버 주소를 안내한다.
 - `/doc` 은 한 장짜리 설계서다. 기준, 판정 과정, 고른 것과 버린 것, 검증, 뒤집은 결정, 사용 시간과 남은 일을 담는다. 원본은 `docs/doc-page.archify.md` 이고 `archify finalize explainer` 로 `docs/doc-page.html` 을 다시 만든다.
 - 첫 화면은 대표 예시 하나가 판정된 상태다. 대표 예시 8개는 기준마다 걸린 대본과 통과한 대본으로 골랐다(`FEATURED`).
 - 결과는 판정 → 항목별 진단 → 문장별 근거 순서로 보인다. 「재생성 지시문 만들기」는 판정 옆에 둔다.

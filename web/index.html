@@ -228,6 +228,8 @@ $("form").onsubmit=async e=>{
   finally{clearInterval(timer);$("go").disabled=false}
 };
 fetch("api/examples").then(r=>r.json()).then(d=>{examples=d.examples;left(d.left);
+  // 정적 사본(GitHub Pages)에서는 새 대본 판정을 서버 주소로 안내한다. 예시는 그대로 본다.
+  if(d.static){$("go").disabled=true;$("left").textContent="";const a=el("a","판정 서버 열기");a.href=d.live+"/#new";$("msg").replaceChildren("이 주소는 예시와 문서만 보여 줍니다. 새 대본 판정은 서버에서 합니다: ",a)}
   const title=x=>x.source.length>22?x.source.slice(0,22)+"…":x.source,opt=x=>{const o=el("option",`${KIND[x.kind]} · ${title(x)} · ${V[x.result.verdict]}`);o.value=x.id;return o};
   const top=d.featured.map(id=>examples.find(x=>x.id===id)).filter(Boolean),g1=el("optgroup"),g2=el("optgroup");g1.label=`대표 예시 ${top.length}개`;g2.label=`전체 ${examples.length}개`;
   $("pick").append(put(g1,...top.map(opt)),put(g2,...examples.filter(x=>!d.featured.includes(x.id)).map(opt)));route()})
