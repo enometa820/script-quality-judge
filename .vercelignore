@@ -1,0 +1,11 @@
+/out
+/in
+/tests
+/tools
+/evals
+/logs
+/.planning
+/.claude
+/.githooks
+/docs/research
+/docs/grill

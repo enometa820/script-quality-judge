@@ -21,3 +21,5 @@ __pycache__/
 
 # 실행 기록
 logs/
+.vercel
+.env*

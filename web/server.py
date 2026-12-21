@@ -129,7 +129,7 @@ class Quota:
         with self.lock:
             used = self.used()
             if used >= self.total:
-                return "오늘 준비한 판정 횟수를 다 썼습니다. 예시 23개는 계속 볼 수 있습니다"
+                return "오늘 준비한 판정 횟수를 다 썼습니다. 예시 53개는 계속 볼 수 있습니다"
             if self.visitors[visitor] >= self.per_visitor:
                 return f"한 사람이 하루에 {self.per_visitor}번까지 판정할 수 있습니다"
             self.visitors[visitor] += 1

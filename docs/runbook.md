@@ -17,6 +17,19 @@ figure_reason: 명령 목록만 있는 운영 문서
 | 모델 연결 | `~/.config/script-quality-judge/env` 의 `ANTHROPIC_API_KEY` (권한 600) |
 | 한도 | 하루 전체 30번, 한 사람 5번. 횟수는 `~/apps/script-quality-judge/state/usage.json` 에 남는다 |
 
+## Vercel
+
+주소는 https://script-quality-judge.vercel.app 이다. 평가자에게 알리는 판정 주소다.
+
+`api/index.py` 와 `vercel.json` 으로 올린다. 환경 변수 `ANTHROPIC_API_KEY` 가 preview 와 production 에 있다.
+
+```bash
+vercel deploy            # preview. 로그인한 사람만 열린다. 확인은 vercel curl /healthz --deployment <주소>
+vercel --prod            # production
+```
+
+판정 횟수는 함수의 `/tmp` 에 쓴다. 함수가 새로 뜨면 0 으로 돌아가므로 API 키의 월 사용 한도를 Anthropic 콘솔에서 따로 건다.
+
 ## 정적 사본
 
 주소는 https://enometa820.github.io/script-quality-judge/ 이다. 공개 저장소의 `gh-pages` 브랜치에서 나간다. 화면이나 설계서를 바꾸면 다시 만든다.

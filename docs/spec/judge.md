@@ -47,6 +47,7 @@ python3 -m judge data/scripts/s003.json --json     JSON
 `python3 -m web.server` 는 예시 53개의 저장된 결과와 새 대본 판정을 준다.
 
 - 메뉴는 판정 · 기준 · 판정 방식 · 검증이다. 과제 문서의 순서와 같다. 메뉴 끝에 설계서와 GitHub 저장소 링크를 둔다.
+- Vercel: `api/index.py` 가 같은 요청 처리기를 Vercel 함수로 연다. `vercel.json` 이 모든 주소를 이 함수로 넘기고 원래 경로를 `__p` 로 같이 넘긴다. 함수는 60초까지 돈다. 판정 횟수와 오류 기록은 `/tmp` 에 쓰므로 함수가 새로 뜨면 횟수가 0 으로 돌아간다. 고정한 `judge/` 코드는 고치지 않는다.
 - 정적 사본: `python3 -m tools.static_site <폴더>` 가 화면, 설계서, 예시의 저장된 판정을 파일로 쓴다. GitHub Pages 에 올린다. 사본에서는 「판정하기」를 끄고 서버 주소를 안내한다.
 - `/doc` 은 한 장짜리 설계서다. 기준, 판정 과정, 고른 것과 버린 것, 검증, 뒤집은 결정, 사용 시간과 남은 일을 담는다. 원본은 `docs/doc-page.archify.md` 이고 `archify finalize explainer` 로 `docs/doc-page.html` 을 다시 만든다.
 - 첫 화면은 대표 예시 하나가 판정된 상태다. 대표 예시 8개는 기준마다 걸린 대본과 통과한 대본으로 골랐다(`FEATURED`).

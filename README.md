@@ -6,7 +6,7 @@
 
 | 제출물 | 위치 |
 |---|---|
-| 1. 코드와 실행 방법 | 이 문서. 저장소는 https://github.com/enometa820/script-quality-judge , 배포 주소는 https://winlaptop-wsl.tail989cac.ts.net:8443 이다 |
+| 1. 코드와 실행 방법 | 이 문서. 저장소는 https://github.com/enometa820/script-quality-judge , 배포 주소는 https://script-quality-judge.vercel.app 이다 |
 | 2. 기준 → 판정 방식 → 검증 | [docs/submission.md](docs/submission.md), 설계서 [docs/design.md](docs/design.md) |
 | 3. 결정 기록과 사용 시간 | [docs/decision-log.md](docs/decision-log.md) |
 | 항상 열리는 사본 | https://enometa820.github.io/script-quality-judge/ 예시 53개와 설계서를 본다. 새 대본 판정은 배포 주소에서 한다 |
@@ -48,7 +48,7 @@ python3 -m web.server --port 4710           # 웹 화면
 
 두 연결 모두 새 대본을 판정해 봤다. 배포한 서버는 SDK 로 돈다.
 
-배포 주소에서는 설치 없이 예시 53개를 보고 새 대본을 판정할 수 있다. 새 대본 판정은 하루 전체 30번, 한 사람 5번까지다. 개인 노트북에서 도는 서버라 꺼져 있으면 위 명령으로 직접 실행한다. 운영 방법은 [docs/runbook.md](docs/runbook.md)에 있다.
+배포 주소에서는 설치 없이 예시 53개를 보고 새 대본을 판정할 수 있다. 새 대본 판정은 하루 전체 30번, 한 사람 5번까지다. 같은 서버가 개인 노트북(https://winlaptop-wsl.tail989cac.ts.net:8443)에서도 돈다. 이쪽은 꺼져 있을 수 있다. 운영 방법은 [docs/runbook.md](docs/runbook.md)에 있다.
 
 웹 화면의 메뉴는 판정 · 기준 · 판정 방식 · 검증이다. 판정 메뉴에서 예시 53개의 결과를 보고, 새 대본을 넣어 판정하고, 재생성 지시문을 만든다.
 

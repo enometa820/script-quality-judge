@@ -17,7 +17,7 @@ from pathlib import Path
 
 from web.server import DOC, FEATURED, PAGE, load_examples
 
-LIVE = "https://winlaptop-wsl.tail989cac.ts.net:8443"
+LIVE = "https://script-quality-judge.vercel.app"
 
 
 def build(out: Path) -> int:
