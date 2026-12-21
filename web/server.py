@@ -24,6 +24,7 @@ from judge.prompts import BEATS
 
 ROOT = Path(__file__).resolve().parents[1]
 PAGE = Path(__file__).with_name("index.html")
+DOC = ROOT / "docs/doc-page.html"  # archify 로 만든 한 장짜리 설계서. 원본은 docs/doc-page.archify.md
 KST = timezone(timedelta(hours=9))
 FEATURED = ["s003", "s002", "s054", "s050", "s052", "s007", "s046", "s040"]  # 기준마다 걸린 예와 통과 예
 KINDS = {"news", "knowledge", "product", "community", "blog"}
@@ -149,7 +150,7 @@ def make_handler(examples: list[dict], quota: Quota, run=judge_new, slots: int =
     gate, vote_lock = threading.BoundedSemaphore(slots), threading.Lock()
 
     class Handler(BaseHTTPRequestHandler):
-        """GET / 화면, GET /api/examples 예시, POST /api/judge 새 판정, GET /healthz 상태."""
+        """GET / 화면, GET /doc 설계서, GET /api/examples 예시, POST /api/judge 새 판정, GET /healthz 상태."""
 
         timeout = 30
 
@@ -160,7 +161,7 @@ def make_handler(examples: list[dict], quota: Quota, run=judge_new, slots: int =
             for name, text in {
                 "Content-Type": f"{kind}; charset=utf-8", "Content-Length": str(len(body)), "Cache-Control": "no-store",
                 "X-Content-Type-Options": "nosniff", "X-Frame-Options": "DENY", "Referrer-Policy": "no-referrer", "X-Robots-Tag": "noindex",
-                "Content-Security-Policy": "default-src 'none'; style-src 'unsafe-inline' https://cdn.jsdelivr.net; font-src https://cdn.jsdelivr.net; script-src 'unsafe-inline'; connect-src 'self'; base-uri 'none'; form-action 'none'",
+                "Content-Security-Policy": "default-src 'none'; style-src 'unsafe-inline' https://cdn.jsdelivr.net; font-src https://cdn.jsdelivr.net data:; img-src data: blob:; script-src 'unsafe-inline'; connect-src 'self'; base-uri 'none'; form-action 'none'",
             }.items():
                 self.send_header(name, text)
             self.end_headers()
@@ -171,6 +172,8 @@ def make_handler(examples: list[dict], quota: Quota, run=judge_new, slots: int =
             """화면, 예시, 상태를 준다."""
             if self.path == "/":
                 self.reply(200, PAGE.read_bytes(), "text/html")
+            elif self.path == "/doc" and DOC.exists():
+                self.reply(200, DOC.read_bytes(), "text/html")
             elif self.path == "/api/examples":
                 self.reply(200, {"examples": examples, "featured": FEATURED, "left": quota.left()})
             elif self.path == "/healthz":

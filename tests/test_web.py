@@ -83,6 +83,17 @@ class WebTest(unittest.TestCase):
                 post(bad)
         self.assertEqual(json.loads(self.fb.read_text()), {"day": json.loads(self.fb.read_text())["day"], "target": "s003", "agree": True})
 
+    def test_doc_page_is_served(self):
+        """설계서 페이지와 화면이 열리고, 없는 주소는 404 다."""
+        self.start()
+        for path in ("/", "/doc"):
+            with urllib.request.urlopen(self.base + path) as r:
+                self.assertEqual(r.status, 200)
+                self.assertIn("text/html", r.headers["Content-Type"])
+        with self.assertRaises(urllib.error.HTTPError) as e:
+            urllib.request.urlopen(self.base + "/docs")
+        self.assertEqual(e.exception.code, 404)
+
     def test_broken_counter_stops(self):
         self.start()
         self.state.write_text("깨짐")
