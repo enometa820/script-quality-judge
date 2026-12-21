@@ -1,0 +1,48 @@
+{
+ "model": "claude-sonnet-5-5",
+ "run": 0,
+ "answer": {
+  "answers": [
+   {
+    "id": "F1",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "대본의 숫자와 사건(3년 전, 열한 개, 여섯 번째, 고양이 스티커)은 모두 원문에 있고, 새로 덧붙인 구체적 사실이 없다."
+   },
+   {
+    "id": "F2",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "모든 경험은 원문 화자가 직접 겪은 일이고, 대본이 새로 만든 경험은 없다."
+   },
+   {
+    "id": "F3",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "'퇴근하자마자'는 '퇴근하고'를 조금 바꾼 표현일 뿐이고, 추정을 확정으로 바꾸거나 원인을 만들어 낸 곳은 없다."
+   },
+   {
+    "id": "F5",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "첫 장면은 우산을 두고 내린 일을 알릴 뿐이고, 이후 장면이 유실물 센터에서 우산을 찾는 이야기로 자연스럽게 이어진다."
+   },
+   {
+    "id": "F6",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "원문은 1인칭 경험담이고, 대본도 '~어요' 체의 1인칭 목소리로 말하므로 장르와 스타일이 유지됐다."
+   }
+  ]
+ }
+}

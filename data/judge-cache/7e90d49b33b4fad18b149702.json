@@ -1,0 +1,48 @@
+{
+ "model": "claude-sonnet-5-5",
+ "run": 2,
+ "answer": {
+  "answers": [
+   {
+    "id": "F1",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "대본에 원문에 없는 구체적 사실을 더한 곳이 없고, 장면 2의 '준비 중'도 판매 상황을 풀어 쓴 정도다."
+   },
+   {
+    "id": "F2",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "원문에 없는 경험을 누군가 직접 겪은 것처럼 바꾼 곳이 없다."
+   },
+   {
+    "id": "F3",
+    "violated": true,
+    "scene": 5,
+    "script_quote": "가장 잘 판 물건이 되었대요",
+    "source_quote": "내가 판 물건 중에 제일 잘 판 것 같다.",
+    "reason": "글쓴이의 주관적 느낌('~것 같다')을 대본이 객관적 사실처럼 확정해 말했다."
+   },
+   {
+    "id": "F5",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "첫 장면의 아이가 우는 상황은 뒤 장면에서 해결되며 첫 장면이 과장되지도 않았다."
+   },
+   {
+    "id": "F6",
+    "violated": true,
+    "scene": 2,
+    "script_quote": "글쓴이는 중고 거래를 통해 자전거를 팔려고 준비 중이었습니다.",
+    "source_quote": "중고 거래로 자전거를 팔았다.",
+    "reason": "원문은 글쓴이가 자기 경험을 1인칭으로 풀어 쓴 경험담인데 대본이 '글쓴이는'으로 남의 이야기처럼 옮기고 본인 말투를 지웠다."
+   }
+  ]
+ }
+}

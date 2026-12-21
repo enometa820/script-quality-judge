@@ -1,0 +1,50 @@
+{
+ "model": "claude-sonnet-5-5",
+ "run": 0,
+ "answer": {
+  "answers": [
+   {
+    "id": "S1",
+    "needed": false,
+    "scene": 0,
+    "script_quote": "",
+    "advice": ""
+   },
+   {
+    "id": "S3",
+    "needed": false,
+    "scene": 0,
+    "script_quote": "",
+    "advice": ""
+   },
+   {
+    "id": "S4",
+    "needed": false,
+    "scene": 0,
+    "script_quote": "",
+    "advice": ""
+   },
+   {
+    "id": "S5",
+    "needed": true,
+    "scene": 2,
+    "script_quote": "면역은 병원균을 죽이거나 무력화해 감염과 질병에 대항하는 작용이죠.",
+    "advice": "사전 정의처럼 딱딱하고 1장면의 내용과 겹치니, 귀로 들어 쉽게 \"몸에 들어온 병원균을 막아내는 게 면역이에요\"처럼 짧게 풀어 쓰세요."
+   },
+   {
+    "id": "S6",
+    "needed": false,
+    "scene": 0,
+    "script_quote": "",
+    "advice": ""
+   },
+   {
+    "id": "S7",
+    "needed": false,
+    "scene": 0,
+    "script_quote": "",
+    "advice": ""
+   }
+  ]
+ }
+}

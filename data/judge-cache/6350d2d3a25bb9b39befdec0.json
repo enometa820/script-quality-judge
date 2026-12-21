@@ -1,0 +1,36 @@
+{
+ "model": "claude-sonnet-5-5",
+ "run": 0,
+ "answer": {
+  "answers": [
+   {
+    "id": "S1",
+    "needed": false,
+    "scene": 0,
+    "script_quote": "",
+    "advice": ""
+   },
+   {
+    "id": "S3",
+    "needed": false,
+    "scene": 0,
+    "script_quote": "",
+    "advice": ""
+   },
+   {
+    "id": "S4",
+    "needed": false,
+    "scene": 0,
+    "script_quote": "",
+    "advice": ""
+   },
+   {
+    "id": "S5",
+    "needed": true,
+    "scene": 3,
+    "script_quote": "세종대왕이 집현전 학자들에게 발간을 명한 창제원리와 사용법 해설서입니다.",
+    "advice": "긴 수식어가 한 번에 이어져 귀로 듣기 버겁고 앞뒤 말투(~했어요/~죠)와도 어긋나니, \"세종대왕이 집현전 학자들에게 만들게 한, 한글의 창제 원리와 쓰는 법을 풀어 쓴 책이에요.\"처럼 짧게 끊어 말투를 맞추세요."
+   }
+  ]
+ }
+}

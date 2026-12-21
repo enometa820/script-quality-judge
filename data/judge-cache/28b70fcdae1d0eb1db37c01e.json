@@ -1,0 +1,48 @@
+{
+ "model": "claude-sonnet-5-5",
+ "run": 0,
+ "answer": {
+  "answers": [
+   {
+    "id": "F1",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "대본의 무게, 충전 시간, 가격, 브러시, 카펫 안내는 모두 원문에 있는 내용이고 새 사실은 없다."
+   },
+   {
+    "id": "F2",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "써 봤다거나 들었다처럼 누군가 직접 겪은 일로 바꾼 표현이 없고 제조사 안내도 그대로 전한다."
+   },
+   {
+    "id": "F3",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "제조사 안내를 제조사의 안내로 밝혔고 엉킴을 '줄이는' 브러시라는 정도도 원문과 같아서 추정을 확정으로 바꾸거나 일부를 전체로 바꾼 곳이 없다."
+   },
+   {
+    "id": "F5",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "첫 장면이 머리카락 엉킴 문제를 꺼내고 2장면이 엉킴을 줄이는 브러시로 답하므로 뒷받침이 된다."
+   },
+   {
+    "id": "F6",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "원문은 제품 설명글이라 해요체를 써도 위반이 아니고 재난이나 사건 뉴스도 아니다."
+   }
+  ]
+ }
+}

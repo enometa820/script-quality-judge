@@ -1,0 +1,50 @@
+{
+ "model": "claude-sonnet-5-5",
+ "run": 0,
+ "answer": {
+  "answers": [
+   {
+    "id": "S1",
+    "needed": false,
+    "scene": 0,
+    "script_quote": "",
+    "advice": ""
+   },
+   {
+    "id": "S3",
+    "needed": true,
+    "scene": 3,
+    "script_quote": "서울 명동과 부산 광안리 등 17곳이 중점관리지역으로 정해졌죠.",
+    "advice": "이 지역에 가는 사람이 무엇을 조심하거나 알아 두면 좋은지 한 마디를 더해 보는 사람과 연결하세요."
+   },
+   {
+    "id": "S4",
+    "needed": false,
+    "scene": 0,
+    "script_quote": "",
+    "advice": ""
+   },
+   {
+    "id": "S5",
+    "needed": true,
+    "scene": 4,
+    "script_quote": "인파밀집 정도와 위험도에 따라 구급차 등 소방력을 근접 배치할 계획이에요.",
+    "advice": "귀로 듣기 어려운 '인파밀집', '소방력', '근접 배치'를 '사람이 많이 몰리는 곳 가까이에 구급차와 소방대원을 미리 세워 둘 계획이에요'처럼 풀어 쓰세요."
+   },
+   {
+    "id": "S6",
+    "needed": false,
+    "scene": 0,
+    "script_quote": "",
+    "advice": ""
+   },
+   {
+    "id": "S7",
+    "needed": false,
+    "scene": 0,
+    "script_quote": "",
+    "advice": ""
+   }
+  ]
+ }
+}

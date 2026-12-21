@@ -1,0 +1,36 @@
+{
+ "model": "claude-sonnet-5-5",
+ "run": 1,
+ "answer": {
+  "answers": [
+   {
+    "id": "C2",
+    "covered": false,
+    "quote": "",
+    "misleads": false,
+    "reason": "대본은 낙뢰라는 용어나 번개와 낙뢰의 구분을 전혀 언급하지 않아 오해를 일으킬 말도 없다."
+   },
+   {
+    "id": "C1",
+    "covered": true,
+    "quote": "다만 구름과 지표면 사이 외의 번개는 아직 연구가 많지 않대요.",
+    "misleads": false,
+    "reason": "대본 4번 문장이 다른 종류의 번개는 연구가 적다는 조건을 직접 말한다."
+   },
+   {
+    "id": "N2",
+    "covered": true,
+    "quote": "전하가 늘어 전기장이 대기의 부도체적 특성을 능가하면 방전이 발생합니다.",
+    "misleads": false,
+    "reason": "음으로 대전된 뇌운과 양으로 대전된 지표면 사이의 전기장이 커져 부도체 특성을 넘으면 방전된다는 원인이 대본에 있다."
+   },
+   {
+    "id": "N1",
+    "covered": false,
+    "quote": "",
+    "misleads": false,
+    "reason": "대본은 번개가 방전 현상이라는 정의나 구름과 구름, 구름과 대지 사이에서 일어난다는 설명을 직접 하지 않고 지표면으로 향한다고만 말한다."
+   }
+  ]
+ }
+}

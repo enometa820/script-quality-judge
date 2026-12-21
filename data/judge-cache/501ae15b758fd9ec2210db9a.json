@@ -1,0 +1,48 @@
+{
+ "model": "claude-sonnet-5-5",
+ "run": 0,
+ "answer": {
+  "answers": [
+   {
+    "id": "F1",
+    "violated": true,
+    "scene": 3,
+    "script_quote": "표준 모드로 60분",
+    "source_quote": "표준 모드로 40분",
+    "reason": "원문은 표준 모드 40분인데 대본은 60분이라는 원문에 없는 다른 수치를 말한다."
+   },
+   {
+    "id": "F2",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "대본에 누군가 직접 겪은 경험으로 바꾼 표현이 없다."
+   },
+   {
+    "id": "F3",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "카펫 흡입력 문제는 제조사 안내로 출처를 밝혔고 추정이나 주장을 사실로 바꾼 곳이 없다."
+   },
+   {
+    "id": "F5",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "첫 장면의 머리카락 엉킴 문제는 [2]의 엉킴 줄이는 브러시로 뒷받침되며 과장도 없다."
+   },
+   {
+    "id": "F6",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "제품 글이므로 해요체는 위반이 아니고 목소리 불일치도 없다."
+   }
+  ]
+ }
+}

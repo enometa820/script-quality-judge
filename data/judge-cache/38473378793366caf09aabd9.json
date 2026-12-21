@@ -1,0 +1,36 @@
+{
+ "model": "claude-sonnet-5-5",
+ "run": 0,
+ "answer": {
+  "answers": [
+   {
+    "id": "S1",
+    "needed": false,
+    "scene": 0,
+    "script_quote": "",
+    "advice": ""
+   },
+   {
+    "id": "S3",
+    "needed": false,
+    "scene": 0,
+    "script_quote": "",
+    "advice": ""
+   },
+   {
+    "id": "S4",
+    "needed": true,
+    "scene": 4,
+    "script_quote": "멀티탭 하나와 어댑터 네 개까지 들어가는 이 제품의 가격은 21,000원입니다.",
+    "advice": "가격으로 끝내지 말고, 어디서 살 수 있는지나 지금 무엇을 하면 되는지 한 문장으로 덧붙이세요."
+   },
+   {
+    "id": "S5",
+    "needed": true,
+    "scene": 2,
+    "script_quote": "바닥에 흩어진 전선들은 먼지가 쌓이기 쉽고 이동할 때마다 불편을 줬죠.",
+    "advice": "1장면의 '바닥에 뒤엉킨 전선이 불편하다'를 되풀이하므로, 먼지처럼 새로운 문제만 짧게 남기거나 이 장면을 줄이세요."
+   }
+  ]
+ }
+}

@@ -1,0 +1,48 @@
+{
+ "model": "claude-sonnet-5-5",
+ "run": 0,
+ "answer": {
+  "answers": [
+   {
+    "id": "F1",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "대본의 날짜, 인원, 원인 가능성, 주장, 대피 인원이 모두 원문에 있고 새로 보태진 사실이 없다."
+   },
+   {
+    "id": "F2",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "누군가 직접 겪은 경험으로 바꾼 표현이 없고 모두 원문의 보도와 주장을 전달한 것이다."
+   },
+   {
+    "id": "F3",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "원인은 '가능성'으로, 노조와 회사의 말은 '주장'과 '반박'으로 유지했고 시의 발표도 '밝혔습니다'로 귀속해 확정이나 사실화한 곳이 없다."
+   },
+   {
+    "id": "F5",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "첫 장면의 폭발 사실을 뒤 장면이 원인 조사, 공방, 대피와 공기 검사로 이어 받쳐 주며 첫 장면이 과장되지 않았다."
+   },
+   {
+    "id": "F6",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "사망 사고 뉴스에 맞게 '~습니다' 합쇼체로 담담하게 전했고 농담이나 해요체가 없다."
+   }
+  ]
+ }
+}

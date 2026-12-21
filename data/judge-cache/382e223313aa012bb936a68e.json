@@ -1,0 +1,36 @@
+{
+ "model": "claude-sonnet-5-5",
+ "run": 0,
+ "answer": {
+  "answers": [
+   {
+    "id": "S1",
+    "needed": false,
+    "scene": 0,
+    "script_quote": "",
+    "advice": ""
+   },
+   {
+    "id": "S3",
+    "needed": false,
+    "scene": 0,
+    "script_quote": "",
+    "advice": ""
+   },
+   {
+    "id": "S4",
+    "needed": true,
+    "scene": 4,
+    "script_quote": "주민 300명이 대피했고, 시는 공기 검사에서 유해 물질이 나오지 않았다고 밝혔습니다.",
+    "advice": "마지막에 앞으로 원인 조사가 어떻게 진행되는지나 대피 주민이 언제 돌아올 수 있는지를 한 문장 덧붙여 이야기를 맺으세요."
+   },
+   {
+    "id": "S5",
+    "needed": false,
+    "scene": 0,
+    "script_quote": "",
+    "advice": ""
+   }
+  ]
+ }
+}

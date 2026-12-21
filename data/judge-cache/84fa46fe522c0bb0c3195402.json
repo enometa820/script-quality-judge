@@ -1,0 +1,48 @@
+{
+ "model": "claude-sonnet-5-5",
+ "run": 0,
+ "answer": {
+  "answers": [
+   {
+    "id": "F1",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "대본의 날짜, 10년 만의 개편, 정부24 제한 등은 모두 원문에 있는 사실이고 새로 만든 구체적 사실은 없다."
+   },
+   {
+    "id": "F2",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "누군가 직접 겪은 경험으로 바꾼 표현이 없다."
+   },
+   {
+    "id": "F3",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "추정을 확정으로 바꾸거나 주장을 사실로 바꾼 곳이 확실하게 보이지 않고, 국외여행 허가 안내도 원문의 당부와 뜻이 같다."
+   },
+   {
+    "id": "F5",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "첫 장면의 서비스 공백 주장을 이후 장면이 기간, 이유, 제한 범위로 뒷받침하며 첫 장면이 과장되지도 않았다."
+   },
+   {
+    "id": "F6",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "안내 성격의 글이지만 대본 5장면이 서비스 중단 전에 국외여행 허가를 받아야 한다고 해야 할 일을 말하고 있다."
+   }
+  ]
+ }
+}

@@ -1,0 +1,48 @@
+{
+ "model": "claude-sonnet-5-5",
+ "run": 0,
+ "answer": {
+  "answers": [
+   {
+    "id": "F1",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "대본의 무게, 사용 시간, 가격, 브러시, 카펫 안내는 모두 원문에 있는 내용이고 새로 덧붙인 사실이 없다."
+   },
+   {
+    "id": "F2",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "써 봤다거나 들었다처럼 누군가 직접 겪은 일로 바꾼 표현이 없다."
+   },
+   {
+    "id": "F3",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "카펫 흡입력 저하는 대본도 제조사 안내라고 밝혔고, 나머지도 원문의 수치와 서술을 그대로 옮겼다."
+   },
+   {
+    "id": "F5",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "첫 장면의 머리카락 엉킴 문제를 장면 2의 엉킴 줄이는 브러시가 받아 주며 과장도 없다."
+   },
+   {
+    "id": "F6",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "원문은 제품 설명글이라 해요체를 써도 위반이 아니다."
+   }
+  ]
+ }
+}

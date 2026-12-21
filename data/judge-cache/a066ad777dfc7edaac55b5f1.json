@@ -1,0 +1,50 @@
+{
+ "model": "claude-sonnet-5-5",
+ "run": 0,
+ "answer": {
+  "answers": [
+   {
+    "id": "S1",
+    "needed": false,
+    "scene": 0,
+    "script_quote": "",
+    "advice": ""
+   },
+   {
+    "id": "S3",
+    "needed": false,
+    "scene": 0,
+    "script_quote": "",
+    "advice": ""
+   },
+   {
+    "id": "S4",
+    "needed": false,
+    "scene": 0,
+    "script_quote": "",
+    "advice": ""
+   },
+   {
+    "id": "S5",
+    "needed": true,
+    "scene": 1,
+    "script_quote": "새해 첫날을 맞이한 병역 미필자와 복무자들에게 서비스 공백이 발생할 예정이에요.",
+    "advice": "다른 장면은 '~입니다' 체인데 이 장면만 '~예정이에요'라서 어색하고 문장도 길므로, '병무서비스가 새해를 앞두고 며칠간 멈춥니다.'처럼 문체를 맞춰 짧게 고친다."
+   },
+   {
+    "id": "S6",
+    "needed": false,
+    "scene": 0,
+    "script_quote": "",
+    "advice": ""
+   },
+   {
+    "id": "S7",
+    "needed": false,
+    "scene": 0,
+    "script_quote": "",
+    "advice": ""
+   }
+  ]
+ }
+}

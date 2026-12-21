@@ -1,0 +1,43 @@
+{
+ "model": "claude-sonnet-5-5",
+ "run": 0,
+ "answer": {
+  "answers": [
+   {
+    "id": "N1",
+    "covered": true,
+    "quote": "출근길 지하철에 우산을 두고 내렸어요. 엄마가 3년 전에 사 준 노란 우산인데요.",
+    "misleads": false,
+    "reason": "지하철에 엄마가 사 준 노란 우산을 두고 내린 상황이 분명히 나온다."
+   },
+   {
+    "id": "N2",
+    "covered": true,
+    "quote": "퇴근하자마자 유실물 센터로 갔죠. 그런데 노란 우산이 열한 개나 있는 거예요.",
+    "misleads": false,
+    "reason": "유실물 센터에 가서 노란 우산 열한 개 중 스티커 이야기로 찾은 과정이 대본에 있다."
+   },
+   {
+    "id": "N3",
+    "covered": true,
+    "quote": "여섯 번째 우산에 딱 있더라고요.",
+    "misleads": false,
+    "reason": "고양이 스티커가 여섯 번째 우산에 있었다고 해서 우산을 찾은 결말을 알 수 있다."
+   },
+   {
+    "id": "N4",
+    "covered": true,
+    "quote": "별거 아닌데 괜히 눈물이 났어요.",
+    "misleads": false,
+    "reason": "별것 아닌데도 눈물이 났다는 감정이 그대로 있다."
+   },
+   {
+    "id": "C1",
+    "covered": true,
+    "quote": "엄한텐 잃어버렸었다고 아직 말도 못 꺼냈어요.",
+    "misleads": false,
+    "reason": "엄마에게 아직 말하지 못했다는 미완의 조건이 대본에 들어 있다."
+   }
+  ]
+ }
+}

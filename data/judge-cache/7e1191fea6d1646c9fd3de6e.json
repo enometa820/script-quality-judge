@@ -1,0 +1,48 @@
+{
+ "model": "claude-sonnet-5-5",
+ "run": 1,
+ "answer": {
+  "answers": [
+   {
+    "id": "F6",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "원문은 무겁지 않은 정책 뉴스이고 신청 방법을 안내하는 글도 아니어서 해요체를 써도 위반이 아니다."
+   },
+   {
+    "id": "F5",
+    "violated": true,
+    "scene": 1,
+    "script_quote": "정부가 기초연구 사업의 체계를 대대적으로 개편하며 새로운 연구 트랙을 도입했어요.",
+    "source_quote": "아울러 대학 우수 연구그룹을 육성하고 세계적 연구거점으로의 성장을 지원하는 기존 선도연구센터 사업을 미래연구센터 사업 체계로 개편한다.",
+    "reason": "첫 장면은 기초연구 사업 체계 전체를 대대적으로 개편한다고 크게 말하지만, 뒤 장면과 원문은 선도연구센터 한 사업의 개편과 미래 트랙 신설만 뒷받침한다."
+   },
+   {
+    "id": "F3",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "숫자와 발언 내용은 원문과 맞고 발언자를 다른 사람으로 바꾸지 않았다."
+   },
+   {
+    "id": "F2",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "누군가 직접 겪은 일처럼 꾸민 말이 없다."
+   },
+   {
+    "id": "F1",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "대본의 숫자와 사실은 모두 원문에 있고 새로 보탠 구체적 사실이 없다."
+   }
+  ]
+ }
+}

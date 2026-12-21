@@ -1,0 +1,114 @@
+{
+ "id": "s038",
+ "kind": "news",
+ "style": "안내",
+ "round": 3,
+ "source_text": "가상의 새솔시립도서관이 4월부터 책 배달 서비스를 시작한다. 도서관에 오기 어려운 65세 이상 어르신, 임산부, 장애인이 대상이다. 도서관 누리집이나 전화로 회원 가입을 한 뒤 빌릴 책을 신청하면 집으로 가져다준다. 한 번에 5권까지, 3주 동안 빌릴 수 있다. 반납할 때도 전화하면 직원이 가지러 온다. 이용료는 없다. 다만 배달은 매주 화요일과 금요일에만 하고, 신청은 배달 이틀 전까지 해야 한다. 임산부는 임신 확인서, 장애인은 복지 카드를 처음 한 번 보여 줘야 한다. 도서관은 올해 300명까지 받고 이용이 많으면 내년에 늘릴 계획이다.",
+ "source_license": "직접 지은 가상 사례",
+ "source_url": null,
+ "requested_format": "자동",
+ "start_params": {
+  "auto": {
+   "enabled": true,
+   "checkpoints": [
+    "script",
+    "render"
+   ],
+   "publish_msn": null,
+   "auto_publish": false,
+   "publish_warn": false,
+   "publish_tiktok": null,
+   "publish_youtube": null,
+   "publish_instagram": null
+  },
+  "voice": {
+   "model": "supertonic-3",
+   "speed": 1.1,
+   "steps": null,
+   "voice": "F1",
+   "language": null,
+   "provider": "internal",
+   "voice_id": null,
+   "speed_mode": null,
+   "cut_silence": false,
+   "voice_style": null,
+   "instructions": null,
+   "auto_audio_tags": false,
+   "inter_section_gap_ms": null,
+   "trim_section_silence": false
+  },
+  "watermark": null,
+  "script_llm": null,
+  "target_sec": 60,
+  "title_font": null,
+  "script_mode": "rewrite",
+  "caption_font": null,
+  "script_format": null,
+  "subject_layer": null,
+  "visual_source": "video",
+  "compose_format": "recommend",
+  "hook_intensity": "medium",
+  "verbatim_split": "sentence",
+  "wide_image_fit": "cover",
+  "prompt_override": null,
+  "reading_suggest": false,
+  "template_inputs": null,
+  "captions_enabled": null,
+  "render_preset_id": null,
+  "use_source_media": true,
+  "caption_highlight": null,
+  "reuse_source_media": false,
+  "compose_format_requested": null
+ },
+ "target_sec": 60,
+ "applied_format": "auto",
+ "collected_at": "2026-12-22 04:28:28",
+ "script": {
+  "id": "f9cfe8a2-85db-47ab-840e-e1cc72bb0924",
+  "text_source_id": "eee48d1c-1bec-4924-85dd-3f00fc45b6c2",
+  "status": "draft",
+  "full_text": "도서관에 가기 힘든 분들을 위해 도서관이 직접 집으로 찾아가기로 했어요. 가상의 새솔시립도서관이 4월부터 65세 이상 어르신, 임산부, 장애인을 대상으로 책 배달 서비스를 시작합니다. 한 번에 5권까지 3주 동안 빌릴 수 있고 이용료는 없지만 배달은 매주 화요일과 금요일에만 가능해요. 도서관은 올해 300명까지 신청을 받고 이용이 많으면 내년에 인원을 늘릴 계획입니다.",
+  "sections": [
+   {
+    "role": "hook",
+    "text": "도서관에 가기 힘든 분들을 위해 도서관이 직접 집으로 찾아가기로 했어요.",
+    "estimated_sec": 7.1,
+    "ungrounded_numbers": [],
+    "ungrounded_facts": []
+   },
+   {
+    "role": "point",
+    "text": "가상의 새솔시립도서관이 4월부터 65세 이상 어르신, 임산부, 장애인을 대상으로 책 배달 서비스를 시작합니다.",
+    "estimated_sec": 11.0,
+    "ungrounded_numbers": [],
+    "ungrounded_facts": []
+   },
+   {
+    "role": "stat",
+    "text": "한 번에 5권까지 3주 동안 빌릴 수 있고 이용료는 없지만 배달은 매주 화요일과 금요일에만 가능해요.",
+    "estimated_sec": 10.0,
+    "ungrounded_numbers": [],
+    "ungrounded_facts": []
+   },
+   {
+    "role": "point",
+    "text": "도서관은 올해 300명까지 신청을 받고 이용이 많으면 내년에 인원을 늘릴 계획입니다.",
+    "estimated_sec": 8.2,
+    "ungrounded_numbers": [],
+    "ungrounded_facts": []
+   }
+  ],
+  "estimated_duration_sec": 36.4,
+  "narration_sec": 29.142857142857142,
+  "narration_max_sec": 100.0,
+  "provider": "agent",
+  "error": null,
+  "translation": null,
+  "credit_quote": {
+   "credits": 12,
+   "max_credits": 14,
+   "ai_chars": 159
+  },
+  "start_translate": null
+ }
+}

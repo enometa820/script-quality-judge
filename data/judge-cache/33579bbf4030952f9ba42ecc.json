@@ -1,0 +1,48 @@
+{
+ "model": "claude-sonnet-5-5",
+ "run": 0,
+ "answer": {
+  "answers": [
+   {
+    "id": "F1",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "대본의 모든 사실(5월, 만 12세 이하, 일주일 전·하루 전, 병원 세 곳, 무료, 독감 10월)이 원문에 있고 새 사실이 없다."
+   },
+   {
+    "id": "F2",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "누군가 직접 겪은 경험을 지어낸 구절이 없다."
+   },
+   {
+    "id": "F3",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "조건과 예외가 원문과 같은 범위로 옮겨졌고 추정이나 주장을 확정으로 바꾼 곳이 없다."
+   },
+   {
+    "id": "F5",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "첫 장면의 알림 서비스 소개를 뒤 장면이 신청 대상, 방법, 내용으로 그대로 뒷받침하며 과장도 없다."
+   },
+   {
+    "id": "F6",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "안내 글인데 대본이 누가(자녀를 둔 주민) 무엇을(누리집에서 번호·생년월일 입력) 하면 되는지 말하고 있다."
+   }
+  ]
+ }
+}

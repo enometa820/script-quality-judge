@@ -1,0 +1,64 @@
+{
+ "model": "claude-sonnet-5-5",
+ "run": 1,
+ "answer": {
+  "answers": [
+   {
+    "id": "C4",
+    "covered": false,
+    "quote": "",
+    "misleads": false,
+    "reason": "대본은 가격을 더 내릴 계획에 대해 말하지 않으므로 틀린 결론을 유도하지 않는다."
+   },
+   {
+    "id": "C3",
+    "covered": true,
+    "quote": "그래서 6월부터 꾸러미를 하루 12개로 제한했고",
+    "misleads": false,
+    "reason": "6월부터 하루 12개로 제한했다고 직접 말한다."
+   },
+   {
+    "id": "C2",
+    "covered": true,
+    "quote": "꾸러미를 기다리느라 정가 빵을 덜 산 단골도 일부 있었거든요",
+    "misleads": false,
+    "reason": "일부 단골이 꾸러미를 기다리며 정가 구매를 줄였다고 말한다."
+   },
+   {
+    "id": "C1",
+    "covered": true,
+    "quote": "그런데 매출은 크게 늘지 않았대요.",
+    "misleads": false,
+    "reason": "매출이 크게 늘지 않았다고 직접 말한다."
+   },
+   {
+    "id": "N4",
+    "covered": true,
+    "quote": "석 달 뒤 버리는 빵은 하루 5개로 줄었어요.",
+    "misleads": false,
+    "reason": "폐기량 감소와 단골 영향, 6월부터 12개 제한이 모두 대본에 있다."
+   },
+   {
+    "id": "N3",
+    "covered": true,
+    "quote": "서울의 한 동네 빵집은 하루 평균 23개의 빵을 버리고 있었어요.",
+    "misleads": false,
+    "reason": "하루 23개를 버리던 문제 때문에 꾸러미를 팔기 시작했다는 배경이 드러난다."
+   },
+   {
+    "id": "N2",
+    "covered": true,
+    "quote": "서울의 한 동네 빵집은",
+    "misleads": false,
+    "reason": "서울의 한 동네 빵집과 사장이 주체임을 알 수 있다."
+   },
+   {
+    "id": "N1",
+    "covered": true,
+    "quote": "저녁 7시가 넘으면 남은 빵을 담아 반값인 6,000원에 팔았죠.",
+    "misleads": false,
+    "reason": "7시 이후 남은 빵을 반값 꾸러미로 팔아 폐기가 줄었다는 내용이 있다."
+   }
+  ]
+ }
+}

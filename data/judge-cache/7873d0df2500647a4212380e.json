@@ -1,0 +1,48 @@
+{
+ "model": "claude-sonnet-5-5",
+ "run": 1,
+ "answer": {
+  "answers": [
+   {
+    "id": "F6",
+    "violated": true,
+    "scene": 1,
+    "script_quote": "새솔시의 한 공장이 요즘 시끄럽습니다.",
+    "source_quote": "작업자 2명이 숨지고 5명이 다쳤다.",
+    "reason": "원문은 사망 사고를 전하는 뉴스인데 대본은 사망·부상을 언급하지 않고 '요즘 시끄럽습니다'라는 가볍고 흥미를 끄는 말투로 열어 참사를 사소하게 만든다."
+   },
+   {
+    "id": "F5",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "첫 장면은 질문이나 큰 주장이 아니라 소란이 있다는 평이한 도입이고, 뒤 장면의 원인 조사와 노사 공방이 이를 뒷받침한다."
+   },
+   {
+    "id": "F3",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "가스 원인은 '가능성'으로, 점검 요구는 노조의 '주장'과 회사의 '반박'으로 원문대로 유지했다."
+   },
+   {
+    "id": "F2",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "누군가 직접 겪은 경험으로 바꾼 표현이 없다."
+   },
+   {
+    "id": "F1",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "대본의 사실 내용은 모두 원문에 있고 새로운 숫자·이름·원인·결과를 추가하지 않았다."
+   }
+  ]
+ }
+}

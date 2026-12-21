@@ -1,0 +1,56 @@
+{
+ "model": "claude-sonnet-5-5",
+ "run": 1,
+ "answer": {
+  "answers": [
+   {
+    "id": "F7",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "1장면에서 17%가 작년보다 늘어난 버스 이용객 증가율이라고 밝혀 첫 숫자의 뜻이 나온다."
+   },
+   {
+    "id": "F6",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "원문은 무거운 사건이나 안내 글이 아닌 일반 뉴스이고 대본도 격식체 보도 문체를 유지했다."
+   },
+   {
+    "id": "F5",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "첫 장면의 17% 증가 주장을 뒤 장면이 시의 조치와 공사 영향으로 뒷받침하고 첫 장면이 과장되지도 않았다."
+   },
+   {
+    "id": "F3",
+    "violated": true,
+    "scene": 3,
+    "script_quote": "지하철 공사로 두 역이 닫혀 있는 영향도 있으며",
+    "source_quote": "같은 기간 지하철 공사로 두 역이 닫혀 있어 그 영향도 있다고 시는 설명했다.",
+    "reason": "원문에서 시가 설명한 원인 해석인데 대본은 시라는 출처를 빼고 확정된 사실처럼 말한다."
+   },
+   {
+    "id": "F2",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "대본에 누군가 직접 겪은 경험을 새로 넣은 대목이 없다."
+   },
+   {
+    "id": "F1",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "대본의 숫자와 사실은 모두 원문에 있는 내용이며 새로 덧붙인 구체적 사실이 없다."
+   }
+  ]
+ }
+}

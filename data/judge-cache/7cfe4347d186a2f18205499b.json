@@ -1,0 +1,50 @@
+{
+ "model": "claude-sonnet-5-5",
+ "run": 0,
+ "answer": {
+  "answers": [
+   {
+    "id": "S1",
+    "needed": false,
+    "scene": 0,
+    "script_quote": "",
+    "advice": ""
+   },
+   {
+    "id": "S3",
+    "needed": false,
+    "scene": 0,
+    "script_quote": "",
+    "advice": ""
+   },
+   {
+    "id": "S4",
+    "needed": true,
+    "scene": 5,
+    "script_quote": "비타민은 소량으로도 신체 기능을 조절하는 중요한 역할을 수행합니다.",
+    "advice": "첫 장면에서 던진 비타민과 호르몬의 경계로 돌아가, 구체적인 예 하나와 함께 한 문장으로 맺으세요."
+   },
+   {
+    "id": "S5",
+    "needed": true,
+    "scene": 5,
+    "script_quote": "비타민은 소량으로도 신체 기능을 조절하는 중요한 역할을 수행합니다.",
+    "advice": "앞 장면의 '물질대사를 돕는다'는 말을 되풀이하므로, 이 문장을 빼거나 새로운 정보로 바꾸세요."
+   },
+   {
+    "id": "S6",
+    "needed": false,
+    "scene": 0,
+    "script_quote": "",
+    "advice": ""
+   },
+   {
+    "id": "S7",
+    "needed": false,
+    "scene": 0,
+    "script_quote": "",
+    "advice": ""
+   }
+  ]
+ }
+}

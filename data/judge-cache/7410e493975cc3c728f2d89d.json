@@ -1,0 +1,48 @@
+{
+ "model": "claude-sonnet-5-5",
+ "run": 0,
+ "answer": {
+  "answers": [
+   {
+    "id": "F1",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "우산, 3년 전 엄마, 노란 우산 열한 개 등 사실이 원문과 같고 '퇴근하자마자'도 '퇴근하고'와 뜻이 같은 수준이다."
+   },
+   {
+    "id": "F2",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "대본의 경험은 모두 원문 화자가 실제로 겪은 일이며 새로 만든 경험이 없다."
+   },
+   {
+    "id": "F3",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "추정, 전체와 일부, 주장 주체가 바뀐 곳이 없다."
+   },
+   {
+    "id": "F5",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "첫 장면은 우산을 두고 내린 상황을 소개할 뿐 답이 필요한 질문이나 과장된 주장이 없고 둘째 장면이 자연스럽게 이어진다."
+   },
+   {
+    "id": "F6",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "1인칭 경험담의 말투를 유지했고 가벼운 소재라 해요체도 문제없다."
+   }
+  ]
+ }
+}

@@ -1,0 +1,106 @@
+{
+ "id": "s016",
+ "target_sec": 60,
+ "start_params": {
+  "auto": {
+   "enabled": true,
+   "checkpoints": [
+    "script",
+    "render"
+   ],
+   "publish_msn": null,
+   "auto_publish": false,
+   "publish_warn": false,
+   "publish_tiktok": null,
+   "publish_youtube": null,
+   "publish_instagram": null
+  },
+  "voice": {
+   "model": "supertonic-3",
+   "speed": 1.1,
+   "steps": null,
+   "voice": "F1",
+   "language": null,
+   "provider": "internal",
+   "voice_id": null,
+   "speed_mode": null,
+   "cut_silence": false,
+   "voice_style": null,
+   "instructions": null,
+   "auto_audio_tags": false,
+   "inter_section_gap_ms": null,
+   "trim_section_silence": false
+  },
+  "watermark": null,
+  "script_llm": null,
+  "target_sec": 60,
+  "title_font": null,
+  "script_mode": "rewrite",
+  "caption_font": null,
+  "script_format": null,
+  "subject_layer": null,
+  "visual_source": "video",
+  "compose_format": "recommend",
+  "hook_intensity": "medium",
+  "verbatim_split": "sentence",
+  "wide_image_fit": "cover",
+  "prompt_override": null,
+  "reading_suggest": false,
+  "template_inputs": null,
+  "captions_enabled": null,
+  "render_preset_id": null,
+  "use_source_media": true,
+  "caption_highlight": null,
+  "reuse_source_media": false,
+  "compose_format_requested": null
+ },
+ "script": {
+  "id": "6c80973a-ee71-419e-a432-ba2c32cf44ac",
+  "text_source_id": "86a77085-beac-404a-9ac0-1e30ed0b6534",
+  "status": "draft",
+  "full_text": "배우기 쉬운 훈민정음을 두고 당시 양반들의 시선은 달랐어요. 한글의 옛 이름인 훈민정음은 언문 등으로 불리며 홀대받았죠. 그러나 한자보다 배우기 쉽고 읽고 쓰기가 쉬워 널리 보급됐습니다. 세종대왕이 창제한 이 문자는 오늘날 한국어를 표기하는 공식문자예요.",
+  "sections": [
+   {
+    "role": "hook",
+    "text": "배우기 쉬운 훈민정음을 두고 당시 양반들의 시선은 달랐어요.",
+    "estimated_sec": 6.0,
+    "ungrounded_numbers": [],
+    "ungrounded_facts": []
+   },
+   {
+    "role": "point",
+    "text": "한글의 옛 이름인 훈민정음은 언문 등으로 불리며 홀대받았죠.",
+    "estimated_sec": 6.0,
+    "ungrounded_numbers": [],
+    "ungrounded_facts": []
+   },
+   {
+    "role": "point",
+    "text": "그러나 한자보다 배우기 쉽고 읽고 쓰기가 쉬워 널리 보급됐습니다.",
+    "estimated_sec": 6.4,
+    "ungrounded_numbers": [],
+    "ungrounded_facts": []
+   },
+   {
+    "role": "point",
+    "text": "세종대왕이 창제한 이 문자는 오늘날 한국어를 표기하는 공식문자예요.",
+    "estimated_sec": 6.9,
+    "ungrounded_numbers": [],
+    "ungrounded_facts": []
+   }
+  ],
+  "estimated_duration_sec": 25.2,
+  "narration_sec": 19.857142857142858,
+  "narration_max_sec": 100.0,
+  "provider": "agent",
+  "error": null,
+  "translation": null,
+  "credit_quote": {
+   "credits": 12,
+   "max_credits": 14,
+   "ai_chars": 110
+  },
+  "start_translate": null
+ },
+ "collected_at": "2026-12-22 01:05:53"
+}

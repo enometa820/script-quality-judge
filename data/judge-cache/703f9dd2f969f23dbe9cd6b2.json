@@ -1,0 +1,64 @@
+{
+ "model": "claude-sonnet-5-5",
+ "run": 1,
+ "answer": {
+  "answers": [
+   {
+    "id": "C4",
+    "covered": false,
+    "quote": "",
+    "misleads": false,
+    "reason": "대본은 사용처나 접근성 문제를 전혀 다루지 않아 오해를 부를 말도 없다."
+   },
+   {
+    "id": "C3",
+    "covered": false,
+    "quote": "",
+    "misleads": false,
+    "reason": "이월과 소멸 규정을 대본이 말하지 않으며, 이를 잘못 알게 할 문장도 없다."
+   },
+   {
+    "id": "C2",
+    "covered": false,
+    "quote": "",
+    "misleads": true,
+    "reason": "신청 방법과 기한이 없는데, 대본은 '자동 지급'만 말해 신규 대상자가 신청해야 한다는 점을 모르고 놓칠 수 있다."
+   },
+   {
+    "id": "C1",
+    "covered": true,
+    "quote": "2026년 이용 가구는 따로 신청하지 않아도 자격 확인 후 자동 지급받아요.",
+    "misleads": false,
+    "reason": "기존 이용 가구의 자동 지급 조건이 대본에 있다."
+   },
+   {
+    "id": "N4",
+    "covered": false,
+    "quote": "4인 가구의 월 지원금은 10만 원에서 12만 5000원으로 오르죠.",
+    "misleads": false,
+    "reason": "4인 가구 금액은 있으나 신청 기간과 1인 가구 금액이 없어 답이 완전하지 않다."
+   },
+   {
+    "id": "N3",
+    "covered": false,
+    "quote": "",
+    "misleads": false,
+    "reason": "취약계층 식생활 개선과 농가 판로 기여라는 배경이 대본에 없다."
+   },
+   {
+    "id": "N2",
+    "covered": false,
+    "quote": "",
+    "misleads": false,
+    "reason": "지원 대상이 생계급여 수급 가구 중 어떤 가구인지 대본에 없다."
+   },
+   {
+    "id": "N1",
+    "covered": true,
+    "quote": "내년 지원단가는 평균 25% 늘고 국산 수산물도 살 수 있게 됩니다.",
+    "misleads": false,
+    "reason": "단가 인상과 수산물 포함이라는 핵심이 대본에 있다."
+   }
+  ]
+ }
+}

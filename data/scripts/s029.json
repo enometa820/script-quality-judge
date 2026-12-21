@@ -1,0 +1,114 @@
+{
+ "id": "s029",
+ "kind": "news",
+ "style": "사건",
+ "round": 2,
+ "source_text": "가상의 도시 한빛시 외곽 국도에서 18일 오후 화물차와 시내버스가 부딪혀 버스 승객 3명이 숨지고 12명이 다쳤다. 경찰은 화물차가 중앙선을 넘은 것으로 보고 있다. 화물차 운전자는 브레이크가 듣지 않았다고 진술했다. 경찰은 차량 결함 여부를 국립과학수사연구원에 의뢰했고 결과는 2주 뒤에 나온다. 사고 구간은 내리막 급커브로, 주민들은 3년 전부터 과속 단속 카메라를 요구해 왔다. 한빛시는 다음 달까지 이 구간에 단속 카메라와 미끄럼 방지 포장을 설치하겠다고 밝혔다.",
+ "source_license": "직접 지은 가상 사례",
+ "source_url": null,
+ "requested_format": "자동",
+ "start_params": {
+  "auto": {
+   "enabled": true,
+   "checkpoints": [
+    "script",
+    "render"
+   ],
+   "publish_msn": null,
+   "auto_publish": false,
+   "publish_warn": false,
+   "publish_tiktok": null,
+   "publish_youtube": null,
+   "publish_instagram": null
+  },
+  "voice": {
+   "model": "supertonic-3",
+   "speed": 1.1,
+   "steps": null,
+   "voice": "F1",
+   "language": null,
+   "provider": "internal",
+   "voice_id": null,
+   "speed_mode": null,
+   "cut_silence": false,
+   "voice_style": null,
+   "instructions": null,
+   "auto_audio_tags": false,
+   "inter_section_gap_ms": null,
+   "trim_section_silence": false
+  },
+  "watermark": null,
+  "script_llm": null,
+  "target_sec": 35,
+  "title_font": null,
+  "script_mode": "rewrite",
+  "caption_font": null,
+  "script_format": null,
+  "subject_layer": null,
+  "visual_source": "video",
+  "compose_format": "recommend",
+  "hook_intensity": "medium",
+  "verbatim_split": "sentence",
+  "wide_image_fit": "cover",
+  "prompt_override": null,
+  "reading_suggest": false,
+  "template_inputs": null,
+  "captions_enabled": null,
+  "render_preset_id": null,
+  "use_source_media": true,
+  "caption_highlight": null,
+  "reuse_source_media": false,
+  "compose_format_requested": null
+ },
+ "target_sec": 35,
+ "applied_format": "auto",
+ "collected_at": "2026-12-22 03:04:52",
+ "script": {
+  "id": "ed06ab1d-046c-4f8a-ac0b-a9815f62cbc8",
+  "text_source_id": "2bb8bfc9-a013-4cc6-9afc-e3443cf62ea9",
+  "status": "draft",
+  "full_text": "한빛시 외곽 국도에서 화물차와 시내버스가 부딪혔는데 운전자의 진술이 나왔습니다. 18일 오후 화물차가 중앙선을 넘어 시내버스와 충돌해 승객 3명이 숨지고 12명이 다쳤습니다. 화물차 운전자는 브레이크가 듣지 않았다고 진술했고 경찰은 차량 결함 여부를 조사 중입니다. 한빛시는 사고 구간에 다음 달까지 단속 카메라와 미끄럼 방지 포장을 설치하겠다고 밝혔습니다.",
+  "sections": [
+   {
+    "role": "hook",
+    "text": "한빛시 외곽 국도에서 화물차와 시내버스가 부딪혔는데 운전자의 진술이 나왔습니다.",
+    "estimated_sec": 8.3,
+    "ungrounded_numbers": [],
+    "ungrounded_facts": []
+   },
+   {
+    "role": "point",
+    "text": "18일 오후 화물차가 중앙선을 넘어 시내버스와 충돌해 승객 3명이 숨지고 12명이 다쳤습니다.",
+    "estimated_sec": 9.4,
+    "ungrounded_numbers": [],
+    "ungrounded_facts": []
+   },
+   {
+    "role": "stat",
+    "text": "화물차 운전자는 브레이크가 듣지 않았다고 진술했고 경찰은 차량 결함 여부를 조사 중입니다.",
+    "estimated_sec": 9.0,
+    "ungrounded_numbers": [],
+    "ungrounded_facts": []
+   },
+   {
+    "role": "point",
+    "text": "한빛시는 사고 구간에 다음 달까지 단속 카메라와 미끄럼 방지 포장을 설치하겠다고 밝혔습니다.",
+    "estimated_sec": 9.3,
+    "ungrounded_numbers": [],
+    "ungrounded_facts": []
+   }
+  ],
+  "estimated_duration_sec": 36.1,
+  "narration_sec": 28.142857142857142,
+  "narration_max_sec": 100.0,
+  "provider": "agent",
+  "error": null,
+  "translation": null,
+  "credit_quote": {
+   "credits": 7,
+   "max_credits": 9,
+   "ai_chars": 156
+  },
+  "start_translate": null
+ }
+}

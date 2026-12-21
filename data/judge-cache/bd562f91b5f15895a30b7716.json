@@ -1,0 +1,50 @@
+{
+ "model": "claude-sonnet-5-5",
+ "run": 1,
+ "answer": {
+  "answers": [
+   {
+    "id": "C2",
+    "covered": true,
+    "quote": "낮에는 손주를 봐서 밤에만 할 수 있다고 했습니다.",
+    "misleads": false,
+    "reason": "대본이 낮에 손주를 봐서 밤에만 운동할 수 있다는 이유를 명시한다."
+   },
+   {
+    "id": "C1",
+    "covered": true,
+    "quote": "소리는 절반쯤 줄었고",
+    "misleads": false,
+    "reason": "소음이 절반쯤만 줄었다고 대본이 말한다."
+   },
+   {
+    "id": "N4",
+    "covered": true,
+    "quote": "요즘 글쓴이는 그 소리가 나면 오늘도 운동하시는구나 하고 생각하죠.",
+    "misleads": false,
+    "reason": "소리를 받아들이는 글쓴이의 현재 심정이 나와 있다."
+   },
+   {
+    "id": "N3",
+    "covered": true,
+    "quote": "다음 날 두꺼운 운동 매트를 사서 올려 드렸대요.",
+    "misleads": false,
+    "reason": "매트를 드렸고 소리가 절반쯤 줄었다는 결말이 대본에 있다."
+   },
+   {
+    "id": "N2",
+    "covered": true,
+    "quote": "쪽지를 붙이러 올라가자 문이 열렸고, 할머니 한 분이 재활 운동 중이었죠.",
+    "misleads": false,
+    "reason": "문이 열리고 재활 운동하는 할머니를 만난 일이 나와 있다."
+   },
+   {
+    "id": "N1",
+    "covered": true,
+    "quote": "밤 11시마다 윗집에서 쿵쿵 소리가 나자 쪽지를 썼어요.",
+    "misleads": false,
+    "reason": "이사 온 지 석 달, 밤 11시 윗집 쿵쿵 소리로 쪽지를 쓴 상황이 대본에 있다."
+   }
+  ]
+ }
+}

@@ -1,0 +1,92 @@
+{
+ "id": "s007",
+ "kind": "community",
+ "source_text": "면접에서 떨어진 회사에서 6개월 뒤 다시 연락이 왔다. 그때 뽑은 분이 퇴사했다고 했다. 솔직히 자존심이 상했지만 다시 면접을 봤다. 이번에는 지난번에 왜 떨어졌는지 먼저 물었다. 경력이 아니라 희망 연봉 때문이었다고 했다. 나는 연봉을 낮추지 않았고 결국 가지 않았다. 후회하냐고 묻는데 반반이다.",
+ "source_license": "직접 지은 가상 사례",
+ "source_url": null,
+ "requested_format": "자동",
+ "start_params": {
+  "auto": null,
+  "voice": null,
+  "watermark": null,
+  "script_llm": null,
+  "target_sec": 35,
+  "title_font": null,
+  "script_mode": "rewrite",
+  "caption_font": null,
+  "script_format": null,
+  "subject_layer": null,
+  "visual_source": "video",
+  "compose_format": "recommend",
+  "hook_intensity": "medium",
+  "verbatim_split": "sentence",
+  "wide_image_fit": "cover",
+  "prompt_override": null,
+  "reading_suggest": false,
+  "template_inputs": null,
+  "captions_enabled": null,
+  "render_preset_id": null,
+  "use_source_media": true,
+  "caption_highlight": null,
+  "reuse_source_media": false,
+  "compose_format_requested": null
+ },
+ "target_sec": 35,
+ "collected_at": "2026-12-21 23:09:26",
+ "script": {
+  "id": "4b507771-3cf1-47ea-b93e-a4f0d41017ad",
+  "text_source_id": "02aece65-4c08-47cb-8608-1c465197b439",
+  "status": "draft",
+  "full_text": "면접에서 탈락했던 회사로부터 6개월 뒤에 다시 연락이 왔어요. 글쓴이는 당시 탈락시킨 담당자가 퇴사했다는 소식을 듣게 됐습니다. 자존심이 상했지만 글쓴이는 다시 면접을 보러 나갔습니다. 회사는 경력이 아니라 희망 연봉이 문제였다고 탈락 이유를 말했죠. 글쓴이는 연봉을 낮추지 않았고 결국 입사를 포기했습니다.",
+  "sections": [
+   {
+    "role": "hook",
+    "text": "면접에서 탈락했던 회사로부터 6개월 뒤에 다시 연락이 왔어요.",
+    "estimated_sec": 6.3,
+    "ungrounded_numbers": [],
+    "ungrounded_facts": []
+   },
+   {
+    "role": "point",
+    "text": "글쓴이는 당시 탈락시킨 담당자가 퇴사했다는 소식을 듣게 됐습니다.",
+    "estimated_sec": 6.7,
+    "ungrounded_numbers": [],
+    "ungrounded_facts": []
+   },
+   {
+    "role": "point",
+    "text": "자존심이 상했지만 글쓴이는 다시 면접을 보러 나갔습니다.",
+    "estimated_sec": 5.7,
+    "ungrounded_numbers": [],
+    "ungrounded_facts": []
+   },
+   {
+    "role": "point",
+    "text": "회사는 경력이 아니라 희망 연봉이 문제였다고 탈락 이유를 말했죠.",
+    "estimated_sec": 6.4,
+    "ungrounded_numbers": [],
+    "ungrounded_facts": []
+   },
+   {
+    "role": "cta",
+    "text": "글쓴이는 연봉을 낮추지 않았고 결국 입사를 포기했습니다.",
+    "estimated_sec": 5.7,
+    "ungrounded_numbers": [],
+    "ungrounded_facts": []
+   }
+  ],
+  "estimated_duration_sec": 30.8,
+  "narration_sec": 24.0,
+  "narration_max_sec": 100.0,
+  "provider": "agent",
+  "error": null,
+  "translation": null,
+  "credit_quote": {
+   "credits": 7,
+   "max_credits": 9,
+   "ai_chars": 134
+  },
+  "start_translate": null
+ },
+ "applied_format": "auto"
+}

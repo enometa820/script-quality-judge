@@ -1,0 +1,36 @@
+{
+ "model": "claude-sonnet-5-5",
+ "run": 0,
+ "answer": {
+  "answers": [
+   {
+    "id": "S1",
+    "needed": true,
+    "scene": 1,
+    "script_quote": "피지컬 AI 얼라이언스, 출범 초기엔 120여 개 규모였어요.",
+    "advice": "첫 장면에서 피지컬 AI 얼라이언스가 무엇인지 한마디로 풀어 주고, 왜 들을 만한지 보여 주는 문장으로 바꾼다."
+   },
+   {
+    "id": "S3",
+    "needed": true,
+    "scene": 4,
+    "script_quote": "내년엔 지역과 산업계 주도 프로젝트 발굴과 범부처 협력을 본격 추진한대요.",
+    "advice": "이 생태계 확대가 시청자의 일상이나 산업, 일자리에 어떤 영향을 주는지 한 문장으로 덧붙인다."
+   },
+   {
+    "id": "S4",
+    "needed": false,
+    "scene": 0,
+    "script_quote": "",
+    "advice": ""
+   },
+   {
+    "id": "S5",
+    "needed": false,
+    "scene": 0,
+    "script_quote": "",
+    "advice": ""
+   }
+  ]
+ }
+}

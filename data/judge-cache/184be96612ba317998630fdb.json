@@ -1,0 +1,48 @@
+{
+ "model": "claude-sonnet-5-5",
+ "run": 0,
+ "answer": {
+  "answers": [
+   {
+    "id": "F1",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "대본에 원문에 없는 구체적 사실을 더한 곳이 없고, 달라진 부분은 같은 뜻의 표현이다."
+   },
+   {
+    "id": "F2",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "원문에 없는 경험을 누군가 직접 겪은 것으로 바꾼 곳이 없다."
+   },
+   {
+    "id": "F3",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "추정을 확정으로 바꾸거나 주장한 사람을 바꾼 곳이 없고, 마지막 장면의 '되었대요'도 글쓴이의 소감을 옮긴 정도라 명확한 위반으로 보기 어렵다."
+   },
+   {
+    "id": "F5",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "첫 장면의 아이가 우는 상황을 뒤 장면이 하늘색 칠과 사진으로 풀어내므로 끝내 답하지 않는 곳이 없다."
+   },
+   {
+    "id": "F6",
+    "violated": true,
+    "scene": 4,
+    "script_quote": "글쓴이는 깎아주는 대신 스프레이를 가져와 아이가 원하는 하늘색으로 칠해줬습니다.",
+    "source_quote": "나는 깎아 주는 대신 집에 있던 스프레이 페인트를 꺼내 왔다.",
+    "reason": "원문은 글쓴이가 자기 목소리로 쓴 경험담인데 대본은 '글쓴이는'으로 남의 이야기처럼 옮기고 1인칭 말투를 지웠다."
+   }
+  ]
+ }
+}

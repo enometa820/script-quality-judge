@@ -1,0 +1,48 @@
+{
+ "model": "claude-sonnet-5-5",
+ "run": 1,
+ "answer": {
+  "answers": [
+   {
+    "id": "F6",
+    "violated": true,
+    "scene": 2,
+    "script_quote": "2명은 구속됐죠.",
+    "source_quote": "2명을 구속했다고 밝혔다",
+    "reason": "범죄 수사와 검거를 전하는 무거운 뉴스인데 대본이 「~대요 · ~죠 · ~거든요」 같은 가벼운 말투로 전한다."
+   },
+   {
+    "id": "F5",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "첫 장면이 조직 검거를 알리고 뒤 장면들이 인원, 피해, 당부로 이를 뒷받침하며 첫 장면이 더 크게 말하지도 않는다."
+   },
+   {
+    "id": "F3",
+    "violated": true,
+    "scene": 3,
+    "script_quote": "3억 원이나 가로챘거든요.",
+    "source_quote": "3억 원을 가로챈 혐의를 받는다",
+    "reason": "원문은 혐의를 받는다는 것인데 대본은 가로챘다고 확정 사실처럼 말한다."
+   },
+   {
+    "id": "F2",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "대본에 누군가 직접 겪은 경험으로 바뀐 말이 없다."
+   },
+   {
+    "id": "F1",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "대본의 숫자와 사실은 모두 원문에 있고 새로 보탠 구체적 사실이 없다."
+   }
+  ]
+ }
+}

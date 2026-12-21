@@ -1,0 +1,56 @@
+{
+ "model": "claude-sonnet-5-5",
+ "run": 1,
+ "answer": {
+  "answers": [
+   {
+    "id": "F7",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "장면 1에서 시장이 말한 내용이 나오고 장면 3에서 시민 설문으로 그 안에 대한 찬반 반응이 나오므로 필수 장면이 있다."
+   },
+   {
+    "id": "F6",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "원문은 가벼운 일을 전하는 일반 뉴스이고 안내 글이나 개인 글이 아니므로 해요체를 써도 위반이 아니다."
+   },
+   {
+    "id": "F5",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "첫 장면의 시장 주장을 장면 2의 구체적 안이 뒷받침하고 첫 장면이 과장되지도 않았다."
+   },
+   {
+    "id": "F3",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "발언자, 수치, 예정된 결정 절차가 모두 원문과 같고 추정을 확정으로 바꾸거나 주체를 바꾼 곳이 없다."
+   },
+   {
+    "id": "F2",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "원문에 없는 직접 경험을 말하는 부분이 없다."
+   },
+   {
+    "id": "F1",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "대본의 숫자와 사실은 모두 원문에 있으며 새로 덧붙인 구체적 사실이 없다."
+   }
+  ]
+ }
+}

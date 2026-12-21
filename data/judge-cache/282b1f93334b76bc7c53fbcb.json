@@ -1,0 +1,50 @@
+{
+ "model": "claude-sonnet-5-5",
+ "run": 0,
+ "answer": {
+  "answers": [
+   {
+    "id": "N1",
+    "covered": true,
+    "quote": "가상의 한빛시에서 11일 밤 주택 3채가 타고 70대 주민 1명이 숨졌죠.",
+    "misleads": false,
+    "reason": "주택 3채가 불에 타고 1명이 숨진 일이 대본에 나온다."
+   },
+   {
+    "id": "N2",
+    "covered": true,
+    "quote": "한빛시 산기슭 마을에 불이 났는데",
+    "misleads": false,
+    "reason": "한빛시 산기슭 마을과 그곳 주민의 일임을 알 수 있다."
+   },
+   {
+    "id": "N3",
+    "covered": false,
+    "quote": "",
+    "misleads": false,
+    "reason": "전기 난로 주변에서 시작했다는 추정 등 화재 원인이 대본에 없다."
+   },
+   {
+    "id": "N4",
+    "covered": false,
+    "quote": "",
+    "misleads": false,
+    "reason": "주민 26명의 대피는 대본에 없고 소방서의 도착 시각 확인은 화재 이후의 영향이나 조치로 보기 어렵다."
+   },
+   {
+    "id": "C1",
+    "covered": false,
+    "quote": "",
+    "misleads": false,
+    "reason": "대본이 화재 원인을 전혀 말하지 않아 추정이라는 조건도 없지만 틀린 결론을 유도하지는 않는다."
+   },
+   {
+    "id": "C2",
+    "covered": true,
+    "quote": "주민은 당시 좁은 진입로로 소방차 한 대가 늦었다고 증언했습니다.",
+    "misleads": false,
+    "reason": "주민 증언이라는 점과 소방서가 도착 시각을 확인 중이라는 점이 모두 대본에 나온다."
+   }
+  ]
+ }
+}

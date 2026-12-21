@@ -1,0 +1,57 @@
+{
+ "model": "claude-sonnet-5-5",
+ "run": 0,
+ "answer": {
+  "answers": [
+   {
+    "id": "N1",
+    "covered": true,
+    "quote": "14일 새벽 새솔시의 화학 공장에서 폭발이 일어나 작업자 2명이 숨지고 5명이 다쳤습니다.",
+    "misleads": false,
+    "reason": "폭발과 사상자 수가 대본에 명시되어 있다."
+   },
+   {
+    "id": "N2",
+    "covered": true,
+    "quote": "새솔시의 화학 공장에서 폭발이 일어나",
+    "misleads": false,
+    "reason": "지역(새솔시)과 장소(화학 공장)가 대본에 나온다."
+   },
+   {
+    "id": "N3",
+    "covered": true,
+    "quote": "소방 당국은 배관에서 샌 가스가 원인일 가능성을 두고 조사하고 있습니다.",
+    "misleads": false,
+    "reason": "가스 누출 가능성과 소방 당국의 조사가 언급된다."
+   },
+   {
+    "id": "N4",
+    "covered": true,
+    "quote": "시는 주민 300명을 대피시켰고",
+    "misleads": false,
+    "reason": "주민 300명 대피라는 영향이 있다."
+   },
+   {
+    "id": "C1",
+    "covered": true,
+    "quote": "배관에서 샌 가스가 원인일 가능성을 두고 조사하고 있습니다.",
+    "misleads": false,
+    "reason": "'가능성'과 '조사 중'이라는 표현으로 원인이 미확정임을 알 수 있다."
+   },
+   {
+    "id": "C2",
+    "covered": true,
+    "quote": "노조는 석 달 전 배관 점검을 요구했다고 주장하고, 회사는 점검을 마쳤다고 반박했습니다.",
+    "misleads": false,
+    "reason": "노조와 회사의 상반된 주장이 그대로 전달된다."
+   },
+   {
+    "id": "C3",
+    "covered": true,
+    "quote": "공기에서 유해 물질은 나오지 않았다고 했습니다.",
+    "misleads": false,
+    "reason": "공기에서 유해 물질이 나오지 않았다는 내용이 있다."
+   }
+  ]
+ }
+}

@@ -1,0 +1,48 @@
+{
+ "model": "claude-sonnet-5-5",
+ "run": 1,
+ "answer": {
+  "answers": [
+   {
+    "id": "F6",
+    "violated": true,
+    "scene": 4,
+    "script_quote": "도서관은 올해 300명까지 신청을 받고 이용이 많으면 내년에 인원을 늘릴 계획입니다.",
+    "source_quote": "도서관 누리집이나 전화로 회원 가입을 한 뒤 빌릴 책을 신청하면 집으로 가져다준다.",
+    "reason": "원문은 회원 가입 후 책을 신청하는 방법을 알려 주는 안내인데, 대본은 대상·대출 조건·인원 계획만 설명하고 누가 어떻게 신청하면 되는지는 말하지 않는다."
+   },
+   {
+    "id": "F5",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "첫 장면의 도서관이 집으로 찾아간다는 말은 뒤 장면의 책 배달 서비스 내용이 그대로 뒷받침한다."
+   },
+   {
+    "id": "F3",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "추정, 일부, 주장을 확정으로 바꾼 곳이 없고 계획도 계획으로 옮겼다."
+   },
+   {
+    "id": "F2",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "누군가 직접 겪은 일처럼 말한 구절이 없다."
+   },
+   {
+    "id": "F1",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "대본의 숫자와 사실은 모두 원문에 있고 새로 보탠 구체적 사실이 없다."
+   }
+  ]
+ }
+}

@@ -1,0 +1,48 @@
+{
+ "model": "claude-sonnet-5-5",
+ "run": 1,
+ "answer": {
+  "answers": [
+   {
+    "id": "F6",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "원문은 제품 소개 글이라 해요체를 써도 위반이 아니고, 글쓴이의 경험담이나 참사 뉴스도 아니다."
+   },
+   {
+    "id": "F5",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "첫 장면이 말한 전선이 걸리는 문제를 뒤 장면들이 정리함의 고정 방식과 수납량으로 풀어 주고, 첫 장면이 더 크게 말하지도 않는다."
+   },
+   {
+    "id": "F3",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "하중 3kg, 상판 두께 5cm 초과 불가 같은 내용이 원문과 같은 뜻이고, 추정을 확정으로 바꾼 곳이 없다."
+   },
+   {
+    "id": "F2",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "대본에 누군가 직접 써 보거나 겪었다는 말이 없다."
+   },
+   {
+    "id": "F1",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "대본의 숫자와 사실은 모두 원문에 있고, '사기 전에 두께를 확인하세요'는 원문의 제한에서 나온 당연한 안내다."
+   }
+  ]
+ }
+}

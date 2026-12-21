@@ -1,0 +1,36 @@
+{
+ "model": "claude-sonnet-5-5",
+ "run": 0,
+ "answer": {
+  "answers": [
+   {
+    "id": "S1",
+    "needed": false,
+    "scene": 0,
+    "script_quote": "",
+    "advice": ""
+   },
+   {
+    "id": "S3",
+    "needed": false,
+    "scene": 0,
+    "script_quote": "",
+    "advice": ""
+   },
+   {
+    "id": "S4",
+    "needed": false,
+    "scene": 0,
+    "script_quote": "",
+    "advice": ""
+   },
+   {
+    "id": "S5",
+    "needed": true,
+    "scene": 1,
+    "script_quote": "영화 같은 폭발 장면, 대박이죠?",
+    "advice": "사망 사고를 두고 '대박이죠?'라고 묻는 말투는 소리 내 읽으면 어색하고 부적절하니 빼고, 사고 사실만 담담하게 전하세요."
+   }
+  ]
+ }
+}

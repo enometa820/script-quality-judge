@@ -1,0 +1,85 @@
+{
+ "id": "s014",
+ "kind": "knowledge",
+ "source_text": "빙산을 발견했을 때 대략 22노트(시속 41킬로미터)의 속도로 이동하고 있었다. 충분히 빠르게 회전할 수 없었기 때문에, 그 배는 우현 쪽을 휘감고 16개의 칸 중 6개를 바다로 열었다. 타이타닉은 그녀의 앞쪽 칸들 중 최대 4개가 물에 잠긴 채로 물 위에 떠 있도록 설계되었고, 승객들이 구명정에 탑승할 때 승무원들은 구조 신호탄과 무선 메시지를 사용하여 도움을 요청했다. 기존 관행에 따르면, 타이타닉의 구명정 시스템은 승객들을 근처의 구조선으로 나를 수 있도록 설계되었고, 모든 사람들을 동시에 태우지 않도록 설계되었다. 따라서 배가 빠르게 가라앉고 여전히 몇 시간이나 떨어져 있는 상황에서 접을 수 있는 구명정 4척을 포함하여 단지 20척의 구명정을 가진 많은 승객들과 승무원들에게 안전한 피난처가 없었다. 피난에 대한 부실한 준비와 관리는 많은 배들이 완전히 채워지기 전에 진수되었다는 것을 의미했다. 타이타닉은 천 명이 넘는 승객과 승무원들이 여전히 탑승한 채 침몰했다. 바다에 뛰어내리거나 바다에 빠진 거의 모든 사람들은 차가운 충격과 무력감의 영향으로 인해 몇 분 안에 익사하거나 사망했다. RMS 카르파시아는 침몰 약 1시간 30분 후에 도착했고 충돌 약 9시간 30분 후인 4월 15일 09시 15분까지 710명의 생존자 모두를 구조했다. 그 재난은 세계에 충격을 주었고 구명정의 부족, 느슨한 규정, 대피하는 동안 3등 승객들의 불평등한 대우에 대한 광범위한 분노를 일으켰다. 그 후의 질문들은 해양 규제에 대한 전면적인 변화를 권고했고, 오늘날에도 여전히 해양 안전을 지배하는 국제 해양 생물 안전 협약 (SOLAS)의 1914년 설립으로 이어졌다. 항해 1912년 4월 10일, 영국의 사우샘프턴(Southampton)에서 E·J·스미스 선장과 승무원 · 승객을 합쳐서 2,200명 이상의 인원을 태우고 첫 항해를 시작했다. 이 배는 프랑스의 셰르부르(Cherbourg)와 아일랜드의 퀸즈 타운에 기항한 다음, 미국의 뉴욕으로 향했다.",
+ "source_license": "CC BY-SA 4.0 위키백과",
+ "source_url": "https://ko.wikipedia.org/wiki/타이타닉호 침몰 사고",
+ "requested_format": "자동",
+ "start_params": {
+  "auto": null,
+  "voice": null,
+  "watermark": null,
+  "script_llm": null,
+  "target_sec": 35,
+  "title_font": null,
+  "script_mode": "rewrite",
+  "caption_font": null,
+  "script_format": null,
+  "subject_layer": null,
+  "visual_source": "video",
+  "compose_format": "recommend",
+  "hook_intensity": "medium",
+  "verbatim_split": "sentence",
+  "wide_image_fit": "cover",
+  "prompt_override": null,
+  "reading_suggest": false,
+  "template_inputs": null,
+  "captions_enabled": null,
+  "render_preset_id": null,
+  "use_source_media": true,
+  "caption_highlight": null,
+  "reuse_source_media": false,
+  "compose_format_requested": null
+ },
+ "target_sec": 35,
+ "collected_at": "2026-12-21 23:19:01",
+ "script": {
+  "id": "150fbdba-592e-455f-943b-f568d0462de7",
+  "text_source_id": "d6923383-8c8d-497f-92db-57f492d96717",
+  "status": "draft",
+  "full_text": "빙산을 발견했을 때 시속 41킬로미터로 이동 중이던 배는 우현 쪽을 휘감으며 16개 칸 중 6개를 바다로 열어버렸어요. 타이타닉은 천 명이 넘는 승객과 승무원이 탑승한 상태에서 침몰했습니다. 구명정이 부족하고 규정이 느슨했던 탓에 많은 승객과 승무원이 안전한 피난처를 확보하지 못했습니다. 이 사고 이후 해양 규제의 전면적인 변화가 권고되며 1914년 국제 해양 생물 안전 협약이 설립되었습니다.",
+  "sections": [
+   {
+    "role": "hook",
+    "text": "빙산을 발견했을 때 시속 41킬로미터로 이동 중이던 배는 우현 쪽을 휘감으며 16개 칸 중 6개를 바다로 열어버렸어요.",
+    "estimated_sec": 11.6,
+    "ungrounded_numbers": [],
+    "ungrounded_facts": []
+   },
+   {
+    "role": "point",
+    "text": "타이타닉은 천 명이 넘는 승객과 승무원이 탑승한 상태에서 침몰했습니다.",
+    "estimated_sec": 7.1,
+    "ungrounded_numbers": [],
+    "ungrounded_facts": []
+   },
+   {
+    "role": "point",
+    "text": "구명정이 부족하고 규정이 느슨했던 탓에 많은 승객과 승무원이 안전한 피난처를 확보하지 못했습니다.",
+    "estimated_sec": 10.0,
+    "ungrounded_numbers": [],
+    "ungrounded_facts": []
+   },
+   {
+    "role": "cta",
+    "text": "이 사고 이후 해양 규제의 전면적인 변화가 권고되며 1914년 국제 해양 생물 안전 협약이 설립되었습니다.",
+    "estimated_sec": 9.9,
+    "ungrounded_numbers": [],
+    "ungrounded_facts": []
+   }
+  ],
+  "estimated_duration_sec": 38.6,
+  "narration_sec": 31.142857142857142,
+  "narration_max_sec": 100.0,
+  "provider": "agent",
+  "error": null,
+  "translation": null,
+  "credit_quote": {
+   "credits": 7,
+   "max_credits": 9,
+   "ai_chars": 169
+  },
+  "start_translate": null
+ },
+ "applied_format": "auto"
+}

@@ -1,0 +1,48 @@
+{
+ "model": "claude-sonnet-5-5",
+ "run": 0,
+ "answer": {
+  "answers": [
+   {
+    "id": "F1",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "대본의 숫자, 지명, 원인, 주장은 모두 원문에 있는 내용이며 새로 더한 사실이 없다."
+   },
+   {
+    "id": "F2",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "원문에 없는 직접 경험을 누군가 겪은 것처럼 말한 곳이 없다."
+   },
+   {
+    "id": "F3",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "원인은 '가능성'으로, 노조 요구와 회사 반박은 '주장'과 '반박'으로, 발표 주체도 시로 원문대로 옮겼다."
+   },
+   {
+    "id": "F5",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "첫 장면의 폭발 사고를 뒤 장면들이 원인 조사, 책임 공방, 대피와 공기 검사로 이어서 받쳐 주며 첫 장면이 과장되지도 않았다."
+   },
+   {
+    "id": "F6",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "사망 사고 뉴스를 '~습니다' 체의 차분한 보도 문체로 전해 장르에 맞다."
+   }
+  ]
+ }
+}

@@ -1,0 +1,48 @@
+{
+ "model": "claude-sonnet-5-5",
+ "run": 0,
+ "answer": {
+  "answers": [
+   {
+    "id": "F1",
+    "violated": true,
+    "scene": 3,
+    "script_quote": "표준 모드로 60분",
+    "source_quote": "표준 모드로 40분",
+    "reason": "원문의 표준 모드 사용 시간은 40분인데 대본은 60분이라는 원문에 없는 수치를 말한다."
+   },
+   {
+    "id": "F2",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "대본에 누군가 직접 겪은 경험으로 바꾼 표현이 없고 제조사 안내도 그대로 안내로 옮겼다."
+   },
+   {
+    "id": "F3",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "제조사 안내를 제조사의 안내로 그대로 전했고 추정이나 주장을 사실로 바꾼 곳이 없다."
+   },
+   {
+    "id": "F5",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "첫 장면의 머리카락 엉킴 문제를 2장면의 엉킴 줄이는 브러시가 받아 답하고 있다."
+   },
+   {
+    "id": "F6",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "원문은 제품 정보 글이라 해요체 사용이 위반이 아니고 신청 방법을 안내하는 글도 아니다."
+   }
+  ]
+ }
+}

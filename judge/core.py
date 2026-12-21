@@ -92,7 +92,7 @@ def judge(item: dict, ask=ask) -> dict:
     script = "\n".join(scenes)
 
     # [STEP 1] 규칙으로 답이 나오는 것을 센다.
-    hints = rules.new_numbers(source, scenes)
+    hints, light = rules.new_numbers(source, scenes), rules.light_endings(scenes)
 
     # [STEP 2] 대본을 보여 주지 않고 원문에서 필요한 것을 뽑는다.
     read = ask(*prompts.read_source(source, item["kind"]), check=lambda a: required_items(source, a))
@@ -108,7 +108,7 @@ def judge(item: dict, ask=ask) -> dict:
 
     def wrong_round(run: int) -> dict:
         ids = [*prompts.CHECKS, *(["F7"] if fmt in prompts.BEATS else [])]
-        return ask_each(prompts.find_wrong(source, scenes, fmt, hints, bool(run % 2)), ids, run)
+        return ask_each(prompts.find_wrong(source, scenes, fmt, hints, bool(run % 2), light), ids, run)
 
     # 대본에 있다고 했는데 인용이 대본에 없으면 「모름」으로 둔다. 있다고도 없다고도 세지 않는다.
     def coverage(a: dict) -> str:

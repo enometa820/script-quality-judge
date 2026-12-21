@@ -1,0 +1,36 @@
+{
+ "model": "claude-sonnet-5-5",
+ "run": 0,
+ "answer": {
+  "answers": [
+   {
+    "id": "S1",
+    "needed": false,
+    "scene": 0,
+    "script_quote": "",
+    "advice": ""
+   },
+   {
+    "id": "S3",
+    "needed": false,
+    "scene": 0,
+    "script_quote": "",
+    "advice": ""
+   },
+   {
+    "id": "S4",
+    "needed": true,
+    "scene": 5,
+    "script_quote": "작년 판매 1위였던 이 제품은 정가 189,000원인데 이번 달까지는 149,000원이에요.",
+    "advice": "가격 안내에서 끝내지 말고 어디서 살 수 있는지나 지금 무엇을 하면 되는지를 한 문장으로 덧붙이세요."
+   },
+   {
+    "id": "S5",
+    "needed": false,
+    "scene": 0,
+    "script_quote": "",
+    "advice": ""
+   }
+  ]
+ }
+}

@@ -1,0 +1,64 @@
+{
+ "model": "claude-sonnet-5-5",
+ "run": 0,
+ "answer": {
+  "answers": [
+   {
+    "id": "N1",
+    "covered": true,
+    "quote": "내년 집단기초연구에 총 4693억 원을 투입해 신규 과제 142개를 포함한 총 505개 과제를 지원합니다.",
+    "misleads": false,
+    "reason": "투입 금액과 과제 수가 대본에 그대로 나와 무슨 일인지 알 수 있다."
+   },
+   {
+    "id": "N2",
+    "covered": false,
+    "quote": "",
+    "misleads": false,
+    "reason": "대본은 '정부'라고만 하고 과기정통부나 국가연구소·기초연구실 등 지원 대상 그룹을 밝히지 않는다."
+   },
+   {
+    "id": "N3",
+    "covered": true,
+    "quote": "기초 연구가 새로운 미래를 만들어가는 원동력이 될 것이라고 설명했습니다.",
+    "misleads": false,
+    "reason": "기초 연구가 미래를 만드는 원동력이라는 이유가 나와 있다."
+   },
+   {
+    "id": "N4",
+    "covered": false,
+    "quote": "",
+    "misleads": false,
+    "reason": "21일부터 신규 과제 공모가 시작된다는 내용이 대본에 없다."
+   },
+   {
+    "id": "C1",
+    "covered": true,
+    "quote": "신규 과제 142개를 포함한 총 505개 과제를 지원합니다.",
+    "misleads": false,
+    "reason": "'포함한 총'이라는 표현으로 505개 중 신규가 142개임을 알 수 있다."
+   },
+   {
+    "id": "C2",
+    "covered": false,
+    "quote": "",
+    "misleads": false,
+    "reason": "개편 사실은 있으나 새 선정평가 방식 도입은 대본에 없고, 이를 모른다고 틀린 결론에 이르지는 않는다."
+   },
+   {
+    "id": "C3",
+    "covered": false,
+    "quote": "",
+    "misleads": false,
+    "reason": "국가연구소는 대본에서 전혀 다루지 않으므로 오해를 부르지 않는다."
+   },
+   {
+    "id": "C4",
+    "covered": false,
+    "quote": "",
+    "misleads": false,
+    "reason": "지역대학 비율은 대본이 다루지 않는 주제라 오해를 부르지 않는다."
+   }
+  ]
+ }
+}

@@ -1,0 +1,36 @@
+{
+ "model": "claude-sonnet-5-5",
+ "run": 0,
+ "answer": {
+  "answers": [
+   {
+    "id": "S1",
+    "needed": false,
+    "scene": 0,
+    "script_quote": "",
+    "advice": ""
+   },
+   {
+    "id": "S3",
+    "needed": false,
+    "scene": 0,
+    "script_quote": "",
+    "advice": ""
+   },
+   {
+    "id": "S4",
+    "needed": true,
+    "scene": 4,
+    "script_quote": "다만 구름과 지표면 사이 외의 번개는 아직 연구가 많지 않대요.",
+    "advice": "곁가지 단서로 끝내지 말고, 첫 장면의 의문에 답하는 한 문장(예: 전기장이 공기의 한계를 넘는 순간 번개가 땅으로 내리친다)으로 마무리하세요."
+   },
+   {
+    "id": "S5",
+    "needed": true,
+    "scene": 3,
+    "script_quote": "전하가 늘어 전기장이 대기의 부도체적 특성을 능가하면 방전이 발생합니다.",
+    "advice": "귀로 듣기 어려운 '부도체적 특성을 능가', '방전이 발생' 표현을 '전기가 쌓여 공기가 더는 버티지 못하면 한꺼번에 흐른다'처럼 쉬운 입말로 풀어 쓰세요."
+   }
+  ]
+ }
+}

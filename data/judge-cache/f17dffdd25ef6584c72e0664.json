@@ -1,0 +1,50 @@
+{
+ "model": "claude-sonnet-5-5",
+ "run": 1,
+ "answer": {
+  "answers": [
+   {
+    "id": "C3",
+    "covered": true,
+    "quote": "덜 익은 김치로 끓일 때는 설탕보다 식초 몇 방울을 넣는 게 낫대요.",
+    "misleads": false,
+    "reason": "덜 익은 김치에는 설탕보다 식초 몇 방울이 낫다는 조건이 그대로 있다."
+   },
+   {
+    "id": "C2",
+    "covered": true,
+    "quote": "처음부터 많이 넣으면 되돌릴 수 없으니 끓인 뒤 맛을 보고 넣습니다.",
+    "misleads": false,
+    "reason": "처음부터 많이 넣지 말고 끓인 뒤 맛을 보고 넣으라는 조건이 있다."
+   },
+   {
+    "id": "C1",
+    "covered": true,
+    "quote": "신맛이 덜 느껴지지만 산은 남죠.",
+    "misleads": false,
+    "reason": "신맛이 덜 느껴질 뿐 산은 남는다고 말해 조건이 있다."
+   },
+   {
+    "id": "N3",
+    "covered": true,
+    "quote": "처음부터 많이 넣으면 되돌릴 수 없으니 끓인 뒤 맛을 보고 넣습니다.",
+    "misleads": false,
+    "reason": "되돌릴 수 없기 때문에 끓인 뒤 맛을 보고 넣어야 한다는 이유가 나온다."
+   },
+   {
+    "id": "N2",
+    "covered": true,
+    "quote": "신맛이 덜 느껴지지만 산은 남죠.",
+    "misleads": false,
+    "reason": "산이 없어지는 게 아니라 신맛이 덜 느껴질 뿐이라는 설명이 있다."
+   },
+   {
+    "id": "N1",
+    "covered": true,
+    "quote": "신김치에 설탕 반 작은술을 넣으면 신맛이 덜 느껴지지만 산은 남죠.",
+    "misleads": false,
+    "reason": "신김치에 설탕 반 작은술을 넣어 신맛을 덜 느끼게 하는 방법이 설명된다."
+   }
+  ]
+ }
+}

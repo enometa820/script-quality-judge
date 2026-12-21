@@ -1,0 +1,48 @@
+{
+ "model": "claude-sonnet-5-5",
+ "run": 0,
+ "answer": {
+  "answers": [
+   {
+    "id": "F1",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "대본의 숫자와 내용은 모두 원문에 있는 사실이며 새로 덧붙인 구체적 사실이 없다."
+   },
+   {
+    "id": "F2",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "누군가 직접 겪은 경험으로 바꾼 표현이 없다."
+   },
+   {
+    "id": "F3",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "추정을 확정으로 바꾸거나 발언자를 바꾼 곳이 없고, 차관의 발언도 설명으로 맞게 옮겼다."
+   },
+   {
+    "id": "F5",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "첫 장면의 체계 개편과 새 트랙 도입 주장을 뒤 장면이 미래연구센터 개편과 미래 트랙 신설로 뒷받침한다."
+   },
+   {
+    "id": "F6",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "원문은 무거운 사건 뉴스나 신청 방법 안내 글이 아닌 정책 뉴스여서 해요체를 써도 위반이 아니다."
+   }
+  ]
+ }
+}

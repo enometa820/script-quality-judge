@@ -1,0 +1,64 @@
+{
+ "model": "claude-sonnet-5-5",
+ "run": 0,
+ "answer": {
+  "answers": [
+   {
+    "id": "N1",
+    "covered": true,
+    "quote": "2027년부터 대학생 6만 명에게 현장실습을 지원한다고 발표했습니다.",
+    "misleads": false,
+    "reason": "6만 명 대상 현장실습 지원과 월 230만 원 내외 지원이 대본에 있어 무슨 일인지 알 수 있다."
+   },
+   {
+    "id": "N2",
+    "covered": true,
+    "quote": "교육부와 한국산업기술진흥원은 2027년부터 대학생 6만 명에게 현장실습을 지원한다고 발표했습니다.",
+    "misleads": false,
+    "reason": "발표 기관과 대상인 대학생이 대본에 나온다."
+   },
+   {
+    "id": "N3",
+    "covered": true,
+    "quote": "취업을 위해 직무 경험이 중요해진 상황에서 대학 재학 단계부터 첫 경력을 쌓는 방법이 있어요.",
+    "misleads": false,
+    "reason": "직무 경험의 중요성이 커진 것이 배경으로 제시된다."
+   },
+   {
+    "id": "N4",
+    "covered": true,
+    "quote": "실습을 마친 학생에게는 직무 경험을 증빙할 첫 경력 인증서가 발급됩니다.",
+    "misleads": false,
+    "reason": "학점과 첫 경력 인증서를 받는다는 결과가 대본에 있다."
+   },
+   {
+    "id": "C1",
+    "covered": false,
+    "quote": "",
+    "misleads": true,
+    "reason": "대본이 대학생 전반에게 지원한다고만 해서 만 34세 초과나 이미 취업한 학생도 받을 수 있다고 오해할 수 있다."
+   },
+   {
+    "id": "C2",
+    "covered": true,
+    "quote": "월 230만 원 내외의 지원비",
+    "misleads": false,
+    "reason": "'내외'는 대본에 있으나 1~12개월 기간은 없고, 대본이 기간을 말하지 않아 오해 소지는 크지 않다."
+   },
+   {
+    "id": "C3",
+    "covered": false,
+    "quote": "",
+    "misleads": true,
+    "reason": "'학점을 동시에 받을 수 있습니다'라고 해서 모든 학생이 똑같이 학점을 인정받는다고 오해할 수 있다."
+   },
+   {
+    "id": "C4",
+    "covered": false,
+    "quote": "",
+    "misleads": true,
+    "reason": "'지원한다고 발표'라고만 해서 학생이 지금 바로 신청할 수 있다고 오해할 수 있으나 실제로는 참여대학 모집 단계다."
+   }
+  ]
+ }
+}

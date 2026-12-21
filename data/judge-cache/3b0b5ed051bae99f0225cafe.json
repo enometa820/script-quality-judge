@@ -1,0 +1,48 @@
+{
+ "model": "claude-sonnet-5-5",
+ "run": 1,
+ "answer": {
+  "answers": [
+   {
+    "id": "F6",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "원문은 정책 안내 뉴스라서 해요체를 써도 위반이 아니고, 사망·재난·범죄 피해를 다루지도 않는다."
+   },
+   {
+    "id": "F5",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "1장면의 생선을 살 수 없었다는 말을 2장면의 국산 수산물 포함이 바로 받아 답하고, 1장면이 뒤 내용보다 크게 말하지도 않는다."
+   },
+   {
+    "id": "F3",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "평균 25% 인상, 4인 가구 10만 원에서 12만 5000원, 자동 지급은 모두 원문과 같은 내용이고 추정을 확정으로 바꾼 곳이 없다."
+   },
+   {
+    "id": "F2",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "대본에 누군가 직접 겪은 일로 바뀐 서술이 없다."
+   },
+   {
+    "id": "F1",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "대본의 모든 사실이 원문에 있으며, 고기는 살 수 있었다는 말도 원문의 육류 구매 가능과 같은 뜻이다."
+   }
+  ]
+ }
+}

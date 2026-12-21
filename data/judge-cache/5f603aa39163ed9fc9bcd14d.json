@@ -1,0 +1,43 @@
+{
+ "model": "claude-sonnet-5-5",
+ "run": 1,
+ "answer": {
+  "answers": [
+   {
+    "id": "C1",
+    "covered": false,
+    "quote": "",
+    "misleads": false,
+    "reason": "대본은 엄마에게 말하지 못했다는 내용을 다루지 않고, 그 주제를 언급하지도 않아 오해를 만들지 않는다."
+   },
+   {
+    "id": "N4",
+    "covered": false,
+    "quote": "",
+    "misleads": false,
+    "reason": "대본에는 눈물이 핑 돌았다는 등 결말에서 느낀 감정이 없다(마음이 쓰였다는 것은 하루 중 감정일 뿐)."
+   },
+   {
+    "id": "N3",
+    "covered": false,
+    "quote": "",
+    "misleads": false,
+    "reason": "대본이 열한 개 우산에서 끝나 스티커로 우산을 찾았다는 결말이 없다."
+   },
+   {
+    "id": "N2",
+    "covered": false,
+    "quote": "",
+    "misleads": false,
+    "reason": "유실물 센터에 가 우산이 열한 개 있었다는 데까지만 있고, 스티커로 자기 우산을 찾았다는 내용이 없다."
+   },
+   {
+    "id": "N1",
+    "covered": true,
+    "quote": "출근길 지하철에 우산을 두고 내렸어요. 엄마가 3년 전에 사 준 노란 우산인데요.",
+    "misleads": false,
+    "reason": "출근길 지하철에 엄마가 3년 전 사 준 노란 우산을 두고 내린 상황이 그대로 나온다."
+   }
+  ]
+ }
+}

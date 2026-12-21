@@ -1,0 +1,48 @@
+{
+ "model": "claude-sonnet-5-5",
+ "run": 0,
+ "answer": {
+  "answers": [
+   {
+    "id": "F1",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "대본의 30%, 30만 원, 2년, 두 달 같은 사실은 모두 원문에 있고 새로 보탠 구체적 사실이 없다."
+   },
+   {
+    "id": "F2",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "누군가 직접 겪은 일처럼 바꾼 표현이 없다."
+   },
+   {
+    "id": "F3",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "조건과 금액, 기한이 원문과 같고 추정을 확정으로 바꾸거나 주체를 바꾼 곳이 없다."
+   },
+   {
+    "id": "F5",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "첫 장면이 말한 사후 조건을 3·4장면의 환수 조건과 영수증 제출이 뒷받침하고, 첫 장면이 내용보다 크게 말하지도 않는다."
+   },
+   {
+    "id": "F6",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "안내 글이지만 대본이 뽑힌 사람이 두 달 안에 사서 영수증을 올려야 한다는 행동을 말하므로 제도 설명만 하는 것은 아니다."
+   }
+  ]
+ }
+}

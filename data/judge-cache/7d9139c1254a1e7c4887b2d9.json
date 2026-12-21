@@ -1,0 +1,57 @@
+{
+ "model": "claude-sonnet-5-5",
+ "run": 0,
+ "answer": {
+  "answers": [
+   {
+    "id": "N1",
+    "covered": false,
+    "quote": "",
+    "misleads": false,
+    "reason": "대본은 '시끄럽다'고만 하고 폭발이나 사상자 등 무슨 일이 일어났는지 말하지 않는다."
+   },
+   {
+    "id": "N2",
+    "covered": true,
+    "quote": "새솔시의 한 공장이 요즘 시끄럽습니다.",
+    "misleads": false,
+    "reason": "새솔시의 한 공장이라는 지역과 대상이 나온다."
+   },
+   {
+    "id": "N3",
+    "covered": true,
+    "quote": "소방 당국은 배관에서 샌 가스가 원인일 가능성을 두고 조사하고 있습니다.",
+    "misleads": false,
+    "reason": "배관에서 샌 가스가 원인일 가능성이 있어 조사 중이라는 배경이 나온다."
+   },
+   {
+    "id": "N4",
+    "covered": false,
+    "quote": "",
+    "misleads": false,
+    "reason": "주민 대피 등 영향이나 이후 조치가 대본에 없다."
+   },
+   {
+    "id": "C1",
+    "covered": true,
+    "quote": "배관에서 샌 가스가 원인일 가능성을 두고 조사하고 있습니다.",
+    "misleads": false,
+    "reason": "'가능성'과 '조사 중'이라는 표현으로 원인이 확정되지 않았음을 알 수 있다."
+   },
+   {
+    "id": "C2",
+    "covered": true,
+    "quote": "노조는 석 달 전 배관 점검을 요구했다고 주장하고, 회사는 점검을 마쳤다고 반박했습니다.",
+    "misleads": false,
+    "reason": "노조와 회사의 상반된 주장이 그대로 전달된다."
+   },
+   {
+    "id": "C3",
+    "covered": false,
+    "quote": "",
+    "misleads": false,
+    "reason": "공기 검사 결과는 대본에 없고, 대본이 이 주제를 말하지 않아 오도하지는 않는다."
+   }
+  ]
+ }
+}

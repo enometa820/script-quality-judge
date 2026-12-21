@@ -1,0 +1,48 @@
+{
+ "model": "claude-sonnet-5-5",
+ "run": 0,
+ "answer": {
+  "answers": [
+   {
+    "id": "F1",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "대본의 연도, 장소, 방식, 전파 경로는 모두 원문에 있는 내용이고 새로 지어낸 사실은 없다."
+   },
+   {
+    "id": "F2",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "누군가 직접 겪은 일처럼 말하는 구절이 없다."
+   },
+   {
+    "id": "F3",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "'가장 신뢰할 만한 증거'와 '나중에 유럽으로' 등 원문의 한정을 그대로 지켰고, 추정을 확정으로 바꾸지 않았다."
+   },
+   {
+    "id": "F5",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "첫 장면의 홍해 음식 전통과 사원 이야기를 뒤 장면의 예멘 수피 사원과 전파 내용이 뒷받침하며, 첫 장면이 뒤보다 크게 말하지도 않는다."
+   },
+   {
+    "id": "F6",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "원문은 지식 글이고 대본도 설명 위주이며, 이 경우 해요체는 위반이 아니다."
+   }
+  ]
+ }
+}

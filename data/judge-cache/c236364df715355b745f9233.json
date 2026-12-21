@@ -1,0 +1,48 @@
+{
+ "model": "claude-sonnet-5-5",
+ "run": 0,
+ "answer": {
+  "answers": [
+   {
+    "id": "F1",
+    "violated": true,
+    "scene": 3,
+    "script_quote": "8kg까지 버텨요",
+    "source_quote": "최대 하중은 3kg 이다.",
+    "reason": "원문의 최대 하중은 3kg인데 대본은 8kg이라는 원문에 없는 숫자를 말한다."
+   },
+   {
+    "id": "F2",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "대본에 누군가 직접 써 보거나 겪었다는 표현이 없다."
+   },
+   {
+    "id": "F3",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "추정을 확정으로 바꾸거나 일부를 전체로 바꾼 부분이 없다."
+   },
+   {
+    "id": "F5",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "첫 장면의 문제 제기(걸리는 전선)를 뒤 장면의 정리함 설명이 해결하고 과장도 없다."
+   },
+   {
+    "id": "F6",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "원문은 제품 소개글이라 해요체가 허용되고 고정 방법, 용량, 설치 제한을 안내한다."
+   }
+  ]
+ }
+}

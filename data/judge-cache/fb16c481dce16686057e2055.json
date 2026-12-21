@@ -1,0 +1,48 @@
+{
+ "model": "claude-sonnet-5-5",
+ "run": 0,
+ "answer": {
+  "answers": [
+   {
+    "id": "F1",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "대본의 날짜, 10년 만의 개편, 제한 서비스 등은 모두 원문에 있는 내용이다."
+   },
+   {
+    "id": "F2",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "누군가 직접 겪은 경험으로 바꾼 표현이 없다."
+   },
+   {
+    "id": "F3",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "추정을 확정으로 바꾸거나 주체를 바꾼 곳이 없고, 국외여행 허가를 서비스 중단 전에 받아야 한다는 말도 원문과 같은 뜻이다."
+   },
+   {
+    "id": "F5",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "첫 장면이 말한 서비스 공백을 뒤 장면이 중단 기간, 이유, 제한 내용으로 뒷받침한다."
+   },
+   {
+    "id": "F6",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "무거운 사건 뉴스가 아니고, 서비스 중단 전에 허가를 받으라는 행동 안내도 대본에 담겨 있다."
+   }
+  ]
+ }
+}

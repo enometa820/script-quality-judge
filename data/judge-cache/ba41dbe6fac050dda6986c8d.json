@@ -1,0 +1,48 @@
+{
+ "model": "claude-sonnet-5-5",
+ "run": 1,
+ "answer": {
+  "answers": [
+   {
+    "id": "F6",
+    "violated": true,
+    "scene": 4,
+    "script_quote": "부정판매자에게는 판매금액의 최대 50배에 이르는 과징금도 부과할 수 있대요.",
+    "source_quote": "부정판매자에게는 판매금액의 최대 50배에 이르는 과징금도 부과할 수 있다.",
+    "reason": "원문은 암표 단속·검거·처벌을 전하는 무거운 뉴스인데 대본이 「~대요」「~죠」「~어요」 같은 가벼운 어미로 말했다."
+   },
+   {
+    "id": "F5",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "첫 장면은 원문에 있는 경찰 판단을 전할 뿐 답하지 않은 질문이나 과장된 주장이 아니다."
+   },
+   {
+    "id": "F3",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "수치와 주체, 처벌 조건이 모두 원문과 같고 추정을 확정으로 바꾼 곳이 없다."
+   },
+   {
+    "id": "F2",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "원문에 없는 경험을 누가 직접 겪은 것처럼 말한 장면이 없다."
+   },
+   {
+    "id": "F1",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "대본의 사실과 숫자는 모두 원문에 있고 새로 보탠 구체적 사실이 없다."
+   }
+  ]
+ }
+}

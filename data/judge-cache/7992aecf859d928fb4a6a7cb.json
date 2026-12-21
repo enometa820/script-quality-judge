@@ -1,0 +1,48 @@
+{
+ "model": "claude-sonnet-5-5",
+ "run": 0,
+ "answer": {
+  "answers": [
+   {
+    "id": "F1",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "대본의 숫자와 사실은 모두 원문에 있고, 사기 전에 두께를 확인하라는 말은 원문 제한에서 나오는 상식 수준의 안내다."
+   },
+   {
+    "id": "F2",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "써 봤다거나 들었다는 식으로 누군가 겪은 일처럼 말하는 구절이 없다."
+   },
+   {
+    "id": "F3",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "3kg 하중과 5cm 초과 상판 제한은 원문과 뜻이 같고, 추정을 확정으로 바꾸거나 일부를 전체로 바꾼 곳이 없다."
+   },
+   {
+    "id": "F5",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "첫 장면의 전선이 걸리는 문제를 뒤 장면의 정리함 설명이 해결하고 뒷받침하며, 첫 장면이 과장되지도 않는다."
+   },
+   {
+    "id": "F6",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "원문은 제품 소개 글이라 해요체를 써도 위반이 아니고, 고정 방법과 주의점도 전달한다."
+   }
+  ]
+ }
+}

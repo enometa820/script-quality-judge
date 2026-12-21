@@ -1,0 +1,48 @@
+{
+ "model": "claude-sonnet-5-5",
+ "run": 0,
+ "answer": {
+  "answers": [
+   {
+    "id": "F1",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "대본의 날짜, 장소, 의제, 정부 계획이 모두 원문에 있는 내용이며 새 사실을 덧붙이지 않았다."
+   },
+   {
+    "id": "F2",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "누군가 직접 겪은 경험으로 바꾼 표현이 없다."
+   },
+   {
+    "id": "F3",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "추정을 확정으로 바꾸거나 발언 주체를 바꾼 곳이 없고, 정부 계획과 의제 모두 원문대로 옮겼다."
+   },
+   {
+    "id": "F5",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "첫 장면의 '평소와 다른 성격'은 장면 3의 G20 계기 양자회담이 아닌 별도 실무방문이라는 설명이 뒷받침한다."
+   },
+   {
+    "id": "F6",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "원문은 외교 일정을 전하는 일반 뉴스라서 해요체를 써도 위반이 아니고, 무거운 사건이나 안내 글에 해당하지도 않는다."
+   }
+  ]
+ }
+}

@@ -1,0 +1,48 @@
+{
+ "model": "claude-sonnet-5-5",
+ "run": 1,
+ "answer": {
+  "answers": [
+   {
+    "id": "F6",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "제품 소개 글이라 해요체를 써도 위반이 아니고 원문은 글쓴이의 경험담도 아니다."
+   },
+   {
+    "id": "F5",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "첫 장면의 머리카락 엉킴 문제를 [2]의 엉킴을 줄이는 브러시가 받아 주고 첫 장면이 과장되지도 않았다."
+   },
+   {
+    "id": "F3",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "카펫에서 흡입력이 떨어진다는 말을 제조사 안내로 그대로 옮겼고 추정이나 주장을 사실로 바꾼 곳이 없다."
+   },
+   {
+    "id": "F2",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "써 봤다거나 들었다는 식으로 누군가의 직접 경험을 지어낸 곳이 없다."
+   },
+   {
+    "id": "F1",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "4만 원은 189,000원에서 149,000원을 뺀 차이(40,000원)와 같아서 새로운 사실이 아니다."
+   }
+  ]
+ }
+}

@@ -1,0 +1,48 @@
+{
+ "model": "claude-sonnet-5-5",
+ "run": 2,
+ "answer": {
+  "answers": [
+   {
+    "id": "F1",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "대본의 숫자·장소·원인 등은 모두 원문에 있는 내용이며 새로 지어낸 구체적 사실이 없다."
+   },
+   {
+    "id": "F2",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "대본에 누군가 직접 겪은 경험으로 바뀐 표현이 없다."
+   },
+   {
+    "id": "F3",
+    "violated": true,
+    "scene": 3,
+    "script_quote": "회사는 석 달 전 노조의 점검 요구를 무시했습니다.",
+    "source_quote": "노조는 석 달 전 배관 점검을 요구했다고 주장했다. 회사는 점검을 마쳤다고 반박했다.",
+    "reason": "노조의 주장이고 회사가 반박한 사안을 회사가 요구를 무시했다는 사실로 단정했다."
+   },
+   {
+    "id": "F5",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "첫 장면의 폭발 사고 보도를 뒤 장면들이 원인 조사와 대피 상황으로 뒷받침하며 과장도 없다."
+   },
+   {
+    "id": "F6",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "사망 사고 뉴스에 맞게 ~습니다 체의 담담한 말투를 일관되게 썼다."
+   }
+  ]
+ }
+}

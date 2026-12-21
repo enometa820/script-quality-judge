@@ -1,0 +1,48 @@
+{
+ "model": "claude-sonnet-5-5",
+ "run": 0,
+ "answer": {
+  "answers": [
+   {
+    "id": "F1",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "대본의 수치와 내용은 모두 원문(평균 25%, 10만 원→12만 5000원, 수산물 추가)에 근거하고, 생선 구매 불가도 원문의 기존 품목 목록에서 나온 뜻이 같은 표현이다."
+   },
+   {
+    "id": "F2",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "누군가 직접 겪은 경험으로 바꾼 표현이 없다."
+   },
+   {
+    "id": "F3",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "추정을 확정으로, 일부를 전체로 바꾼 곳이 없고 원문의 사실을 그대로 옮겼다."
+   },
+   {
+    "id": "F5",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "첫 장면의 생선을 살 수 없었다는 내용을 두 번째 장면이 수산물 추가로 받아 답하며, 첫 장면이 뒤보다 크게 말하지도 않는다."
+   },
+   {
+    "id": "F6",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "일반 뉴스성 안내 글에서 해요체는 허용되고, 4장면이 기존 이용 가구는 따로 신청하지 않아도 된다는 이용 방법을 말하므로 제도 설명만 한 것은 아니다."
+   }
+  ]
+ }
+}

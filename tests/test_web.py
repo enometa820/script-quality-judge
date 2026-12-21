@@ -22,7 +22,8 @@ class WebTest(unittest.TestCase):
         folder = tempfile.TemporaryDirectory()
         self.addCleanup(folder.cleanup)
         self.state = Path(folder.name) / "usage.json"
-        server = ThreadingHTTPServer(("127.0.0.1", 0), make_handler([], Quota(self.state, total, per), run, slots))
+        self.fb = Path(folder.name) / "feedback.jsonl"
+        server = ThreadingHTTPServer(("127.0.0.1", 0), make_handler([], Quota(self.state, total, per), run, slots, self.fb))
         self.addCleanup(server.server_close)
         self.addCleanup(server.shutdown)
         threading.Thread(target=server.serve_forever, daemon=True).start()
@@ -73,6 +74,15 @@ class WebTest(unittest.TestCase):
         go.set()
         first.join()
 
+    def test_feedback_keeps_no_text(self):
+        self.start()
+        post = lambda body: urllib.request.urlopen(urllib.request.Request(self.base + "/api/feedback", json.dumps(body).encode())).status
+        self.assertEqual(post({"target": "s003", "agree": True}), 200)
+        for bad in ({"target": "../x", "agree": True}, {"target": "new", "agree": "yes"}, {"target": "new"}):
+            with self.assertRaises(urllib.error.HTTPError):
+                post(bad)
+        self.assertEqual(json.loads(self.fb.read_text()), {"day": json.loads(self.fb.read_text())["day"], "target": "s003", "agree": True})
+
     def test_broken_counter_stops(self):
         self.start()
         self.state.write_text("깨짐")
@@ -80,9 +90,10 @@ class WebTest(unittest.TestCase):
 
     def test_examples_need_no_model(self):
         before = llm.call_model
-        items = load_examples()
+        items, made = load_examples()
+        self.assertEqual(made["F3"][0] >= made["F3"][1] > 0, True)
         self.assertIs(llm.call_model, before)
-        self.assertEqual((len(items), sum(i["label"] is not None for i in items)), (23, 20))
+        self.assertEqual((len(items), sum(i["label"] is not None for i in items), sum(bool(i["final"]) for i in items) >= 4), (53, 30, True))
 
 
 if __name__ == "__main__":

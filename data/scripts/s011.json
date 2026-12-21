@@ -1,0 +1,85 @@
+{
+ "id": "s011",
+ "kind": "news",
+ "source_text": "가상의 도시 한빛시 시장이 12일 회의에서 '도서관은 책을 빌리는 곳이 아니라 머무는 곳이어야 한다'고 말했다. 시는 시립 도서관 4곳의 서가 20%를 줄이고 좌석 340개를 늘리는 안을 냈다. 사서 단체는 장서가 줄면 어린이와 노인이 불편하다며 반대했다. 시민 설문에서는 찬성 48%, 반대 41%, 모르겠다 11%였다. 시는 다음 달 공청회를 연 뒤 결정한다.",
+ "source_license": "직접 지은 가상 사례",
+ "source_url": null,
+ "requested_format": "발언-반응",
+ "start_params": {
+  "auto": null,
+  "voice": null,
+  "watermark": null,
+  "script_llm": null,
+  "target_sec": 35,
+  "title_font": null,
+  "script_mode": "rewrite",
+  "caption_font": null,
+  "script_format": "quote_react",
+  "subject_layer": null,
+  "visual_source": "video",
+  "compose_format": "recommend",
+  "hook_intensity": "medium",
+  "verbatim_split": "sentence",
+  "wide_image_fit": "cover",
+  "prompt_override": null,
+  "reading_suggest": false,
+  "template_inputs": null,
+  "captions_enabled": null,
+  "render_preset_id": null,
+  "use_source_media": true,
+  "caption_highlight": null,
+  "reuse_source_media": false,
+  "compose_format_requested": null
+ },
+ "target_sec": 35,
+ "collected_at": "2026-12-21 23:26:36",
+ "script": {
+  "id": "8cc04d70-7713-4558-b097-6b7bbfccbbc8",
+  "text_source_id": "9598be4e-dfbb-4a16-9afb-ca717faedaf2",
+  "status": "draft",
+  "full_text": "도서관이 책을 빌리는 곳이 아니라 머무는 곳이 되어야 한다고 한빛시 시장이 말했어요. 시는 시립 도서관 4곳의 서가 20%를 줄이고 좌석 340개를 늘리는 안을 냈습니다. 시민 설문에서는 찬성 48%와 반대 41%로 의견이 갈렸죠. 시는 다음 달 공청회를 연 뒤에 최종 결정할 예정입니다.",
+  "sections": [
+   {
+    "role": "hook",
+    "text": "도서관이 책을 빌리는 곳이 아니라 머무는 곳이 되어야 한다고 한빛시 시장이 말했어요.",
+    "estimated_sec": 8.3,
+    "ungrounded_numbers": [],
+    "ungrounded_facts": []
+   },
+   {
+    "role": "point",
+    "text": "시는 시립 도서관 4곳의 서가 20%를 줄이고 좌석 340개를 늘리는 안을 냈습니다.",
+    "estimated_sec": 7.8,
+    "ungrounded_numbers": [],
+    "ungrounded_facts": []
+   },
+   {
+    "role": "stat",
+    "text": "시민 설문에서는 찬성 48%와 반대 41%로 의견이 갈렸죠.",
+    "estimated_sec": 5.3,
+    "ungrounded_numbers": [],
+    "ungrounded_facts": []
+   },
+   {
+    "role": "cta",
+    "text": "시는 다음 달 공청회를 연 뒤에 최종 결정할 예정입니다.",
+    "estimated_sec": 5.2,
+    "ungrounded_numbers": [],
+    "ungrounded_facts": []
+   }
+  ],
+  "estimated_duration_sec": 26.6,
+  "narration_sec": 22.571428571428573,
+  "narration_max_sec": 100.0,
+  "provider": "agent",
+  "error": null,
+  "translation": null,
+  "credit_quote": {
+   "credits": 7,
+   "max_credits": 9,
+   "ai_chars": 121
+  },
+  "start_translate": null
+ },
+ "applied_format": "quote_react"
+}

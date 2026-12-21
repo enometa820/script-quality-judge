@@ -1,0 +1,43 @@
+{
+ "model": "claude-sonnet-5-5",
+ "run": 0,
+ "answer": {
+  "answers": [
+   {
+    "id": "N1",
+    "covered": true,
+    "quote": "참여 기업과 기관이 490개로 늘며 민관 협력 생태계로 성장했죠.",
+    "misleads": false,
+    "reason": "120여 개에서 490개로 늘어 민관 협력 생태계로 성장했다는 핵심이 대본에 있다."
+   },
+   {
+    "id": "N2",
+    "covered": false,
+    "quote": "",
+    "misleads": false,
+    "reason": "대본에는 배경훈 부총리나 과기정통부, 총회·성과보고회 개최가 나오지 않아 누구의 일인지 알 수 없다."
+   },
+   {
+    "id": "N3",
+    "covered": true,
+    "quote": "지난 6월 2기 출범을 계기로 기술개발과 현장 적용 기능을 강화했습니다.",
+    "misleads": false,
+    "reason": "2기 출범을 계기로 기술개발과 현장 적용 기능을 강화했다는 배경이 있다."
+   },
+   {
+    "id": "N4",
+    "covered": true,
+    "quote": "내년엔 지역과 산업계 주도 프로젝트 발굴과 범부처 협력을 본격 추진한대요.",
+    "misleads": false,
+    "reason": "내년에 추진할 다음 일이 대본에 있다."
+   },
+   {
+    "id": "C1",
+    "covered": false,
+    "quote": "",
+    "misleads": false,
+    "reason": "대본은 데이터 가이드라인을 전혀 언급하지 않아 초안 단계라는 조건을 알 수 없지만, 그 주제를 말하지 않으므로 오해를 부르지는 않는다."
+   }
+  ]
+ }
+}

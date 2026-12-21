@@ -1,0 +1,85 @@
+{
+ "id": "s016",
+ "kind": "knowledge",
+ "source_text": "훈민정음(訓民正音, 중세 한국어: 훈민정음)은 한글의 옛 이름(첫 이름)으로 세종대왕이 창제한 문자의 명칭이자 훈민정음의 창제원리와 사용법등을 해설해 놓은 책의 제목이기도 하다. 세종 25년(1443년)에 창제된후 1446년(세종 28년)에 반포된 훈민정음의 뜻은 '백성(民)을 가르치는(訓) 바른(正) 소리(音)'이며, 28개의 낱자로 구성되어 있다. 소리글자에 속하며, 배우기 쉽고 읽고 쓰기에 편리한 장점을 가지고 있다. 이 훈민정음이 우리가 지금 사용하고 있는 한글이며, 처음으로 한글이라 불리게 된 것은 1908년경이고 주시경 선생에 의해 이름이 지어진것으로 알려져 있다. 훈민정음은 반포된 초기에 '정음(正音)'으로도 불리웠고 그밖에도 언문(諺文), 언서(諺書), 반절(反切), 암클, 아햇글 등으로 불리우면서 양반들에 의해 홀대 받았다. 그러나 한자에 비해서 배우기 쉽고 읽고 쓰기가 쉬웠기 때문에 널리 보급되어 오늘날에는 한국어를 표기하는 공식문자가 되었다. 세종대왕은 훈민정음을 창제한후에 궁중에 성삼문, 신숙주, 최항, 정인지, 박팽년 등 집현전 학자들에게 명하여 해설서인 『훈민정음 해례본(訓民正音 解例本)』을 발간하도록 했다. 그러나 불행하게도 '훈민정음 해례본'은 기록에만 존재할뿐 한 권도 전해지지 않았었는데, 1940년 경상도 안동에서 약 500년만에 처음 발견되었으며 현재에는 서울 간송미술관에 소장되어 있다. 해례본은 1962년에 국보 70호로 지정되었으며 1997년에 유네스코 세계기록유산으로 지정되었다. 역사 1443년(세종 25년) 12월에 훈민정음 28자가 창제되었다. 세종은 성삼문, 신숙주, 최항, 정인지, 박팽년 등 집현전 학자들에게 해설서인 『훈민정음 해례본(訓民正音 解例本)』 발간과 <동국정운>을 편찬하도록 했으며 최항과 박팽년에게 <고금운회거요>의 번역을 명했다. 1445년(세종 27) 4월에는 훈민정음을 사용하여 악장(樂章)인 《용비어천가》를 편찬사업을 진행하였다. 1444년 2월 최만리, 신석조, 김문, 하위지, 정창손 등 집현전 내 훈민정음 반포에 반대하는 학자들은 6가지 이유를 들며 반대상소를 올렸다.",
+ "source_license": "CC BY-SA 4.0 위키백과",
+ "source_url": "https://ko.wikipedia.org/wiki/훈민정음",
+ "requested_format": "자동",
+ "start_params": {
+  "auto": null,
+  "voice": null,
+  "watermark": null,
+  "script_llm": null,
+  "target_sec": 35,
+  "title_font": null,
+  "script_mode": "rewrite",
+  "caption_font": null,
+  "script_format": null,
+  "subject_layer": null,
+  "visual_source": "video",
+  "compose_format": "recommend",
+  "hook_intensity": "medium",
+  "verbatim_split": "sentence",
+  "wide_image_fit": "cover",
+  "prompt_override": null,
+  "reading_suggest": false,
+  "template_inputs": null,
+  "captions_enabled": null,
+  "render_preset_id": null,
+  "use_source_media": true,
+  "caption_highlight": null,
+  "reuse_source_media": false,
+  "compose_format_requested": null
+ },
+ "target_sec": 35,
+ "collected_at": "2026-12-21 23:20:52",
+ "script": {
+  "id": "2e9dd100-d776-4426-b4c7-0d7beaf52c3b",
+  "text_source_id": "ab9f5c4f-c54d-4047-b6f7-66ea5449a6f2",
+  "status": "draft",
+  "full_text": "훈민정음 해례본은 기록에만 있고 한 권도 전해지지 않았어요. 그 책이 1940년 경상도 안동에서 약 500년만에 처음 발견됐죠. 세종대왕이 집현전 학자들에게 발간을 명한 창제원리와 사용법 해설서입니다. 1962년 국보 70호로, 1997년 유네스코 세계기록유산으로 지정됐어요.",
+  "sections": [
+   {
+    "role": "hook",
+    "text": "훈민정음 해례본은 기록에만 있고 한 권도 전해지지 않았어요.",
+    "estimated_sec": 6.0,
+    "ungrounded_numbers": [],
+    "ungrounded_facts": []
+   },
+   {
+    "role": "point",
+    "text": "그 책이 1940년 경상도 안동에서 약 500년만에 처음 발견됐죠.",
+    "estimated_sec": 5.7,
+    "ungrounded_numbers": [],
+    "ungrounded_facts": []
+   },
+   {
+    "role": "point",
+    "text": "세종대왕이 집현전 학자들에게 발간을 명한 창제원리와 사용법 해설서입니다.",
+    "estimated_sec": 7.6,
+    "ungrounded_numbers": [],
+    "ungrounded_facts": []
+   },
+   {
+    "role": "cta",
+    "text": "1962년 국보 70호로, 1997년 유네스코 세계기록유산으로 지정됐어요.",
+    "estimated_sec": 6.6,
+    "ungrounded_numbers": [],
+    "ungrounded_facts": []
+   }
+  ],
+  "estimated_duration_sec": 25.9,
+  "narration_sec": 21.571428571428573,
+  "narration_max_sec": 100.0,
+  "provider": "agent",
+  "error": null,
+  "translation": null,
+  "credit_quote": {
+   "credits": 7,
+   "max_credits": 9,
+   "ai_chars": 123
+  },
+  "start_translate": null
+ },
+ "applied_format": "auto"
+}

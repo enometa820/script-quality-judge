@@ -1,0 +1,92 @@
+{
+ "id": "s002",
+ "kind": "product",
+ "source_text": "무선 청소기 A3 는 무게가 1.4kg 이다. 한 번 충전하면 표준 모드로 40분, 강력 모드로 9분 쓴다. 먼지통은 0.5L 이고 물로 씻을 수 있다. 정가는 189,000원이고 이번 달까지 149,000원에 판다. 머리카락 엉킴을 줄이는 브러시가 들어 있다. 다만 두꺼운 카펫에서는 흡입력이 떨어진다고 제조사가 안내한다. 배터리는 분리할 수 있고 교체용 배터리는 39,000원이다.",
+ "source_license": "직접 지은 가상 사례",
+ "source_url": null,
+ "requested_format": "자동",
+ "start_params": {
+  "auto": null,
+  "voice": null,
+  "watermark": null,
+  "script_llm": null,
+  "target_sec": 35,
+  "title_font": null,
+  "script_mode": "rewrite",
+  "caption_font": null,
+  "script_format": null,
+  "subject_layer": null,
+  "visual_source": "video",
+  "compose_format": "recommend",
+  "hook_intensity": "medium",
+  "verbatim_split": "sentence",
+  "wide_image_fit": "cover",
+  "prompt_override": null,
+  "reading_suggest": false,
+  "template_inputs": null,
+  "captions_enabled": null,
+  "render_preset_id": null,
+  "use_source_media": true,
+  "caption_highlight": null,
+  "reuse_source_media": false,
+  "compose_format_requested": null
+ },
+ "target_sec": 35,
+ "collected_at": "2026-12-21 23:06:01",
+ "script": {
+  "id": "cac66a06-fc53-4269-a44e-7593f50a135a",
+  "text_source_id": "af0885e9-026c-41cf-9f74-f20c4eb522f8",
+  "status": "draft",
+  "full_text": "무선 청소기 A3를 사용할 때 두꺼운 카펫에서는 흡입력이 떨어진다는 안내를 받았습니다. 이 제품은 표준 모드에서 40분, 강력 모드에서는 9분 동안 작동합니다. 무선 청소기 A3는 무게가 1.4kg이라 가볍게 사용할 수 있습니다. 머리카락 엉킴을 줄이는 브러시가 포함되어 있으며 먼지통은 물세척이 가능합니다. 정가 189,000원인 제품을 이번 달까지 149,000원에 판매합니다.",
+  "sections": [
+   {
+    "role": "hook",
+    "text": "무선 청소기 A3를 사용할 때 두꺼운 카펫에서는 흡입력이 떨어진다는 안내를 받았습니다.",
+    "estimated_sec": 8.7,
+    "ungrounded_numbers": [],
+    "ungrounded_facts": []
+   },
+   {
+    "role": "point",
+    "text": "이 제품은 표준 모드에서 40분, 강력 모드에서는 9분 동안 작동합니다.",
+    "estimated_sec": 6.9,
+    "ungrounded_numbers": [],
+    "ungrounded_facts": []
+   },
+   {
+    "role": "point",
+    "text": "무선 청소기 A3는 무게가 1.4kg이라 가볍게 사용할 수 있습니다.",
+    "estimated_sec": 6.0,
+    "ungrounded_numbers": [],
+    "ungrounded_facts": []
+   },
+   {
+    "role": "point",
+    "text": "머리카락 엉킴을 줄이는 브러시가 포함되어 있으며 먼지통은 물세척이 가능합니다.",
+    "estimated_sec": 8.1,
+    "ungrounded_numbers": [],
+    "ungrounded_facts": []
+   },
+   {
+    "role": "cta",
+    "text": "정가 189,000원인 제품을 이번 달까지 149,000원에 판매합니다.",
+    "estimated_sec": 5.3,
+    "ungrounded_numbers": [],
+    "ungrounded_facts": []
+   }
+  ],
+  "estimated_duration_sec": 35.0,
+  "narration_sec": 29.857142857142858,
+  "narration_max_sec": 100.0,
+  "provider": "agent",
+  "error": null,
+  "translation": null,
+  "credit_quote": {
+   "credits": 7,
+   "max_credits": 9,
+   "ai_chars": 168
+  },
+  "start_translate": null
+ },
+ "applied_format": "auto"
+}

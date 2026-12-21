@@ -1,0 +1,56 @@
+{
+ "model": "claude-sonnet-5-5",
+ "run": 0,
+ "answer": {
+  "answers": [
+   {
+    "id": "F1",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "대본의 내용은 모두 원문에 있거나 같은 뜻의 표현이며 새로운 구체적 사실이 없다."
+   },
+   {
+    "id": "F2",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "「낫대요」는 말투일 뿐 누군가 직접 겪거나 들은 일을 새로 만들어 낸 것으로 볼 확실한 근거가 없다."
+   },
+   {
+    "id": "F3",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "「산은 남죠」는 「산이 없어지는 것은 아니다」와 뜻이 같고, 추정을 확정으로 바꾼 곳이 없다."
+   },
+   {
+    "id": "F5",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "첫 장면의 「김치가 익은 정도에 달렸다」는 주장을 신김치와 덜 익은 김치를 다룬 뒤 장면들이 뒷받침한다."
+   },
+   {
+    "id": "F6",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "원문은 지식·요리 팁 글이라 해요체를 써도 위반이 아니며, 자기 경험담을 남의 이야기로 바꾼 곳도 없다."
+   },
+   {
+    "id": "F7",
+    "violated": false,
+    "scene": 2,
+    "script_quote": "신김치에 설탕 반 작은술을 넣으면 신맛이 덜 느껴지지만 산은 남죠.",
+    "source_quote": "신김치의 신맛이 강할 때 설탕 반 작은술을 넣으면 신맛이 덜 느껴진다.",
+    "reason": "2~4장면이 설탕을 넣어도 되는지에 대한 답을 준다."
+   }
+  ]
+ }
+}

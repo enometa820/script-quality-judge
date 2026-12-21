@@ -1,0 +1,121 @@
+{
+ "id": "s044",
+ "kind": "product",
+ "style": "제품",
+ "round": 3,
+ "source_text": "접이식 독서대 '펼침'은 접으면 두께가 2cm 다. 각도는 여섯 단계로 바뀌고 가장 세우면 70도다. 책은 두께 5cm, 무게 2kg 까지 올릴 수 있고 13인치 노트북도 올라간다. 책장을 잡는 집게는 한 손으로 넘길 수 있게 만들었다고 제조사는 설명한다. 다만 16인치보다 큰 노트북은 흔들린다. 재질은 대나무이고 무게는 480g 이다. 가격은 27,000원이며 집게만 따로 사면 4,000원이다.",
+ "source_license": "직접 지은 가상 사례",
+ "source_url": null,
+ "requested_format": "자동",
+ "start_params": {
+  "auto": {
+   "enabled": true,
+   "checkpoints": [
+    "script",
+    "render"
+   ],
+   "publish_msn": null,
+   "auto_publish": false,
+   "publish_warn": false,
+   "publish_tiktok": null,
+   "publish_youtube": null,
+   "publish_instagram": null
+  },
+  "voice": {
+   "model": "supertonic-3",
+   "speed": 1.1,
+   "steps": null,
+   "voice": "F1",
+   "language": null,
+   "provider": "internal",
+   "voice_id": null,
+   "speed_mode": null,
+   "cut_silence": false,
+   "voice_style": null,
+   "instructions": null,
+   "auto_audio_tags": false,
+   "inter_section_gap_ms": null,
+   "trim_section_silence": false
+  },
+  "watermark": null,
+  "script_llm": null,
+  "target_sec": 60,
+  "title_font": null,
+  "script_mode": "rewrite",
+  "caption_font": null,
+  "script_format": null,
+  "subject_layer": null,
+  "visual_source": "video",
+  "compose_format": "recommend",
+  "hook_intensity": "medium",
+  "verbatim_split": "sentence",
+  "wide_image_fit": "cover",
+  "prompt_override": null,
+  "reading_suggest": false,
+  "template_inputs": null,
+  "captions_enabled": null,
+  "render_preset_id": null,
+  "use_source_media": true,
+  "caption_highlight": null,
+  "reuse_source_media": false,
+  "compose_format_requested": null
+ },
+ "target_sec": 60,
+ "applied_format": "auto",
+ "collected_at": "2026-12-22 04:27:03",
+ "script": {
+  "id": "0389782a-0d94-4036-97a6-ce9bb7068d6d",
+  "text_source_id": "f63f3d1c-9941-4bbd-811b-ce2a732c78fd",
+  "status": "draft",
+  "full_text": "두꺼운 책과 노트북을 동시에 올려두고 싶지만 공간이 부족해 고민인 상황이 생기곤 해요. 무거운 전공 서적이나 13인치 노트북을 안정적으로 거치하기가 쉽지 않기 때문입니다. 접이식 독서대 펼침은 두께 5cm, 무게 2kg까지 견디며 각도를 여섯 단계로 조절할 수 있습니다. 대나무 재질로 가벼운 480g이며 한 손으로 책장을 넘길 수 있는 집게가 포함되어 있습니다. 가격은 27,000원이며 집게만 따로 구매하면 4,000원입니다.",
+  "sections": [
+   {
+    "role": "hook",
+    "text": "두꺼운 책과 노트북을 동시에 올려두고 싶지만 공간이 부족해 고민인 상황이 생기곤 해요.",
+    "estimated_sec": 8.6,
+    "ungrounded_numbers": [],
+    "ungrounded_facts": []
+   },
+   {
+    "role": "point",
+    "text": "무거운 전공 서적이나 13인치 노트북을 안정적으로 거치하기가 쉽지 않기 때문입니다.",
+    "estimated_sec": 8.5,
+    "ungrounded_numbers": [],
+    "ungrounded_facts": []
+   },
+   {
+    "role": "point",
+    "text": "접이식 독서대 펼침은 두께 5cm, 무게 2kg까지 견디며 각도를 여섯 단계로 조절할 수 있습니다.",
+    "estimated_sec": 8.8,
+    "ungrounded_numbers": [],
+    "ungrounded_facts": []
+   },
+   {
+    "role": "point",
+    "text": "대나무 재질로 가벼운 480g이며 한 손으로 책장을 넘길 수 있는 집게가 포함되어 있습니다.",
+    "estimated_sec": 8.5,
+    "ungrounded_numbers": [],
+    "ungrounded_facts": []
+   },
+   {
+    "role": "cta",
+    "text": "가격은 27,000원이며 집게만 따로 구매하면 4,000원입니다.",
+    "estimated_sec": 5.3,
+    "ungrounded_numbers": [],
+    "ungrounded_facts": []
+   }
+  ],
+  "estimated_duration_sec": 39.6,
+  "narration_sec": 33.714285714285715,
+  "narration_max_sec": 100.0,
+  "provider": "agent",
+  "error": null,
+  "translation": null,
+  "credit_quote": {
+   "credits": 12,
+   "max_credits": 14,
+   "ai_chars": 186
+  },
+  "start_translate": null
+ }
+}

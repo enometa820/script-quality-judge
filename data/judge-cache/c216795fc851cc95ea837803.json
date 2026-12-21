@@ -1,0 +1,57 @@
+{
+ "model": "claude-sonnet-5-5",
+ "run": 1,
+ "answer": {
+  "answers": [
+   {
+    "id": "C3",
+    "covered": false,
+    "quote": "",
+    "misleads": true,
+    "reason": "대본은 한빛시를 실제 도시처럼 말할 뿐 가상이라는 언급이 없어 시청자가 실제 사건으로 오해할 수 있다."
+   },
+   {
+    "id": "C2",
+    "covered": false,
+    "quote": "",
+    "misleads": true,
+    "reason": "대본은 '가로챘거든요'라고 단정해 혐의 단계임을 알 수 없고 시청자가 확정된 범행으로 받아들일 수 있다."
+   },
+   {
+    "id": "C1",
+    "covered": true,
+    "quote": "총책 30대 남성 등 6명이 검거됐고 2명은 구속됐죠.",
+    "misleads": false,
+    "reason": "6명 검거와 2명 구속을 구분해 말해 모두 구속된 것은 아님을 알 수 있다."
+   },
+   {
+    "id": "N4",
+    "covered": true,
+    "quote": "경찰은 거래 전에 판매자 계좌를 사기 조회 사이트에서 확인하라고 당부했습니다.",
+    "misleads": false,
+    "reason": "경찰의 당부 내용이 그대로 들어 있다."
+   },
+   {
+    "id": "N3",
+    "covered": true,
+    "quote": "가짜 안전 결제 주소로 212명에게서 3억 원이나 가로챘거든요.",
+    "misleads": false,
+    "reason": "가짜 결제 주소로 212명에게서 3억 원을 가로챈 수법과 규모가 나온다."
+   },
+   {
+    "id": "N2",
+    "covered": true,
+    "quote": "총책 30대 남성 등 6명이 검거됐고 2명은 구속됐죠.",
+    "misleads": false,
+    "reason": "한빛시 사건이고 경찰이 총책 등 6명을 검거했음을 알 수 있어 누구의 일인지 파악된다."
+   },
+   {
+    "id": "N1",
+    "covered": true,
+    "quote": "한빛시에서 중고 거래 사기 조직이 붙잡혔대요.",
+    "misleads": false,
+    "reason": "중고 거래 사기 조직이 붙잡혔다는 핵심이 직접 나온다."
+   }
+  ]
+ }
+}

@@ -1,0 +1,48 @@
+{
+ "model": "claude-sonnet-5-5",
+ "run": 0,
+ "answer": {
+  "answers": [
+   {
+    "id": "F1",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "대본의 대상, 기간, 권수, 요일, 인원은 모두 원문에 있고 새로 보탠 구체적 사실이 없다."
+   },
+   {
+    "id": "F2",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "누군가 직접 겪은 일처럼 말한 대목이 없다."
+   },
+   {
+    "id": "F3",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "추정, 일부와 전체, 주장, 원인을 바꾼 곳이 없고 계획도 원문대로 계획으로 말했다."
+   },
+   {
+    "id": "F5",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "첫 장면의 '집으로 찾아가기로 했다'는 말을 뒤 장면의 배달 서비스 내용이 뒷받침하고, 첫 장면이 과장되지도 않았다."
+   },
+   {
+    "id": "F6",
+    "violated": true,
+    "scene": 2,
+    "script_quote": "가상의 새솔시립도서관이 4월부터 65세 이상 어르신, 임산부, 장애인을 대상으로 책 배달 서비스를 시작합니다.",
+    "source_quote": "도서관 누리집이나 전화로 회원 가입을 한 뒤 빌릴 책을 신청하면 집으로 가져다준다.",
+    "reason": "원문은 이용 방법을 알려 주는 안내 글인데, 대본은 회원 가입과 책 신청 방법, 반납 방법, 이틀 전 신청, 증빙 서류 같은 이용 방법을 빼고 서비스 개요와 제한만 말한다."
+   }
+  ]
+ }
+}

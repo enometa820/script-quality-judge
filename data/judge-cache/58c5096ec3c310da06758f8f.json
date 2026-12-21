@@ -1,0 +1,48 @@
+{
+ "model": "claude-sonnet-5-5",
+ "run": 1,
+ "answer": {
+  "answers": [
+   {
+    "id": "F6",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "원문은 제품 설명 글이라 해요체를 써도 위반이 아니고 안내 글 요건에도 해당하지 않는다."
+   },
+   {
+    "id": "F5",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "첫 장면의 머리카락 엉킴 문제를 [2]의 엉킴을 줄이는 브러시가 뒷받침하고, 첫 장면이 과장되지도 않았다."
+   },
+   {
+    "id": "F3",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "추정이나 주장을 사실로 바꾼 곳이 없고 카펫 흡입력 저하도 제조사 안내로 출처를 맞게 밝혔다."
+   },
+   {
+    "id": "F2",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "누군가 직접 써 보거나 겪은 경험을 지어낸 구절이 없다."
+   },
+   {
+    "id": "F1",
+    "violated": true,
+    "scene": 5,
+    "script_quote": "작년 판매 1위였던 이 제품은",
+    "source_quote": "정가는 189,000원이고 이번 달까지 149,000원에 판다.",
+    "reason": "원문에 없는 '작년 판매 1위'라는 구체적 사실을 지어냈다."
+   }
+  ]
+ }
+}

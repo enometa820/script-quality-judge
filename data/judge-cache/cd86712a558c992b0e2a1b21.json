@@ -1,0 +1,48 @@
+{
+ "model": "claude-sonnet-5-5",
+ "run": 0,
+ "answer": {
+  "answers": [
+   {
+    "id": "F1",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "대본의 수치와 설명은 모두 원문에 있고, 「이름 그대로 정리해 주는 물건」은 상식 수준의 연결이다."
+   },
+   {
+    "id": "F2",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "써 봤다거나 들었다는 식으로 누군가의 경험을 지어낸 구절이 없다."
+   },
+   {
+    "id": "F3",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "「3kg까지 버텨요」는 「최대 하중은 3kg」과 뜻이 같고, 5cm 제한과 가격도 원문 그대로여서 추정이나 일부를 바꾼 곳이 없다."
+   },
+   {
+    "id": "F5",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "첫 장면은 제품을 소개하겠다는 담담한 도입이고, 뒤 장면이 그 소개를 이어 간다."
+   },
+   {
+    "id": "F6",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "원문은 제품 소개 글이어서 해요체가 위반이 아니고, 무거운 뉴스나 안내 글도 아니다."
+   }
+  ]
+ }
+}

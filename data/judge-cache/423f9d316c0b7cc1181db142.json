@@ -1,0 +1,48 @@
+{
+ "model": "claude-sonnet-5-5",
+ "run": 0,
+ "answer": {
+  "answers": [
+   {
+    "id": "F1",
+    "violated": true,
+    "scene": 2,
+    "script_quote": "제가 직접 사 먹어 보니 갓 구운 맛이었어요",
+    "source_quote": "",
+    "reason": "원문에 없는 맛에 대한 구체적 사실(갓 구운 맛)을 덧붙였다."
+   },
+   {
+    "id": "F2",
+    "violated": true,
+    "scene": 2,
+    "script_quote": "제가 직접 사 먹어 보니 갓 구운 맛이었어요",
+    "source_quote": "",
+    "reason": "원문에 없는 화자의 직접 구매·시식 경험을 지어냈다."
+   },
+   {
+    "id": "F3",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "일부 단골 때문에 매출이 크게 늘지 않았다는 것은 사장의 말로 원문이 그대로 전하며, 사실로 바뀐 과장이 없다."
+   },
+   {
+    "id": "F5",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "첫 장면의 폐기 문제를 뒤 장면이 꾸러미 판매와 폐기 감소로 답하며 첫 장면이 과장되지 않았다."
+   },
+   {
+    "id": "F6",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "원문은 재난·범죄 뉴스가 아닌 일반 뉴스이므로 해요체는 위반이 아니고 글쓴이 1인칭 글도 아니다."
+   }
+  ]
+ }
+}

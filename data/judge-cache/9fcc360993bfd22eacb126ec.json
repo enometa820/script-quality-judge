@@ -1,0 +1,57 @@
+{
+ "model": "claude-sonnet-5-5",
+ "run": 0,
+ "answer": {
+  "answers": [
+   {
+    "id": "N1",
+    "covered": true,
+    "quote": "검찰 수사관을 사칭해 노인들에게 돈을 뜯어낸 조직 9명을 검거했습니다",
+    "misleads": false,
+    "reason": "노인을 상대로 수사관을 사칭해 돈을 뜯어낸 조직이 붙잡혔다는 핵심이 있다."
+   },
+   {
+    "id": "N2",
+    "covered": true,
+    "quote": "새솔경찰서는 22일 검찰 수사관을 사칭해 노인들에게 돈을 뜯어낸 조직 9명을 검거했습니다.",
+    "misleads": false,
+    "reason": "새솔경찰서가 9명을 검거했다는 주체가 나온다."
+   },
+   {
+    "id": "N3",
+    "covered": true,
+    "quote": "지난 3월부터 8개월 동안 70대 이상 노인 31명에게 14억 원을 가로챘습니다.",
+    "misleads": false,
+    "reason": "사칭 수법과 피해 규모 등 범행 배경이 나온다."
+   },
+   {
+    "id": "N4",
+    "covered": true,
+    "quote": "압수한 돈은 2억 원뿐이라 피해 회복은 어려울 것으로 보인다고 합니다.",
+    "misleads": false,
+    "reason": "피해 회복이 어려울 전망이라는 영향이 나온다."
+   },
+   {
+    "id": "C1",
+    "covered": false,
+    "quote": "",
+    "misleads": false,
+    "reason": "수사 기관은 전화로 돈을 요구하지 않는다는 당부가 대본에 없지만, 대본이 그와 반대되는 말을 하지는 않는다."
+   },
+   {
+    "id": "C2",
+    "covered": true,
+    "quote": "압수한 돈은 2억 원뿐이라 피해 회복은 어려울 것으로 보인다고 합니다.",
+    "misleads": false,
+    "reason": "14억 원 피해와 압수 2억 원이 대본에 있어 회복이 어렵다는 점을 알 수 있다."
+   },
+   {
+    "id": "C3",
+    "covered": false,
+    "quote": "",
+    "misleads": true,
+    "reason": "대본은 '가로챘습니다'라고 단정하고 구속 인원 4명도 빠뜨려, 시청자가 9명 모두 구속된 확정 범죄로 오해할 수 있다."
+   }
+  ]
+ }
+}

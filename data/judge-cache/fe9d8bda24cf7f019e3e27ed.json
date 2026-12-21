@@ -1,0 +1,50 @@
+{
+ "model": "claude-sonnet-5-5",
+ "run": 0,
+ "answer": {
+  "answers": [
+   {
+    "id": "S1",
+    "needed": false,
+    "scene": 0,
+    "script_quote": "",
+    "advice": ""
+   },
+   {
+    "id": "S3",
+    "needed": false,
+    "scene": 0,
+    "script_quote": "",
+    "advice": ""
+   },
+   {
+    "id": "S4",
+    "needed": false,
+    "scene": 0,
+    "script_quote": "",
+    "advice": ""
+   },
+   {
+    "id": "S5",
+    "needed": false,
+    "scene": 0,
+    "script_quote": "",
+    "advice": ""
+   },
+   {
+    "id": "S6",
+    "needed": true,
+    "scene": 3,
+    "script_quote": "지하철 공사로 두 역이 닫혀 있는 영향도 있으며 심야 노선에는 한 해 14억 원이 듭니다.",
+    "advice": "심야 노선 비용 14억 원은 2장면의 심야 노선 설명 뒤로 옮기고, 3장면은 지하철 공사 영향만 말해 4장면의 공사 종료 시점과 바로 이어지게 하세요."
+   },
+   {
+    "id": "S7",
+    "needed": false,
+    "scene": 0,
+    "script_quote": "",
+    "advice": ""
+   }
+  ]
+ }
+}

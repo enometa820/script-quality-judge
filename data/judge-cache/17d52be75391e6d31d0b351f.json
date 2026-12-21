@@ -1,0 +1,36 @@
+{
+ "model": "claude-sonnet-5-5",
+ "run": 0,
+ "answer": {
+  "answers": [
+   {
+    "id": "S1",
+    "needed": false,
+    "scene": 0,
+    "script_quote": "",
+    "advice": ""
+   },
+   {
+    "id": "S3",
+    "needed": false,
+    "scene": 0,
+    "script_quote": "",
+    "advice": ""
+   },
+   {
+    "id": "S4",
+    "needed": false,
+    "scene": 0,
+    "script_quote": "",
+    "advice": ""
+   },
+   {
+    "id": "S5",
+    "needed": true,
+    "scene": 2,
+    "script_quote": "소방청은 24일부터 내년 1월 3일까지 소방안전대책을 추진합니다.",
+    "advice": "앞뒤 장면이 '~해요', '~죠'인데 여기만 '~합니다'로 바뀌어 어색하고 '소방안전대책'도 1장면의 '안전 점검'과 겹치니, '소방청이 24일부터 내년 1월 3일까지 특별 안전 대책을 펼쳐요'처럼 말투와 표현을 맞추세요."
+   }
+  ]
+ }
+}

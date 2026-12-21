@@ -1,0 +1,48 @@
+{
+ "model": "claude-sonnet-5-5",
+ "run": 0,
+ "answer": {
+  "answers": [
+   {
+    "id": "F1",
+    "violated": true,
+    "scene": 3,
+    "script_quote": "석 달 뒤 버리는 빵은 하루 2개로 줄었어요.",
+    "source_quote": "폐기는 하루 평균 23개에서 5개로 줄었다.",
+    "reason": "원문은 폐기가 하루 5개로 줄었다고 했는데 대본은 2개라는 원문에 없는 숫자를 말한다."
+   },
+   {
+    "id": "F2",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "대본에 누군가 직접 겪은 경험으로 바뀐 표현이 없다."
+   },
+   {
+    "id": "F3",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "매출이 크게 늘지 않았다는 것은 원문에서 사장의 말로 전해진 내용이고, 대본도 '대신 기다려서 ~않았대요'로 전해 들은 말투를 유지해 사실을 단정으로 바꾸지 않았다."
+   },
+   {
+    "id": "F5",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "첫 장면의 폐기 문제를 뒤 장면이 꾸러미 판매와 폐기 감소로 이어 답하며 첫 장면이 과장되지 않았다."
+   },
+   {
+    "id": "F6",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "원문은 사망·재난·범죄 피해를 다루는 뉴스가 아니라 일반 생활 뉴스여서 해요체가 위반이 아니다."
+   }
+  ]
+ }
+}

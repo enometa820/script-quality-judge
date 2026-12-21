@@ -1,0 +1,85 @@
+{
+ "id": "s015",
+ "kind": "knowledge",
+ "source_text": "번개(영어: lightning)는 구름과 구름, 구름과 대지 사이에서 일어나는 방전 현상이다. 특히 큰 소리를 내는 천둥이 동반된다. 대기 내부의 대전된 부분은 낙뢰를 통해서 일시적으로 안정화되며 특히 지표면의 물체를 맞췄을 경우 낙뢰라고 표현한다. 이 번개에는 3가지 종류가 있는데, 한 구름의 내부에서 발생하는 것, 구름과 다른 구름 사이에서 발생하는 것, 그리고 마지막으로 구름과 지표면 사이에서 발생하는 것으로 나뉜다. 하지만 구름과 지표면 사이에 발생하는 번개를 제외하고는 아직 많은 연구가 진행되어 있지 않다. 구름과 지표면 사이의 번개 구름과 지표면 사이의 번개(Cloud to Ground, CG)에서 전기장이 형성되기 위해서는 뇌운이라는 음으로 대전된 기초가 필요하다. 뇌운이 음으로 대전되어 있으면 그에 따라 지표면에는 양의 전하가 대전되게 된다. 이 두 부분이 서로 다른 극성으로 대전되어있기 때문에, 전기장이 형성되고, 이 전하의 양이 증가하게 되면 그에 따라 전기장의 세기도 증가하게 된다. 이 전기장의 세기가 대기의 부도체적인 특성을 능가하게 되면, 뇌운에서 지표면으로 방전 현상, 즉 뇌격이 발생하게 된다. 이 뇌격은 실제로는 매우 복잡한 과정을 거쳐서 일어나게 된다. 먼저 구름과 지표면 사이의 번개가 생성되기 위해서는 뇌운에 있는 음전하가 하강하는 선구적인 형태가 나타난다. 이 상태에서 이온화된 공기의 채널이 뇌운의 음으로 대전된 부분에서 나타난다. 이를 리더(Leader)라고 부른다. 리더는 밀집된 전하의 지역을 이동할 수 있는 부분 이온화 된 기체들의 전도성 통로를 의미한다. 음으로 대전된 리더는 지표면을 향해서 움직이고, 양으로 대전된 리더는 그 반대방향으로 탐색한다. 리더들은 종종 나뉘면서 나무의 가지와 같은 형상을 만들게 되는데, 특히 음의 리더의 경우 불연속적인 형태로 진행하게 되고 이를 계단형 선도라고 한다. 그 다음으로는 위로 올라가는 상승기류인데, 계단형 선도들이 지표면에 도달하면, 지표에 존재하는 양의 전하들은 전기장의 세기를 증가시킨다. 만약 이 전기장이 충분히 강하면, 상승기류, 즉 양으로 대전된 이온 통로가 이 점들에서 형성된다.",
+ "source_license": "CC BY-SA 4.0 위키백과",
+ "source_url": "https://ko.wikipedia.org/wiki/번개",
+ "requested_format": "자동",
+ "start_params": {
+  "auto": null,
+  "voice": null,
+  "watermark": null,
+  "script_llm": null,
+  "target_sec": 35,
+  "title_font": null,
+  "script_mode": "rewrite",
+  "caption_font": null,
+  "script_format": null,
+  "subject_layer": null,
+  "visual_source": "video",
+  "compose_format": "recommend",
+  "hook_intensity": "medium",
+  "verbatim_split": "sentence",
+  "wide_image_fit": "cover",
+  "prompt_override": null,
+  "reading_suggest": false,
+  "template_inputs": null,
+  "captions_enabled": null,
+  "render_preset_id": null,
+  "use_source_media": true,
+  "caption_highlight": null,
+  "reuse_source_media": false,
+  "compose_format_requested": null
+ },
+ "target_sec": 35,
+ "collected_at": "2026-12-21 23:19:43",
+ "script": {
+  "id": "c72dcedd-3300-4ca0-bb23-6433a60c5258",
+  "text_source_id": "a472ea75-77ea-47bf-ac55-11bcd5a5182e",
+  "status": "draft",
+  "full_text": "공기는 전기가 잘 통하지 않는데 번개는 지표면으로 향해요. 음으로 대전된 뇌운과 양으로 대전된 지표면 사이에 전기장이 생기죠. 전하가 늘어 전기장이 대기의 부도체적 특성을 능가하면 방전이 발생합니다. 다만 구름과 지표면 사이 외의 번개는 아직 연구가 많지 않대요.",
+  "sections": [
+   {
+    "role": "hook",
+    "text": "공기는 전기가 잘 통하지 않는데 번개는 지표면으로 향해요.",
+    "estimated_sec": 5.7,
+    "ungrounded_numbers": [],
+    "ungrounded_facts": []
+   },
+   {
+    "role": "point",
+    "text": "음으로 대전된 뇌운과 양으로 대전된 지표면 사이에 전기장이 생기죠.",
+    "estimated_sec": 6.7,
+    "ungrounded_numbers": [],
+    "ungrounded_facts": []
+   },
+   {
+    "role": "point",
+    "text": "전하가 늘어 전기장이 대기의 부도체적 특성을 능가하면 방전이 발생합니다.",
+    "estimated_sec": 7.4,
+    "ungrounded_numbers": [],
+    "ungrounded_facts": []
+   },
+   {
+    "role": "point",
+    "text": "다만 구름과 지표면 사이 외의 번개는 아직 연구가 많지 않대요.",
+    "estimated_sec": 6.0,
+    "ungrounded_numbers": [],
+    "ungrounded_facts": []
+   }
+  ],
+  "estimated_duration_sec": 25.7,
+  "narration_sec": 20.571428571428573,
+  "narration_max_sec": 100.0,
+  "provider": "agent",
+  "error": null,
+  "translation": null,
+  "credit_quote": {
+   "credits": 7,
+   "max_credits": 9,
+   "ai_chars": 112
+  },
+  "start_translate": null
+ },
+ "applied_format": "auto"
+}

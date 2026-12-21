@@ -1,0 +1,57 @@
+{
+ "model": "claude-sonnet-5-5",
+ "run": 1,
+ "answer": {
+  "answers": [
+   {
+    "id": "C3",
+    "covered": true,
+    "quote": "두꺼운 카펫에서는 흡입력이 떨어진다는 안내를 받았습니다",
+    "misleads": false,
+    "reason": "대본 [1]이 두꺼운 카펫에서 흡입력이 떨어진다고 직접 말한다."
+   },
+   {
+    "id": "C2",
+    "covered": true,
+    "quote": "이번 달까지 149,000원에 판매합니다",
+    "misleads": false,
+    "reason": "149,000원이 이번 달까지라는 기한이 대본에 있다."
+   },
+   {
+    "id": "C1",
+    "covered": true,
+    "quote": "강력 모드에서는 9분 동안 작동합니다",
+    "misleads": false,
+    "reason": "강력 모드 9분이 대본에 있고 충전 기준은 문맥상 이해되며 핵심이 전달된다."
+   },
+   {
+    "id": "N4",
+    "covered": true,
+    "quote": "두꺼운 카펫에서는 흡입력이 떨어진다는 안내를 받았습니다",
+    "misleads": false,
+    "reason": "쓰기 어려운 경우인 두꺼운 카펫이 대본에 나온다."
+   },
+   {
+    "id": "N3",
+    "covered": true,
+    "quote": "정가 189,000원인 제품을 이번 달까지 149,000원에 판매합니다",
+    "misleads": false,
+    "reason": "정가, 할인가, 기한이 모두 대본에 있다."
+   },
+   {
+    "id": "N2",
+    "covered": true,
+    "quote": "표준 모드에서 40분, 강력 모드에서는 9분 동안 작동합니다",
+    "misleads": false,
+    "reason": "표준 모드 40분 사용 시간이 대본에 있다."
+   },
+   {
+    "id": "N1",
+    "covered": true,
+    "quote": "머리카락 엉킴을 줄이는 브러시가 포함되어 있으며",
+    "misleads": false,
+    "reason": "머리카락 엉킴을 줄여 준다는 뜻이 대본에 있다."
+   }
+  ]
+ }
+}

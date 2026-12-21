@@ -1,0 +1,56 @@
+{
+ "model": "claude-sonnet-5-5",
+ "run": 1,
+ "answer": {
+  "answers": [
+   {
+    "id": "F7",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "3장면에서 집게로 상판 아래에 고정해 수납한다는 해결이 나온다."
+   },
+   {
+    "id": "F6",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "제품 소개 글이라 해요체 여부와 상관없고 경험담이나 무거운 뉴스, 안내 글에도 해당하지 않는다."
+   },
+   {
+    "id": "F5",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "첫 장면의 전선 걸림 문제를 뒤 장면이 정리함으로 받아 해결하며 과장도 없다."
+   },
+   {
+    "id": "F3",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "추정이나 주장을 확정으로 바꾼 곳이 없다."
+   },
+   {
+    "id": "F2",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "1장면은 원문의 걸린다는 서술을 옮긴 것이고 새로운 체험을 지어내지 않았다."
+   },
+   {
+    "id": "F1",
+    "violated": true,
+    "scene": 2,
+    "script_quote": "바닥에 흩어진 전선들은 먼지가 쌓이기 쉽고 이동할 때마다 불편을 줬죠.",
+    "source_quote": "멀티탭과 어댑터가 바닥에 뒤엉켜 청소할 때마다 걸린다.",
+    "reason": "원문에 없는 먼지가 쌓인다는 문제와 이동 시 불편이라는 구체적 사실을 덧붙였다."
+   }
+  ]
+ }
+}

@@ -1,0 +1,50 @@
+{
+ "model": "claude-sonnet-5-5",
+ "run": 0,
+ "answer": {
+  "answers": [
+   {
+    "id": "S1",
+    "needed": false,
+    "scene": 0,
+    "script_quote": "",
+    "advice": ""
+   },
+   {
+    "id": "S3",
+    "needed": false,
+    "scene": 0,
+    "script_quote": "",
+    "advice": ""
+   },
+   {
+    "id": "S4",
+    "needed": false,
+    "scene": 0,
+    "script_quote": "",
+    "advice": ""
+   },
+   {
+    "id": "S5",
+    "needed": true,
+    "scene": 4,
+    "script_quote": "다만 일부 단골이 정가 대신 꾸러미를 기다렸는데도 매출은 크게 늘었대요.",
+    "advice": "'기다렸는데도 매출은 늘었다'는 앞뒤가 맞지 않아 귀로 들으면 헷갈리니, '일부 단골이 정가 대신 꾸러미를 기다려서 정가 빵 매출이 줄었어요'처럼 다음 장면의 제한 이유와 이어지게 고친다."
+   },
+   {
+    "id": "S6",
+    "needed": false,
+    "scene": 0,
+    "script_quote": "",
+    "advice": ""
+   },
+   {
+    "id": "S7",
+    "needed": false,
+    "scene": 0,
+    "script_quote": "",
+    "advice": ""
+   }
+  ]
+ }
+}

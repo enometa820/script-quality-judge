@@ -1,0 +1,93 @@
+{
+ "id": "s024",
+ "kind": "blog",
+ "source_text": "퇴사하고 제주에서 한 달을 살았다. 숙소는 78만 원, 식비는 52만 원, 차 빌리는 데 61만 원이 들었다. 합치면 191만 원이다. 첫 주는 매일 바다에 갔고 둘째 주부터는 빨래와 장보기가 하루를 채웠다. 비가 11일 왔다. 쉬러 갔는데 일상이 따라왔다는 생각이 들었다. 다시 간다면 한 달이 아니라 열흘만 갈 것 같다.",
+ "source_license": "직접 지은 가상 사례",
+ "source_url": null,
+ "requested_format": "발언-반응",
+ "start_params": {
+  "auto": null,
+  "voice": null,
+  "watermark": null,
+  "script_llm": null,
+  "target_sec": 35,
+  "title_font": null,
+  "script_mode": "rewrite",
+  "caption_font": null,
+  "script_format": "quote_react",
+  "subject_layer": null,
+  "visual_source": "video",
+  "compose_format": "recommend",
+  "hook_intensity": "medium",
+  "verbatim_split": "sentence",
+  "wide_image_fit": "cover",
+  "prompt_override": null,
+  "reading_suggest": false,
+  "template_inputs": null,
+  "captions_enabled": null,
+  "render_preset_id": null,
+  "use_source_media": true,
+  "caption_highlight": null,
+  "reuse_source_media": false,
+  "compose_format_requested": null
+ },
+ "target_sec": 35,
+ "collected_at": "2026-12-21 23:10:53",
+ "script": {
+  "id": "b4ae5266-3e03-45cb-b77c-f807571669f4",
+  "text_source_id": "dfc65e26-4ecc-47ab-a126-b535daf2dfb7",
+  "status": "draft",
+  "full_text": "퇴사 후 제주에서 한 달을 살았는데 비용이 191만 원이나 들었어요. 글쓴이는 숙소비 78만 원과 식비 52만 원에 렌트비 61만 원을 썼습니다. 첫 주는 바다에 매일 갔지만 둘째 주부터는 빨래와 장보기가 일상을 채웠죠. 비가 11일이나 오는 동안 쉬러 간 곳에 일상이 따라왔다는 생각이 들었답니다. 다시 간다면 한 달이 아니라 열흘만 갈 것 같다고 했어요.",
+  "sections": [
+   {
+    "role": "hook",
+    "text": "퇴사 후 제주에서 한 달을 살았는데 비용이 191만 원이나 들었어요.",
+    "estimated_sec": 6.3,
+    "ungrounded_numbers": [],
+    "ungrounded_facts": []
+   },
+   {
+    "role": "point",
+    "text": "글쓴이는 숙소비 78만 원과 식비 52만 원에 렌트비 61만 원을 썼습니다.",
+    "estimated_sec": 7.1,
+    "ungrounded_numbers": [],
+    "ungrounded_facts": []
+   },
+   {
+    "role": "point",
+    "text": "첫 주는 바다에 매일 갔지만 둘째 주부터는 빨래와 장보기가 일상을 채웠죠.",
+    "estimated_sec": 7.1,
+    "ungrounded_numbers": [],
+    "ungrounded_facts": []
+   },
+   {
+    "role": "point",
+    "text": "비가 11일이나 오는 동안 쉬러 간 곳에 일상이 따라왔다는 생각이 들었답니다.",
+    "estimated_sec": 7.5,
+    "ungrounded_numbers": [],
+    "ungrounded_facts": []
+   },
+   {
+    "role": "cta",
+    "text": "다시 간다면 한 달이 아니라 열흘만 갈 것 같다고 했어요.",
+    "estimated_sec": 5.2,
+    "ungrounded_numbers": [],
+    "ungrounded_facts": []
+   }
+  ],
+  "estimated_duration_sec": 33.3,
+  "narration_sec": 28.0,
+  "narration_max_sec": 100.0,
+  "provider": "agent",
+  "error": null,
+  "translation": null,
+  "credit_quote": {
+   "credits": 7,
+   "max_credits": 9,
+   "ai_chars": 148
+  },
+  "start_translate": null
+ },
+ "note": "수집 중 앞 글이 입력창에 남아 s010 원문으로 만들어진 대본. 원문을 바로잡아 s010 의 형식 비교용으로 남긴다",
+ "applied_format": "quote_react"
+}

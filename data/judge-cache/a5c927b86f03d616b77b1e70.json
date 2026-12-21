@@ -1,0 +1,48 @@
+{
+ "model": "claude-sonnet-5-5",
+ "run": 1,
+ "answer": {
+  "answers": [
+   {
+    "id": "F6",
+    "violated": true,
+    "scene": 2,
+    "script_quote": "글쓴이는 키오스크 앞에서 표를 끊는 게 쑥스러워 한참을 서 있었다고 합니다.",
+    "source_quote": "표를 한 장만 끊는 게 괜히 민망해서 키오스크 앞에서 한참 서 있었다.",
+    "reason": "원문은 글쓴이가 자기 경험을 자기 목소리로 쓴 글인데, 장면 2가 「글쓴이는 ~다고 합니다」로 남의 이야기처럼 옮겨 말투를 바꿨다."
+   },
+   {
+    "id": "F5",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "첫 장면은 혼자 영화관에 간 경험을 말하고 뒤 장면들이 그 경험을 이어 가며 뒷받침하며, 첫 장면이 과장되지도 않았다."
+   },
+   {
+    "id": "F3",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "추정, 일부, 주장, 인과를 바꾼 곳이 없고 '쑥스러워'도 '민망해서'와 뜻이 같다."
+   },
+   {
+    "id": "F2",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "대본의 경험은 모두 원문 화자가 실제로 겪었다고 한 일이며 새로 만든 경험이 없다."
+   },
+   {
+    "id": "F1",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "대본의 숫자와 사실(서른다섯, 여섯 명, 다음 달, 팝콘)은 모두 원문에 있고 새로 보탠 구체적 사실이 없다."
+   }
+  ]
+ }
+}

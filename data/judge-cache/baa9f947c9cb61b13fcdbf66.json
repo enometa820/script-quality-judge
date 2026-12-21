@@ -1,0 +1,43 @@
+{
+ "model": "claude-sonnet-5-5",
+ "run": 0,
+ "answer": {
+  "answers": [
+   {
+    "id": "N1",
+    "covered": false,
+    "quote": "",
+    "misleads": false,
+    "reason": "대본은 대전에 전국 3번째 복합지원센터가 개소했다는 사실을 말하지 않고 내년 계획만 말한다."
+   },
+   {
+    "id": "N2",
+    "covered": true,
+    "quote": "내년부터 복합지원 이용자에게 공공임대 등 주거복지서비스 연계를 공식 개시합니다.",
+    "misleads": false,
+    "reason": "서민금융 복합지원 이용자가 대상임을 알 수 있다."
+   },
+   {
+    "id": "N3",
+    "covered": false,
+    "quote": "",
+    "misleads": false,
+    "reason": "금융·고용·복지를 한 곳에서 지원하려는 배경이 대본에 없다."
+   },
+   {
+    "id": "N4",
+    "covered": true,
+    "quote": "내년부터 복합지원 이용자에게 공공임대 등 주거복지서비스 연계를 공식 개시합니다.",
+    "misleads": false,
+    "reason": "내년부터 주거복지서비스 연계가 시작된다는 다음 일이 나와 있다."
+   },
+   {
+    "id": "C1",
+    "covered": true,
+    "quote": "신용카드와 햇살론카드 발급이 모두 어려운 이용자용 카드 출시도 추진하죠.",
+    "misleads": false,
+    "reason": "추진 중이라는 점과 대상(두 카드 모두 발급이 어려운 이용자)이 대본에 들어 있다."
+   }
+  ]
+ }
+}

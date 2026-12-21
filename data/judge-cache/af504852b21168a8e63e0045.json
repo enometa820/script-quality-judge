@@ -1,0 +1,48 @@
+{
+ "model": "claude-sonnet-5-5",
+ "run": 0,
+ "answer": {
+  "answers": [
+   {
+    "id": "F1",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "무게, 충전 시간, 가격, 브러시 특징 모두 원문과 일치하고 새로 보탠 사실이 없다."
+   },
+   {
+    "id": "F2",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "써 봤다거나 들었다는 식의 경험을 꾸며 낸 구절이 없다."
+   },
+   {
+    "id": "F3",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "\"엉킴을 줄이는\"은 원문과 같은 정도이고, 추정이나 주장을 사실로 바꾼 곳이 없다."
+   },
+   {
+    "id": "F5",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "첫 장면의 머리카락 엉킴 문제를 장면 2의 엉킴 줄이는 브러시가 받아 주고, 첫 장면이 뒤보다 과장되지 않았다."
+   },
+   {
+    "id": "F6",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "원문은 제품 소개 글이라 해요체를 써도 위반이 아니고, 경험담이나 안내 글 유형도 아니다."
+   }
+  ]
+ }
+}

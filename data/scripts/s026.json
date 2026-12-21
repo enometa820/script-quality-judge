@@ -1,0 +1,121 @@
+{
+ "id": "s026",
+ "kind": "news",
+ "style": "정책",
+ "round": 2,
+ "source_text": "내년부터 대학생 6만 명이 월 230만 원 정도를 받으며 취업에 필요한 첫 경력을 쌓는다. 전공이나 희망 직무에 맞춰 기업 등에서 최대 1년간 실습하고 학점도 인정받는다. 교육부와 한국산업기술진흥원은 '2027년 대학생 첫 경력 지원 사업(프로젝트)'을 공고하고 참여대학을 모집한다고 21일 밝혔다. 서울 중구 대한상공회의소에서 열린 2026 청년 커리어 페어에서 구직자들이 입장하고 있다. 2026.12.7. (ⓒ뉴스1, 무단 전재-재배포 금지) 최근 기업의 경력직 선호와 수시채용 확대로 취업 과정에서 직무 경험의 중요성이 커짐에 따라 대학 재학 단계부터 첫 경력 형성을 지원한다. 2027년에는 총 4650억 원을 투입해 대학생 4만 명, 전문대학생 2만 명 등 총 6만 명의 현장실습을 지원한다. 학생에 대한 직접적인 지원 외에도 기업과 대학의 현장실습 참여 여건도 개선한다. 학생은 전공과 희망 직무에 맞는 현장실습에 참여해 학교에서 배운 지식과 기술을 실제 업무에 적용하고 취업에 필요한 직무역량을 키울 수 있다. 현장실습은 대학의 정규 교육과정으로 운영하며, 이를 이수한 학생은 소속 대학의 기준에 따라 학점을 인정받는다. 지원 대상은 대학·전문대학에 재학 중인 만 15세 이상 34세 이하의 미취업 청년이며, 실습 기간은 최소 1개월에서 최대 12개월이다. 참여 학생은 월 230만 원 내외의 실습지원비(최저임금 이상)와 월 10만 원의 학생 참여비를 지원받아 경제적 부담을 줄이며 현장실습에 참여할 수 있다. 또한 현장실습 이수 학생에게는 실습 기간과 수행 직무 등을 담은 '첫 경력 인증서'를 발급해 해당 직무 경험을 취업 과정에 활용할 수 있도록 한다. 기업 등 실습 기관에 대한 정부의 실습지원비 지원 한도는 최저임금의 25%에서 50%로 확대하고, 원활한 직무교육과 현장 지도를 위해 학생 1인당 월 10만 원의 현장지도(멘토링)비를 추가로 지원한다. 현장실습 운영 정도에 따라 산학협력 실적(마일리지)을 적립하고, 우수 참여 기업에는 산학협력 관련 지원사업 신청 때 가점 등의 혜택을 제공한다. 대학에는 현장실습을 안정적이고 체계적으로 운영할 수 있도록 운영비 총 540억 원을 지원하며, 대학은 이를 전담 인력 확보, 실습 기관 발굴, 학생 지도 및 안전관리, 취업 지원 등에 자율적으로 활용할 수 있다. 아울러 교육부는 중앙·지역 현장실습지원센터를 구축·운영해 대학의 실습 기관 발굴·연계를 지원한다. 이를 통해 대학은 더 많은 학생에게 전공과 희망 직무에 맞는 실습 기회를 제공할 수 있을 것으로 기대된다.",
+ "source_license": "공공누리 제1유형(텍스트)",
+ "source_url": "https://www.korea.kr/news/policyNewsView.do?newsId=148978416",
+ "requested_format": "자동",
+ "start_params": {
+  "auto": {
+   "enabled": true,
+   "checkpoints": [
+    "script",
+    "render"
+   ],
+   "publish_msn": null,
+   "auto_publish": false,
+   "publish_warn": false,
+   "publish_tiktok": null,
+   "publish_youtube": null,
+   "publish_instagram": null
+  },
+  "voice": {
+   "model": "supertonic-3",
+   "speed": 1.1,
+   "steps": null,
+   "voice": "F1",
+   "language": null,
+   "provider": "internal",
+   "voice_id": null,
+   "speed_mode": null,
+   "cut_silence": false,
+   "voice_style": null,
+   "instructions": null,
+   "auto_audio_tags": false,
+   "inter_section_gap_ms": null,
+   "trim_section_silence": false
+  },
+  "watermark": null,
+  "script_llm": null,
+  "target_sec": 60,
+  "title_font": null,
+  "script_mode": "rewrite",
+  "caption_font": null,
+  "script_format": null,
+  "subject_layer": null,
+  "visual_source": "video",
+  "compose_format": "recommend",
+  "hook_intensity": "medium",
+  "verbatim_split": "sentence",
+  "wide_image_fit": "cover",
+  "prompt_override": null,
+  "reading_suggest": false,
+  "template_inputs": null,
+  "captions_enabled": null,
+  "render_preset_id": null,
+  "use_source_media": true,
+  "caption_highlight": null,
+  "reuse_source_media": false,
+  "compose_format_requested": null
+ },
+ "target_sec": 60,
+ "applied_format": "auto",
+ "collected_at": "2026-12-22 03:00:16",
+ "script": {
+  "id": "ebbbebda-8b38-45d9-a5b5-a1a7a14a06be",
+  "text_source_id": "b6804fde-1caf-4d0c-88c7-f14e4ff3fee1",
+  "status": "draft",
+  "full_text": "취업을 위해 직무 경험이 중요해진 상황에서 대학 재학 단계부터 첫 경력을 쌓는 방법이 있어요. 교육부와 한국산업기술진흥원은 2027년부터 대학생 6만 명에게 현장실습을 지원한다고 발표했습니다. 학생은 전공에 맞는 실습을 하며 월 230만 원 내외의 지원비와 학점을 동시에 받을 수 있습니다. 실습을 마친 학생에게는 직무 경험을 증빙할 첫 경력 인증서가 발급됩니다. 정부는 총 4650억 원을 투입해 기업과 대학의 실습 환경도 함께 개선할 계획입니다.",
+  "sections": [
+   {
+    "role": "hook",
+    "text": "취업을 위해 직무 경험이 중요해진 상황에서 대학 재학 단계부터 첫 경력을 쌓는 방법이 있어요.",
+    "estimated_sec": 9.0,
+    "ungrounded_numbers": [],
+    "ungrounded_facts": []
+   },
+   {
+    "role": "point",
+    "text": "교육부와 한국산업기술진흥원은 2027년부터 대학생 6만 명에게 현장실습을 지원한다고 발표했습니다.",
+    "estimated_sec": 10.3,
+    "ungrounded_numbers": [],
+    "ungrounded_facts": []
+   },
+   {
+    "role": "point",
+    "text": "학생은 전공에 맞는 실습을 하며 월 230만 원 내외의 지원비와 학점을 동시에 받을 수 있습니다.",
+    "estimated_sec": 8.9,
+    "ungrounded_numbers": [],
+    "ungrounded_facts": []
+   },
+   {
+    "role": "point",
+    "text": "실습을 마친 학생에게는 직무 경험을 증빙할 첫 경력 인증서가 발급됩니다.",
+    "estimated_sec": 7.1,
+    "ungrounded_numbers": [],
+    "ungrounded_facts": []
+   },
+   {
+    "role": "cta",
+    "text": "정부는 총 4650억 원을 투입해 기업과 대학의 실습 환경도 함께 개선할 계획입니다.",
+    "estimated_sec": 7.8,
+    "ungrounded_numbers": [],
+    "ungrounded_facts": []
+   }
+  ],
+  "estimated_duration_sec": 43.1,
+  "narration_sec": 35.285714285714285,
+  "narration_max_sec": 100.0,
+  "provider": "agent",
+  "error": null,
+  "translation": null,
+  "credit_quote": {
+   "credits": 12,
+   "max_credits": 14,
+   "ai_chars": 192
+  },
+  "start_translate": null
+ }
+}

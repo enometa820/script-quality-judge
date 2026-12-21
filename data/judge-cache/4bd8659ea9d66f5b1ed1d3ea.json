@@ -1,0 +1,64 @@
+{
+ "model": "claude-sonnet-5-5",
+ "run": 2,
+ "answer": {
+  "answers": [
+   {
+    "id": "N1",
+    "covered": true,
+    "quote": "가상의 새솔시립도서관이 4월부터 65세 이상 어르신, 임산부, 장애인을 대상으로 책 배달 서비스를 시작합니다.",
+    "misleads": false,
+    "reason": "4월부터 책 배달 서비스를 시작한다고 직접 말한다."
+   },
+   {
+    "id": "N2",
+    "covered": true,
+    "quote": "가상의 새솔시립도서관이 4월부터",
+    "misleads": false,
+    "reason": "주체가 새솔시립도서관임이 분명하다."
+   },
+   {
+    "id": "N3",
+    "covered": true,
+    "quote": "도서관에 가기 힘든 분들을 위해 도서관이 직접 집으로 찾아가기로 했어요.",
+    "misleads": false,
+    "reason": "도서관에 가기 힘든 사람들을 위한 것이라는 배경이 나온다."
+   },
+   {
+    "id": "N4",
+    "covered": true,
+    "quote": "도서관은 올해 300명까지 신청을 받고 이용이 많으면 내년에 인원을 늘릴 계획입니다.",
+    "misleads": false,
+    "reason": "올해 300명 제한과 내년 확대 계획이 모두 있다."
+   },
+   {
+    "id": "C1",
+    "covered": true,
+    "quote": "65세 이상 어르신, 임산부, 장애인을 대상으로",
+    "misleads": false,
+    "reason": "대상이 세 부류임이 대본에 나온다."
+   },
+   {
+    "id": "C2",
+    "covered": false,
+    "quote": "",
+    "misleads": false,
+    "reason": "화요일과 금요일은 있으나 신청이 배달 이틀 전까지라는 조건이 없고, 이 빠진 부분 때문에 틀린 결론을 내릴 말은 대본에 없다."
+   },
+   {
+    "id": "C3",
+    "covered": false,
+    "quote": "",
+    "misleads": true,
+    "reason": "증빙 서류 안내가 없어, 대본만 듣고 가입하러 간 임산부나 장애인이 서류가 없어 헛걸음할 수 있다."
+   },
+   {
+    "id": "C4",
+    "covered": true,
+    "quote": "올해 300명까지 신청을 받고",
+    "misleads": false,
+    "reason": "올해 300명까지만 받는다는 제한이 나온다."
+   }
+  ]
+ }
+}

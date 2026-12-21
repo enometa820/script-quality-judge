@@ -1,0 +1,48 @@
+{
+ "model": "claude-sonnet-5-5",
+ "run": 1,
+ "answer": {
+  "answers": [
+   {
+    "id": "F6",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "1인칭 경험담의 말투를 그대로 살린 구어체 독백이고 뉴스나 안내 글이 아니라서 위반이 아니다."
+   },
+   {
+    "id": "F5",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "첫 장면의 우산 분실을 뒤 장면들이 찾는 과정과 감정으로 이어 가며 과장 없이 답한다."
+   },
+   {
+    "id": "F3",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "추정을 확정으로 바꾸거나 일부를 전체로 만든 곳이 없고 '마음이 쓰여서 갔다'는 연결도 위반이라 할 확실한 근거가 못 된다."
+   },
+   {
+    "id": "F2",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "대본의 모든 경험은 원문 화자가 직접 겪었다고 한 일이라 없던 경험이 생기지 않았다."
+   },
+   {
+    "id": "F1",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "숫자(3년, 열한 개, 여섯 번째)와 사건이 모두 원문과 같고 새 사실이 없다. '퇴근하자마자'는 '퇴근하고'와 뜻이 크게 다르지 않다."
+   }
+  ]
+ }
+}

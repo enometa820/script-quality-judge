@@ -1,0 +1,50 @@
+{
+ "model": "claude-sonnet-5-5",
+ "run": 0,
+ "answer": {
+  "answers": [
+   {
+    "id": "S1",
+    "needed": false,
+    "scene": 0,
+    "script_quote": "",
+    "advice": ""
+   },
+   {
+    "id": "S3",
+    "needed": false,
+    "scene": 0,
+    "script_quote": "",
+    "advice": ""
+   },
+   {
+    "id": "S4",
+    "needed": true,
+    "scene": 4,
+    "script_quote": "멀티탭 하나와 어댑터 네 개까지 들어가는 이 제품의 가격은 21,000원입니다.",
+    "advice": "가격으로 끝내지 말고 어디서 살 수 있는지나 지금 해볼 행동을 한마디 덧붙여 맺으세요."
+   },
+   {
+    "id": "S5",
+    "needed": true,
+    "scene": 2,
+    "script_quote": "바닥에 흩어진 전선들은 먼지가 쌓이기 쉽고 이동할 때마다 불편을 줬죠.",
+    "advice": "1장면의 바닥 전선 얘기를 되풀이하지 말고, 먼지나 화재 위험처럼 새로운 불편 하나를 구체적으로 말하세요."
+   },
+   {
+    "id": "S6",
+    "needed": false,
+    "scene": 0,
+    "script_quote": "",
+    "advice": ""
+   },
+   {
+    "id": "S7",
+    "needed": false,
+    "scene": 0,
+    "script_quote": "",
+    "advice": ""
+   }
+  ]
+ }
+}

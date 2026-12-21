@@ -1,0 +1,50 @@
+{
+ "model": "claude-sonnet-5-5",
+ "run": 1,
+ "answer": {
+  "answers": [
+   {
+    "id": "C2",
+    "covered": true,
+    "quote": "시민 설문에서는 찬성 48%와 반대 41%로 의견이 갈렸죠.",
+    "misleads": false,
+    "reason": "찬반이 갈린다는 점이 있고 [4]에서 공청회 후 최종 결정한다고 해 확정 전임도 알 수 있다."
+   },
+   {
+    "id": "C1",
+    "covered": false,
+    "quote": "",
+    "misleads": false,
+    "reason": "사서 단체의 반대와 어린이·노인 불편 우려가 대본에 없지만, 대본이 이 주제를 직접 말하지 않아 틀린 결론을 유도하지는 않는다."
+   },
+   {
+    "id": "N4",
+    "covered": true,
+    "quote": "시는 다음 달 공청회를 연 뒤에 최종 결정할 예정입니다.",
+    "misleads": false,
+    "reason": "다음 일인 공청회 후 결정이 그대로 나온다."
+   },
+   {
+    "id": "N3",
+    "covered": true,
+    "quote": "도서관이 책을 빌리는 곳이 아니라 머무는 곳이 되어야 한다고 한빛시 시장이 말했어요.",
+    "misleads": false,
+    "reason": "시장의 취지가 배경으로 제시된다."
+   },
+   {
+    "id": "N2",
+    "covered": true,
+    "quote": "한빛시 시장이 말했어요.",
+    "misleads": false,
+    "reason": "한빛시와 시립 도서관의 일임을 알 수 있다."
+   },
+   {
+    "id": "N1",
+    "covered": true,
+    "quote": "시는 시립 도서관 4곳의 서가 20%를 줄이고 좌석 340개를 늘리는 안을 냈습니다.",
+    "misleads": false,
+    "reason": "무슨 일인지 그대로 담겨 있다."
+   }
+  ]
+ }
+}

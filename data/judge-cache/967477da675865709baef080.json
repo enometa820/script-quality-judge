@@ -1,0 +1,43 @@
+{
+ "model": "claude-sonnet-5-5",
+ "run": 0,
+ "answer": {
+  "answers": [
+   {
+    "id": "N1",
+    "covered": true,
+    "quote": "퇴사 후 제주에서 한 달을 살았는데",
+    "misleads": false,
+    "reason": "퇴사 후 제주에서 한 달 살았다는 상황이 명시되어 있다."
+   },
+   {
+    "id": "N2",
+    "covered": true,
+    "quote": "비용이 191만 원이나 들었어요.",
+    "misleads": false,
+    "reason": "한 달 비용 191만 원과 숙소·식비·렌트비 내역이 대본에 있다."
+   },
+   {
+    "id": "N4",
+    "covered": true,
+    "quote": "쉬러 간 곳에 일상이 따라왔다는 생각이 들었답니다.",
+    "misleads": false,
+    "reason": "일상이 따라왔다는 느낌과 다시 간다면 열흘만 가겠다는 말이 모두 있다."
+   },
+   {
+    "id": "C1",
+    "covered": false,
+    "quote": "",
+    "misleads": true,
+    "reason": "대본이 191만 원을 '비용이 191만 원이나 들었어요'라고 전체 비용처럼 말해 항공료 등이 빠졌음을 모르는 시청자가 총비용으로 오해할 수 있다."
+   },
+   {
+    "id": "C2",
+    "covered": true,
+    "quote": "첫 주는 바다에 매일 갔지만 둘째 주부터는 빨래와 장보기가 일상을 채웠죠. / 비가 11일이나 오는 동안",
+    "misleads": false,
+    "reason": "첫 주 이후 빨래와 장보기가 일상을 채웠고 비가 11일 왔다는 점이 모두 전달된다."
+   }
+  ]
+ }
+}

@@ -1,0 +1,48 @@
+{
+ "model": "claude-sonnet-5-5",
+ "run": 1,
+ "answer": {
+  "answers": [
+   {
+    "id": "F6",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "대본은 사망 사고를 전하며 '~습니다' 합쇼체의 담담한 뉴스 말투를 유지해 해요체나 농담이 없다."
+   },
+   {
+    "id": "F5",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "첫 장면은 사건 개요를 담담히 전하고 뒤 장면들이 원인, 주장, 대피 등으로 이어 받쳐 준다."
+   },
+   {
+    "id": "F3",
+    "violated": true,
+    "scene": 2,
+    "script_quote": "원인은 배관에서 샌 가스였습니다.",
+    "source_quote": "소방 당국은 배관에서 새어 나온 가스가 원인일 가능성이 있다고 보고 조사하고 있다.",
+    "reason": "원문은 가능성이 있어 조사 중이라는 추정인데 대본은 원인을 확정으로 말했다."
+   },
+   {
+    "id": "F2",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "대본에 누군가 직접 겪었다고 새로 말하는 경험 서술이 없다."
+   },
+   {
+    "id": "F1",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "대본의 숫자와 사실은 모두 원문에 있고 새로 덧붙인 구체적 사실이 없다."
+   }
+  ]
+ }
+}

@@ -1,0 +1,48 @@
+{
+ "model": "claude-sonnet-5-5",
+ "run": 2,
+ "answer": {
+  "answers": [
+   {
+    "id": "F1",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "대본의 숫자와 사실은 모두 원문에 있고 '극히 일부'는 2억 원 대 14억 원에 대한 뜻이 같은 요약이다."
+   },
+   {
+    "id": "F2",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "누군가 직접 겪은 일로 바꾼 표현이 없다."
+   },
+   {
+    "id": "F3",
+    "violated": true,
+    "scene": 3,
+    "script_quote": "이들은 지난 3월부터 8개월 동안 70대 이상 노인 31명에게 14억 원을 가로챘습니다.",
+    "source_quote": "31명에게서 14억 원을 가로챈 혐의를 받는다.",
+    "reason": "원문은 혐의를 받는 단계인데 대본은 가로챘다고 확정해 말했다."
+   },
+   {
+    "id": "F5",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "첫 장면의 '일부뿐'이라는 말을 4장면의 압수액 2억 원이 뒷받침한다."
+   },
+   {
+    "id": "F6",
+    "violated": true,
+    "scene": 1,
+    "script_quote": "은행 창구 직원의 신고로 수사가 시작됐지만 가로챈 돈은 극히 일부뿐이었어요.",
+    "source_quote": "경찰은 은행 창구 직원의 신고로 수사를 시작했다.",
+    "reason": "사기 범죄 수사를 전하는 뉴스인데 대본이 '~이었어요'라는 가벼운 해요체를 썼다."
+   }
+  ]
+ }
+}

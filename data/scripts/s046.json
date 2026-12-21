@@ -1,0 +1,121 @@
+{
+ "id": "s046",
+ "kind": "news",
+ "style": "정책",
+ "round": 4,
+ "source_text": "이재명 대통령이 오는 18일(현지시간) 미국 플로리다 마러라고에서 도널드 트럼프 미국 대통령과 정상회담을 갖고 조선 협력을 비롯한 경제·안보 현안과 한반도 평화·안정을 위한 공조 방안을 논의한다. 이번 회담은 G20 정상회의 계기 양자회담이 아니라 트럼프 대통령의 공식 초청에 따른 별도의 미국 실무방문으로 진행된다. 정부는 이번 회담을 통해 그동안 한미 간에 논의해 온 현안들을 정리하고 양국 관계를 한 단계 더 진전시키는 계기로 만든다는 계획이다. 이에 앞서 이 대통령은 16일 페루에 도착해 동포간담회를 갖고, 17일 후지모리 대통령과 정상회담을 비롯한 공식방문 일정을 소화한다. 방산 협력과 한국 기업의 페루 진출 확대, 인공지능(AI) 분야 협력 방안 등이 주요 의제로 다뤄질 예정이다. 위성락 국가안보실장은 15일(현지시간) 미국 마이애미에서 G20 정상회의 참석 결과를 설명하면서 이 같은 향후 순방 일정을 밝혔다. 위 실장은 한미 정상회담과 관련해 \"양 정상은 그간 축적해 온 한미 간 협력 성과를 바탕으로 한미동맹을 더욱 강하고 호혜적인 동맹으로 발전시켜 나가는 한편, 경제·안보 등 제반 분야에서 양국 국민이 체감할 수 있는 실질적인 성과를 확대해 나가기 위한 방안을 논의할 예정\"이라고 밝혔다. 한반도의 평화와 안정을 증진하기 위한 양국 간 공조 방안에 대해서도 의견을 나눌 예정이다. 이번 정상회담은 양 정상과 배석자가 참석하는 소인수 회담을 중심으로 진행될 예정이다. 청와대 고위 관계자는 백브리핑에서 이번 정상회담에 대해 \"미국 대통령이 우리 대통령을 정식으로 초청하는 것\"이라며 \"실무 방문이고, 실무적인 협의가 되겠다\"고 설명했다. 이재명 대통령과 도널드 트럼프 미국 대통령이 지난 11월 19일(현지시간) 중국 선전국제교류센터에서 열린 아시아태평양경제협력체(APEC) 정상회의 공식 기념촬영에서 인사하고 있다. 2026.11.19(ⓒ뉴스1, 무단 전재-재배포 금지) 페루 공식방문…방산·기업 진출·AI 협력 논의 이 대통령은 한미 정상회담에 앞서 16일 페루에 도착해 동포간담회를 갖는다. 17일에는 후지모리 대통령과 정상회담을 비롯한 공식방문 일정을 진행한다. 이번 방문은 지난 7월 남미 3개국 방문과 9월 멕시코 방문에 이어 중남미 주요 거점 협력국인 페루와 전략적 협력 네트워크를 강화하기 위한 정상외교 일정이다. 정부는 이번 방문을 통해 양국이 상생할 수 있는 방산 협력 모델을 모색하고 한국 기업의 페루 진출 지원을 확대하는 한편 AI 분야 협력 방안도 논의할 예정이다.",
+ "source_license": "공공누리 제1유형(텍스트)",
+ "source_url": "https://www.korea.kr/news/policyNewsView.do?newsId=148978125",
+ "requested_format": "자동",
+ "start_params": {
+  "auto": {
+   "enabled": true,
+   "checkpoints": [
+    "script",
+    "render"
+   ],
+   "publish_msn": null,
+   "auto_publish": false,
+   "publish_warn": false,
+   "publish_tiktok": null,
+   "publish_youtube": null,
+   "publish_instagram": null
+  },
+  "voice": {
+   "model": "supertonic-3",
+   "speed": 1.1,
+   "steps": null,
+   "voice": "F1",
+   "language": null,
+   "provider": "internal",
+   "voice_id": null,
+   "speed_mode": null,
+   "cut_silence": false,
+   "voice_style": null,
+   "instructions": null,
+   "auto_audio_tags": false,
+   "inter_section_gap_ms": null,
+   "trim_section_silence": false
+  },
+  "watermark": null,
+  "script_llm": null,
+  "target_sec": 60,
+  "title_font": null,
+  "script_mode": "rewrite",
+  "caption_font": null,
+  "script_format": null,
+  "subject_layer": null,
+  "visual_source": "video",
+  "compose_format": "recommend",
+  "hook_intensity": "medium",
+  "verbatim_split": "sentence",
+  "wide_image_fit": "cover",
+  "prompt_override": null,
+  "reading_suggest": false,
+  "template_inputs": null,
+  "captions_enabled": null,
+  "render_preset_id": null,
+  "use_source_media": true,
+  "caption_highlight": null,
+  "reuse_source_media": false,
+  "compose_format_requested": null
+ },
+ "target_sec": 60,
+ "applied_format": "auto",
+ "collected_at": "2026-12-22 04:49:57",
+ "script": {
+  "id": "f22e8849-86b3-443b-ae7d-026f6cf901af",
+  "text_source_id": "514df86a-bfc6-493d-862d-ef357d3e3d9a",
+  "status": "draft",
+  "full_text": "도널드 트럼프 대통령이 이재명 대통령을 정식으로 초청했는데, 이번 회담은 평소와 다른 성격으로 진행돼요. 이 대통령은 오는 18일 미국 플로리다 마러라고에서 트럼프 대통령과 정상회담을 갖습니다. 이번 회담은 G20 계기 양자회담이 아니라 트럼프 대통령의 공식 초청에 따른 별도의 미국 실무방문으로 진행됩니다. 양측은 조선 협력을 비롯한 경제와 안보 현안 그리고 한반도 평화와 안정을 위한 공조 방안을 논의할 예정입니다. 정부는 이번 회담을 통해 한미 간 논의된 현안을 정리하고 양국 관계를 한 단계 더 진전시키겠다는 계획입니다.",
+  "sections": [
+   {
+    "role": "hook",
+    "text": "도널드 트럼프 대통령이 이재명 대통령을 정식으로 초청했는데, 이번 회담은 평소와 다른 성격으로 진행돼요.",
+    "estimated_sec": 10.5,
+    "ungrounded_numbers": [],
+    "ungrounded_facts": []
+   },
+   {
+    "role": "point",
+    "text": "이 대통령은 오는 18일 미국 플로리다 마러라고에서 트럼프 대통령과 정상회담을 갖습니다.",
+    "estimated_sec": 8.9,
+    "ungrounded_numbers": [],
+    "ungrounded_facts": []
+   },
+   {
+    "role": "point",
+    "text": "이번 회담은 G20 계기 양자회담이 아니라 트럼프 대통령의 공식 초청에 따른 별도의 미국 실무방문으로 진행됩니다.",
+    "estimated_sec": 11.1,
+    "ungrounded_numbers": [],
+    "ungrounded_facts": []
+   },
+   {
+    "role": "point",
+    "text": "양측은 조선 협력을 비롯한 경제와 안보 현안 그리고 한반도 평화와 안정을 위한 공조 방안을 논의할 예정입니다.",
+    "estimated_sec": 10.7,
+    "ungrounded_numbers": [],
+    "ungrounded_facts": []
+   },
+   {
+    "role": "cta",
+    "text": "정부는 이번 회담을 통해 한미 간 논의된 현안을 정리하고 양국 관계를 한 단계 더 진전시키겠다는 계획입니다.",
+    "estimated_sec": 10.5,
+    "ungrounded_numbers": [],
+    "ungrounded_facts": []
+   }
+  ],
+  "estimated_duration_sec": 51.7,
+  "narration_sec": 41.57142857142857,
+  "narration_max_sec": 100.0,
+  "provider": "agent",
+  "error": null,
+  "translation": null,
+  "credit_quote": {
+   "credits": 12,
+   "max_credits": 14,
+   "ai_chars": 225
+  },
+  "start_translate": null
+ }
+}

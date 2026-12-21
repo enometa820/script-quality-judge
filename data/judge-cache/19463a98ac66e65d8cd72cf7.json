@@ -1,0 +1,64 @@
+{
+ "model": "claude-sonnet-5-5",
+ "run": 2,
+ "answer": {
+  "answers": [
+   {
+    "id": "N1",
+    "covered": true,
+    "quote": "내년 지원단가는 평균 25% 늘고 국산 수산물도 살 수 있게 됩니다.",
+    "misleads": false,
+    "reason": "지원단가 인상과 수산물 포함이라는 핵심 사건이 대본에 있다."
+   },
+   {
+    "id": "N2",
+    "covered": false,
+    "quote": "",
+    "misleads": false,
+    "reason": "대본은 4인 가구와 2026년 이용 가구만 언급할 뿐, 생계급여 수급 가구 중 임산부·영유아·아동·청년 포함 가구라는 대상은 말하지 않는다."
+   },
+   {
+    "id": "N3",
+    "covered": false,
+    "quote": "",
+    "misleads": false,
+    "reason": "취약계층 식생활 개선이나 농가 판로 기여라는 배경은 대본에 없다."
+   },
+   {
+    "id": "N4",
+    "covered": true,
+    "quote": "4인 가구의 월 지원금은 10만 원에서 12만 5000원으로 오르죠.",
+    "misleads": false,
+    "reason": "4인 가구 지원금 인상이라는 영향이 있고 자동 지급도 안내해 핵심 영향은 알 수 있다."
+   },
+   {
+    "id": "C1",
+    "covered": true,
+    "quote": "2026년 이용 가구는 따로 신청하지 않아도 자격 확인 후 자동 지급받아요.",
+    "misleads": false,
+    "reason": "기존 이용 가구의 자동 지급 조건이 그대로 담겨 있다."
+   },
+   {
+    "id": "C2",
+    "covered": false,
+    "quote": "",
+    "misleads": false,
+    "reason": "신청 방법과 기한은 대본에 없고, 이를 다룬 말도 없어 오해를 부르지는 않는다."
+   },
+   {
+    "id": "C3",
+    "covered": false,
+    "quote": "",
+    "misleads": false,
+    "reason": "이월 한도에 대한 언급이 대본에 전혀 없어 오해를 유발하는 말도 없다."
+   },
+   {
+    "id": "C4",
+    "covered": false,
+    "quote": "",
+    "misleads": false,
+    "reason": "사용처의 접근성 한계와 온라인 확대 계획은 대본에 없고 관련 주제도 말하지 않는다."
+   }
+  ]
+ }
+}

@@ -1,0 +1,29 @@
+{
+ "model": "claude-sonnet-5-5",
+ "run": 1,
+ "answer": {
+  "answers": [
+   {
+    "id": "C1",
+    "covered": true,
+    "quote": "이 집은 인버터형이라 정속형이면 결과가 다를 수 있습니다.",
+    "misleads": false,
+    "reason": "대본이 인버터형 기준이며 정속형은 다를 수 있다고 직접 말한다."
+   },
+   {
+    "id": "N3",
+    "covered": true,
+    "quote": "에어컨을 26도로 계속 켜 월 9,000원을 줄였습니다.",
+    "misleads": false,
+    "reason": "에어컨을 켰다 껐다 하지 않고 26도로 계속 켜 월 9,000원을 줄였고, 이는 나열된 금액 중 가장 크다는 점을 대본에서 알 수 있다."
+   },
+   {
+    "id": "N1",
+    "covered": false,
+    "quote": "",
+    "misleads": false,
+    "reason": "대본은 네 가지만 말하고 충전기 뽑기가 빠져 있으며 '다섯 가지'라는 틀도 없어서 방법 다섯 가지 전체를 알 수 없다."
+   }
+  ]
+ }
+}

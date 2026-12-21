@@ -1,0 +1,48 @@
+{
+ "model": "claude-sonnet-5-5",
+ "run": 1,
+ "answer": {
+  "answers": [
+   {
+    "id": "F6",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "일반 정책 뉴스라 해요체가 무겁지 않은 글에 맞고, 신청 방법을 안내하는 글도 아니다."
+   },
+   {
+    "id": "F5",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "첫 장면의 120여 개 규모는 뒤 장면의 490개 성장과 기능 강화로 이어지고 과장도 없다."
+   },
+   {
+    "id": "F3",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "추진 계획과 6월 2기 출범 계기 등 모두 원문과 같은 수준으로 옮겼다."
+   },
+   {
+    "id": "F2",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "누군가 직접 겪은 경험을 새로 만든 곳이 없다."
+   },
+   {
+    "id": "F1",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "숫자와 시기 등 모든 사실이 원문에 있고 새로 덧붙인 구체적 사실이 없다."
+   }
+  ]
+ }
+}

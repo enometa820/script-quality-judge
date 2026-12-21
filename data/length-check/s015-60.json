@@ -1,0 +1,106 @@
+{
+ "id": "s015",
+ "target_sec": 60,
+ "start_params": {
+  "auto": {
+   "enabled": true,
+   "checkpoints": [
+    "script",
+    "render"
+   ],
+   "publish_msn": null,
+   "auto_publish": false,
+   "publish_warn": false,
+   "publish_tiktok": null,
+   "publish_youtube": null,
+   "publish_instagram": null
+  },
+  "voice": {
+   "model": "supertonic-3",
+   "speed": 1.1,
+   "steps": null,
+   "voice": "F1",
+   "language": null,
+   "provider": "internal",
+   "voice_id": null,
+   "speed_mode": null,
+   "cut_silence": false,
+   "voice_style": null,
+   "instructions": null,
+   "auto_audio_tags": false,
+   "inter_section_gap_ms": null,
+   "trim_section_silence": false
+  },
+  "watermark": null,
+  "script_llm": null,
+  "target_sec": 60,
+  "title_font": null,
+  "script_mode": "rewrite",
+  "caption_font": null,
+  "script_format": null,
+  "subject_layer": null,
+  "visual_source": "video",
+  "compose_format": "recommend",
+  "hook_intensity": "medium",
+  "verbatim_split": "sentence",
+  "wide_image_fit": "cover",
+  "prompt_override": null,
+  "reading_suggest": false,
+  "template_inputs": null,
+  "captions_enabled": null,
+  "render_preset_id": null,
+  "use_source_media": true,
+  "caption_highlight": null,
+  "reuse_source_media": false,
+  "compose_format_requested": null
+ },
+ "script": {
+  "id": "a22caf89-bf95-48bd-8d92-f1f5efb7c8ff",
+  "text_source_id": "b625b7a2-c562-4f52-981d-700ff8c16455",
+  "status": "draft",
+  "full_text": "번개가 구름에서 땅으로 향하는데, 대기는 부도체 특성을 지녀요. 음으로 대전된 뇌운 아래 지표면에는 양의 전하가 모여 전기장이 형성되죠. 전하가 늘어 전기장이 대기의 부도체 특성을 넘으면 방전이 일어납니다. 이렇게 구름과 지표면 사이에서 발생하는 방전이 바로 뇌격이에요.",
+  "sections": [
+   {
+    "role": "hook",
+    "text": "번개가 구름에서 땅으로 향하는데, 대기는 부도체 특성을 지녀요.",
+    "estimated_sec": 6.2,
+    "ungrounded_numbers": [],
+    "ungrounded_facts": []
+   },
+   {
+    "role": "point",
+    "text": "음으로 대전된 뇌운 아래 지표면에는 양의 전하가 모여 전기장이 형성되죠.",
+    "estimated_sec": 7.1,
+    "ungrounded_numbers": [],
+    "ungrounded_facts": []
+   },
+   {
+    "role": "point",
+    "text": "전하가 늘어 전기장이 대기의 부도체 특성을 넘으면 방전이 일어납니다.",
+    "estimated_sec": 6.9,
+    "ungrounded_numbers": [],
+    "ungrounded_facts": []
+   },
+   {
+    "role": "cta",
+    "text": "이렇게 구름과 지표면 사이에서 발생하는 방전이 바로 뇌격이에요.",
+    "estimated_sec": 6.4,
+    "ungrounded_numbers": [],
+    "ungrounded_facts": []
+   }
+  ],
+  "estimated_duration_sec": 26.7,
+  "narration_sec": 21.142857142857142,
+  "narration_max_sec": 100.0,
+  "provider": "agent",
+  "error": null,
+  "translation": null,
+  "credit_quote": {
+   "credits": 12,
+   "max_credits": 14,
+   "ai_chars": 117
+  },
+  "start_translate": null
+ },
+ "collected_at": "2026-12-22 01:08:43"
+}

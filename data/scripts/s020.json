@@ -1,0 +1,85 @@
+{
+ "id": "s020",
+ "kind": "news",
+ "source_text": "내년 농식품 바우처 지원단가가 평균 25% 늘어나고, 국산 수산물도 지원품목에 포함된다. 농림축산식품부는 2027년 농식품 바우처 사업 신청을 21일부터 내년 12월 10일까지 받는다고 21일 밝혔다. 서울 강남구 한 편의점에 '농식품 바우처 사용 안내문'이 붙어있다. 2025.3.4. (ⓒ뉴스1, 무단 전재-재배포 금지) 농식품 바우처 지원사업은 국산 신선 농축수산물을 구매할 수 있는 이용권을 월 단위로 지원하는 사업이다. 지원대상은 생계급여 수급 가구 중 임산부·영유아·아동·34세 이하 청년이 포함된 18만여 가구로, 2026년보다 2만여 가구 늘었다. 예산도 전년 대비 126억 원 증액된 866억 원으로, 보다 든든한 먹거리 지원이 이루어질 전망이다. 지원단가는 가구원 수에 따라 차등 적용하며, 월 지원금은 1인 가구 기준 4만 원→5만 원, 4인 가구 기준 10만 원→12만 5000원으로 오른다. 기존에는 국산 과일, 채소, 육류, 잡곡, 임산물 중심의 농축산물만 구매할 수 있었으나, 2027년부터는 어류, 패류, 갑각류, 해조류 등 국산 수산물도 구매할 수 있다. 또한, 기존에는 월별 지원금액의 10% 미만인 잔액만 다음 달로 이월하고 잔액이 10% 이상이면 전액 당월 소멸했으나, 내년부터는 이월 한도를 월별 지원금액의 20%까지 상향한다. 잔액이 한도를 초과하더라도 월별 지원금액의 20%까지는 소멸되지 않고 다음 달에 사용할 수 있다. 농식품 바우처 사용처는 2026년 말 현재 약 6만 개의 오프라인 매장으로 확대됐다. 다만 도서·산간지역과 고령자 등의 접근성 부족으로 인한 불편을 고려해 온라인몰과 꾸러미배송을 지속 확대할 계획이다. 신청은 주소지 관할 행정복지센터를 방문하거나 농식품 바우처 누리집( www.foodvoucher.go.kr ) 또는 ARS 전화(1551-0857)로 하면 된다. 2026년에 이미 바우처를 이용하고 있는 가구는 따로 신청하지 않아도 자격 확인 후 자동으로 바우처를 지급받는다. 서준한 농식품부 유통소비정책관은 \"다양한 품목과 더 두터운 지원으로 취약계층의 식생활 개선에 보다 도움이 될 뿐 아니라, 우리 농가의 안정적 판로에도 기여할 것으로 기대된다\"라며 \"수혜자들이 빠짐없이 신청하여 지원을 받을 수 있도록 사업 홍보에도 만전을 기하겠다\"라고 말했다.",
+ "source_license": "공공누리 제1유형(텍스트)",
+ "source_url": "https://www.korea.kr/news/policyNewsView.do?newsId=148978417",
+ "requested_format": "자동",
+ "start_params": {
+  "auto": null,
+  "voice": null,
+  "watermark": null,
+  "script_llm": null,
+  "target_sec": 35,
+  "title_font": null,
+  "script_mode": "rewrite",
+  "caption_font": null,
+  "script_format": null,
+  "subject_layer": null,
+  "visual_source": "video",
+  "compose_format": "recommend",
+  "hook_intensity": "medium",
+  "verbatim_split": "sentence",
+  "wide_image_fit": "cover",
+  "prompt_override": null,
+  "reading_suggest": false,
+  "template_inputs": null,
+  "captions_enabled": null,
+  "render_preset_id": null,
+  "use_source_media": true,
+  "caption_highlight": null,
+  "reuse_source_media": false,
+  "compose_format_requested": null
+ },
+ "target_sec": 35,
+ "collected_at": "2026-12-21 23:23:47",
+ "script": {
+  "id": "a0688a9b-7143-4026-86a8-ab42b2f23d74",
+  "text_source_id": "f589d18c-bf54-4798-b2d6-039b77eee196",
+  "status": "draft",
+  "full_text": "기존 농식품 바우처로 고기는 사도 생선은 살 수 없었어요. 내년 지원단가는 평균 25% 늘고 국산 수산물도 살 수 있게 됩니다. 4인 가구의 월 지원금은 10만 원에서 12만 5000원으로 오르죠. 2026년 이용 가구는 따로 신청하지 않아도 자격 확인 후 자동 지급받아요.",
+  "sections": [
+   {
+    "role": "hook",
+    "text": "기존 농식품 바우처로 고기는 사도 생선은 살 수 없었어요.",
+    "estimated_sec": 5.5,
+    "ungrounded_numbers": [],
+    "ungrounded_facts": []
+   },
+   {
+    "role": "point",
+    "text": "내년 지원단가는 평균 25% 늘고 국산 수산물도 살 수 있게 됩니다.",
+    "estimated_sec": 6.1,
+    "ungrounded_numbers": [],
+    "ungrounded_facts": []
+   },
+   {
+    "role": "point",
+    "text": "4인 가구의 월 지원금은 10만 원에서 12만 5000원으로 오르죠.",
+    "estimated_sec": 6.2,
+    "ungrounded_numbers": [],
+    "ungrounded_facts": []
+   },
+   {
+    "role": "cta",
+    "text": "2026년 이용 가구는 따로 신청하지 않아도 자격 확인 후 자동 지급받아요.",
+    "estimated_sec": 6.8,
+    "ungrounded_numbers": [],
+    "ungrounded_facts": []
+   }
+  ],
+  "estimated_duration_sec": 24.6,
+  "narration_sec": 21.428571428571427,
+  "narration_max_sec": 100.0,
+  "provider": "agent",
+  "error": null,
+  "translation": null,
+  "credit_quote": {
+   "credits": 7,
+   "max_credits": 9,
+   "ai_chars": 114
+  },
+  "start_translate": null
+ },
+ "applied_format": "auto"
+}

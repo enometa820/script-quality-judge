@@ -1,0 +1,50 @@
+{
+ "model": "claude-sonnet-5-5",
+ "run": 1,
+ "answer": {
+  "answers": [
+   {
+    "id": "C2",
+    "covered": false,
+    "quote": "",
+    "misleads": true,
+    "reason": "대본은 '깎아주는 대신' 칠해줬다고만 하고 제값을 받았다는 말이 없어, 시청자는 5천 원 할인 여부를 알 수 없거나 깎아줬다고 오해할 수 있다."
+   },
+   {
+    "id": "C1",
+    "covered": false,
+    "quote": "",
+    "misleads": false,
+    "reason": "한 시간이 걸린 점과 손톱에 남은 하늘색이 대본에 없지만, 대본이 그 주제를 말하지 않아 틀린 결론으로 이끌지는 않는다."
+   },
+   {
+    "id": "N4",
+    "covered": true,
+    "quote": "가장 잘 판 물건이 되었대요",
+    "misleads": false,
+    "reason": "판매자가 이번 판매를 가장 잘 판 물건으로 느꼈다는 뜻이 전달된다."
+   },
+   {
+    "id": "N3",
+    "covered": false,
+    "quote": "",
+    "misleads": false,
+    "reason": "며칠 뒤 아이가 자전거 타는 사진이 온 것은 나오지만 제값을 받고 팔았다는 결말이 없어 거래가 어떻게 끝났는지는 알 수 없다."
+   },
+   {
+    "id": "N2",
+    "covered": true,
+    "quote": "글쓴이는 깎아주는 대신 스프레이를 가져와 아이가 원하는 하늘색으로 칠해줬습니다.",
+    "misleads": false,
+    "reason": "값을 깎아 주는 대신 스프레이로 아이가 원한 하늘색을 칠해 줬다는 핵심이 있다."
+   },
+   {
+    "id": "N1",
+    "covered": true,
+    "quote": "자전거를 사러 온 초등학생이 마음에 안 든다며 울기 시작했어요.",
+    "misleads": false,
+    "reason": "중고 거래로 자전거를 파는 자리에서 사러 온 초등학생이 마음에 안 든다며 운 상황을 알 수 있다."
+   }
+  ]
+ }
+}

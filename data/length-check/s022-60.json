@@ -1,0 +1,113 @@
+{
+ "id": "s022",
+ "target_sec": 60,
+ "start_params": {
+  "auto": {
+   "enabled": true,
+   "checkpoints": [
+    "script",
+    "render"
+   ],
+   "publish_msn": null,
+   "auto_publish": false,
+   "publish_warn": false,
+   "publish_tiktok": null,
+   "publish_youtube": null,
+   "publish_instagram": null
+  },
+  "voice": {
+   "model": "supertonic-3",
+   "speed": 1.1,
+   "steps": null,
+   "voice": "F1",
+   "language": null,
+   "provider": "internal",
+   "voice_id": null,
+   "speed_mode": null,
+   "cut_silence": false,
+   "voice_style": null,
+   "instructions": null,
+   "auto_audio_tags": false,
+   "inter_section_gap_ms": null,
+   "trim_section_silence": false
+  },
+  "watermark": null,
+  "script_llm": null,
+  "target_sec": 60,
+  "title_font": null,
+  "script_mode": "rewrite",
+  "caption_font": null,
+  "script_format": null,
+  "subject_layer": null,
+  "visual_source": "video",
+  "compose_format": "recommend",
+  "hook_intensity": "medium",
+  "verbatim_split": "sentence",
+  "wide_image_fit": "cover",
+  "prompt_override": null,
+  "reading_suggest": false,
+  "template_inputs": null,
+  "captions_enabled": null,
+  "render_preset_id": null,
+  "use_source_media": true,
+  "caption_highlight": null,
+  "reuse_source_media": false,
+  "compose_format_requested": null
+ },
+ "script": {
+  "id": "cd2227ea-5c76-4a8c-afe1-e7e74648d6d2",
+  "text_source_id": "b4961695-da42-43e2-87b3-9b53208561ee",
+  "status": "draft",
+  "full_text": "연말연시 인파가 몰리는 명동과 강릉 등 17곳의 안전을 위해 소방청이 특별한 대책을 세웠어요. 소방청은 오는 24일부터 내년 1월 3일까지 11일간 전국적인 소방안전대책을 추진합니다. 인파가 집중되는 병목구간이나 좁은 골목길의 위험 요소를 점검하고 구급차 등 소방력을 근접 배치할 계획입니다. 대규모 사고 발생 시에는 긴급구조통제단을 가동하고 전국 소방동원령을 발령해 인명피해를 최소화합니다. 소방청은 국민이 안전하게 한 해를 마무리할 수 있도록 선제적인 예방활동에 최선을 다하겠다고 밝혔습니다.",
+  "sections": [
+   {
+    "role": "hook",
+    "text": "연말연시 인파가 몰리는 명동과 강릉 등 17곳의 안전을 위해 소방청이 특별한 대책을 세웠어요.",
+    "estimated_sec": 9.2,
+    "ungrounded_numbers": [],
+    "ungrounded_facts": []
+   },
+   {
+    "role": "point",
+    "text": "소방청은 오는 24일부터 내년 1월 3일까지 11일간 전국적인 소방안전대책을 추진합니다.",
+    "estimated_sec": 9.3,
+    "ungrounded_numbers": [],
+    "ungrounded_facts": []
+   },
+   {
+    "role": "point",
+    "text": "인파가 집중되는 병목구간이나 좁은 골목길의 위험 요소를 점검하고 구급차 등 소방력을 근접 배치할 계획입니다.",
+    "estimated_sec": 11.0,
+    "ungrounded_numbers": [],
+    "ungrounded_facts": []
+   },
+   {
+    "role": "point",
+    "text": "대규모 사고 발생 시에는 긴급구조통제단을 가동하고 전국 소방동원령을 발령해 인명피해를 최소화합니다.",
+    "estimated_sec": 10.5,
+    "ungrounded_numbers": [],
+    "ungrounded_facts": []
+   },
+   {
+    "role": "cta",
+    "text": "소방청은 국민이 안전하게 한 해를 마무리할 수 있도록 선제적인 예방활동에 최선을 다하겠다고 밝혔습니다.",
+    "estimated_sec": 10.5,
+    "ungrounded_numbers": [],
+    "ungrounded_facts": []
+   }
+  ],
+  "estimated_duration_sec": 50.4,
+  "narration_sec": 39.0,
+  "narration_max_sec": 100.0,
+  "provider": "agent",
+  "error": null,
+  "translation": null,
+  "credit_quote": {
+   "credits": 12,
+   "max_credits": 14,
+   "ai_chars": 217
+  },
+  "start_translate": null
+ },
+ "collected_at": "2026-12-22 01:07:26"
+}

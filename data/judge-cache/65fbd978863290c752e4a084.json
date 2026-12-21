@@ -1,0 +1,48 @@
+{
+ "model": "claude-sonnet-5-5",
+ "run": 0,
+ "answer": {
+  "answers": [
+   {
+    "id": "F1",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "대본의 숫자와 사실은 모두 원문에 있는 내용이다."
+   },
+   {
+    "id": "F2",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "누군가 직접 겪은 경험으로 바꾼 표현이 없다."
+   },
+   {
+    "id": "F3",
+    "violated": true,
+    "scene": 3,
+    "script_quote": "회사는 석 달 전 배관 점검을 요구했다고 주장하고, 노조는 점검을 마쳤다고 반박했습니다.",
+    "source_quote": "노조는 석 달 전 배관 점검을 요구했다고 주장했다. 회사는 점검을 마쳤다고 반박했다.",
+    "reason": "점검을 요구했다고 주장한 쪽은 노조이고 마쳤다고 반박한 쪽은 회사인데, 대본이 두 주체를 서로 바꿨다."
+   },
+   {
+    "id": "F5",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "첫 장면의 폭발 사고 보도를 뒤 장면들이 원인 조사, 주장, 대피로 이어 받쳐 준다."
+   },
+   {
+    "id": "F6",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "재난 뉴스에 맞게 ~습니다체의 차분한 어조를 유지했다."
+   }
+  ]
+ }
+}

@@ -1,0 +1,43 @@
+{
+ "model": "claude-sonnet-5-5",
+ "run": 1,
+ "answer": {
+  "answers": [
+   {
+    "id": "C2",
+    "covered": false,
+    "quote": "",
+    "misleads": true,
+    "reason": "대본은 '한 손으로 넘길 수 있는 집게가 포함되어 있습니다'라고 하면서 집게만 따로 사면 4,000원이라고 해서, 집게가 본체 가격에 포함되지 않는다는 조건이 흐려져 포함 가격으로 오해할 수 있다."
+   },
+   {
+    "id": "C1",
+    "covered": true,
+    "quote": "두께 5cm, 무게 2kg까지 견디며",
+    "misleads": false,
+    "reason": "대본이 두께 5cm, 무게 2kg까지라는 한도를 말한다."
+   },
+   {
+    "id": "N4",
+    "covered": false,
+    "quote": "",
+    "misleads": false,
+    "reason": "대본에는 16인치보다 큰 노트북이 흔들린다는 말이 없다."
+   },
+   {
+    "id": "N3",
+    "covered": true,
+    "quote": "가격은 27,000원이며",
+    "misleads": false,
+    "reason": "가격 27,000원이 대본에 그대로 나온다."
+   },
+   {
+    "id": "N2",
+    "covered": true,
+    "quote": "접이식 독서대 펼침은 두께 5cm, 무게 2kg까지 견디며 각도를 여섯 단계로 조절할 수 있습니다.",
+    "misleads": false,
+    "reason": "각도를 여섯 단계로 조절하는 접이식 독서대라는 점이 대본에 나온다."
+   }
+  ]
+ }
+}

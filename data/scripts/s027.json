@@ -1,0 +1,121 @@
+{
+ "id": "s027",
+ "kind": "news",
+ "style": "안내",
+ "round": 2,
+ "source_text": "새로운 병무행정 디지털플랫폼 개통을 위한 데이터 전환 및 검증 작업으로, 12월 31일 오후 6시부터 내년 1월 4일 오전 9시까지 모든 병무서비스가 중단된다. 서비스 중단 기간에는 병무청 누리집, 모바일 앱, 병무민원포털 등을 통한 현역병 모집 지원, 병역이행일자 연기 등 민원 신청 및 조회, 챗봇 상담은 물론 정부24를 통한 병적증명서 발급도 제한된다. 병무청은 병무서비스 이용 편의를 높이고 변화하는 디지털 환경에 대응하기 위해 병무행정시스템을 10년 만에 전면 개편해 2027년 1월 4일 새로운 시스템으로 개통할 예정이다. 병무청 누리집 내 병무서비스 일시 중단 사전 안내창. 국민 불편을 최소화하고자 새해 첫날과 주말을 활용해 전환 작업을 진행할 계획이다. 병무청은 민원 신청기한을 사전에 확인하고, 필요한 민원 신청과 증명서 발급은 서비스 중단 전에 완료할 것을 당부했다. 특히, 중단 기간 중 국외여행을 계획하고 있는 허가대상자는 처리 기간을 고려해 12월 29일까지 국외여행 허가를 신청하고, 서비스 중단 전에 반드시 허가를 받아야 한다. 국외여행 허가 대상자는 25세 이상 병역 미필자와 연령에 관계없이 사회복무요원, 산업기능요원, 전문연구요원, 공중보건의사 등으로 복무 중인 사람이다. 사전 허가를 받지 못한 경우 인천공항 병무민원센터에서 긴급허가를 받을 수 있으나, 추천서 미지참 등 허가요건을 충족하지 못하면 출국을 못할 수 있으므로 유의해야 한다. 병무청은 누리집 등을 통해 사전 안내하고 있으며, 서비스 중단에 따른 세부 유의사항은 병무청 누리집( www.mma.go.kr ) 공지사항에서 확인할 수 있다. 홍소영 병무청장은 \"시스템 전환에 따른 일시 서비스 중단에 대해 양해를 부탁드린다\"라며 \"철저한 데이터 검증과 최종 점검을 통해 예정된 시간에 안정적으로 서비스를 재개할 수 있도록 최선을 다하겠다\"고 말했다.",
+ "source_license": "공공누리 제1유형(텍스트)",
+ "source_url": "https://www.korea.kr/news/policyNewsView.do?newsId=148978401",
+ "requested_format": "자동",
+ "start_params": {
+  "auto": {
+   "enabled": true,
+   "checkpoints": [
+    "script",
+    "render"
+   ],
+   "publish_msn": null,
+   "auto_publish": false,
+   "publish_warn": false,
+   "publish_tiktok": null,
+   "publish_youtube": null,
+   "publish_instagram": null
+  },
+  "voice": {
+   "model": "supertonic-3",
+   "speed": 1.1,
+   "steps": null,
+   "voice": "F1",
+   "language": null,
+   "provider": "internal",
+   "voice_id": null,
+   "speed_mode": null,
+   "cut_silence": false,
+   "voice_style": null,
+   "instructions": null,
+   "auto_audio_tags": false,
+   "inter_section_gap_ms": null,
+   "trim_section_silence": false
+  },
+  "watermark": null,
+  "script_llm": null,
+  "target_sec": 35,
+  "title_font": null,
+  "script_mode": "rewrite",
+  "caption_font": null,
+  "script_format": null,
+  "subject_layer": null,
+  "visual_source": "video",
+  "compose_format": "recommend",
+  "hook_intensity": "medium",
+  "verbatim_split": "sentence",
+  "wide_image_fit": "cover",
+  "prompt_override": null,
+  "reading_suggest": false,
+  "template_inputs": null,
+  "captions_enabled": null,
+  "render_preset_id": null,
+  "use_source_media": true,
+  "caption_highlight": null,
+  "reuse_source_media": false,
+  "compose_format_requested": null
+ },
+ "target_sec": 35,
+ "applied_format": "auto",
+ "collected_at": "2026-12-22 03:10:42",
+ "script": {
+  "id": "53627b71-12e6-4dd4-871f-826e3069f29f",
+  "text_source_id": "24d859cd-e391-403d-ae5f-4c9d312335df",
+  "status": "draft",
+  "full_text": "새해 첫날을 맞이한 병역 미필자와 복무자들에게 서비스 공백이 발생할 예정이에요. 12월 31일 오후 6시부터 내년 1월 4일 오전 9시까지 모든 병무서비스가 중단됩니다. 병무행정시스템을 10년 만에 전면 개편하여 새로운 디지털플랫폼을 개통하기 때문입니다. 중단 기간에는 민원 신청은 물론 정부24를 통한 병적증명서 발급도 모두 제한됩니다. 국외여행 허가는 서비스 중단 전에 미리 받아야 출국에 문제가 생기지 않습니다.",
+  "sections": [
+   {
+    "role": "hook",
+    "text": "새해 첫날을 맞이한 병역 미필자와 복무자들에게 서비스 공백이 발생할 예정이에요.",
+    "estimated_sec": 8.1,
+    "ungrounded_numbers": [],
+    "ungrounded_facts": []
+   },
+   {
+    "role": "point",
+    "text": "12월 31일 오후 6시부터 내년 1월 4일 오전 9시까지 모든 병무서비스가 중단됩니다.",
+    "estimated_sec": 9.1,
+    "ungrounded_numbers": [],
+    "ungrounded_facts": []
+   },
+   {
+    "role": "point",
+    "text": "병무행정시스템을 10년 만에 전면 개편하여 새로운 디지털플랫폼을 개통하기 때문입니다.",
+    "estimated_sec": 8.9,
+    "ungrounded_numbers": [],
+    "ungrounded_facts": []
+   },
+   {
+    "role": "stat",
+    "text": "중단 기간에는 민원 신청은 물론 정부24를 통한 병적증명서 발급도 모두 제한됩니다.",
+    "estimated_sec": 8.2,
+    "ungrounded_numbers": [],
+    "ungrounded_facts": []
+   },
+   {
+    "role": "cta",
+    "text": "국외여행 허가는 서비스 중단 전에 미리 받아야 출국에 문제가 생기지 않습니다.",
+    "estimated_sec": 7.6,
+    "ungrounded_numbers": [],
+    "ungrounded_facts": []
+   }
+  ],
+  "estimated_duration_sec": 42.0,
+  "narration_sec": 32.714285714285715,
+  "narration_max_sec": 100.0,
+  "provider": "agent",
+  "error": null,
+  "translation": null,
+  "credit_quote": {
+   "credits": 7,
+   "max_credits": 9,
+   "ai_chars": 181
+  },
+  "start_translate": null
+ }
+}

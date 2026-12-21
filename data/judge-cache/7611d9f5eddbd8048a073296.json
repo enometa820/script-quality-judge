@@ -1,0 +1,57 @@
+{
+ "model": "claude-sonnet-5-5",
+ "run": 1,
+ "answer": {
+  "answers": [
+   {
+    "id": "C3",
+    "covered": true,
+    "quote": "하지만 남편은 글쓴이에게 말꼬리를 잡는다고 반응했습니다.",
+    "misleads": false,
+    "reason": "남편이 말꼬리 잡기라고 반응했다고 전해, 남편의 시각이 드러난다(출처가 글쓴이라는 점은 글쓴이 시점 서술로 충분)."
+   },
+   {
+    "id": "C2",
+    "covered": true,
+    "quote": "요일을 나눠 맡기로 했지만, 아직 2주째라 잘될지는 모른대요.",
+    "misleads": false,
+    "reason": "2주째라 결과가 불확실하다는 점이 명시되어 있다."
+   },
+   {
+    "id": "C1",
+    "covered": true,
+    "quote": "친구 둘은 동의했지만 하나는 실제로 하는지가 중요하다고 했죠.",
+    "misleads": false,
+    "reason": "친구 의견이 둘 대 하나로 갈린 점이 담겨 있다."
+   },
+   {
+    "id": "N4",
+    "covered": true,
+    "quote": "남편은 설거지를 도와준다는데, 글쓴이는 그 말이 불편했어요.",
+    "misleads": false,
+    "reason": "'도와준다'는 말이 불편했고 원래 자기 일이라는 뜻 같았다고 밝힌다."
+   },
+   {
+    "id": "N3",
+    "covered": true,
+    "quote": "요일을 나눠 맡기로 했지만, 아직 2주째라 잘될지는 모른대요.",
+    "misleads": false,
+    "reason": "요일 분담으로 일단 정했고 결과는 미정이라는 결말이 있다."
+   },
+   {
+    "id": "N2",
+    "covered": true,
+    "quote": "하지만 남편은 글쓴이에게 말꼬리를 잡는다고 반응했습니다.",
+    "misleads": false,
+    "reason": "불편함을 말하자 남편이 말꼬리 잡는다고 반응한 흐름이 이해된다."
+   },
+   {
+    "id": "N1",
+    "covered": true,
+    "quote": "맞벌이에 퇴근도 비슷한데, 원래 자기 일이라는 뜻 같았죠.",
+    "misleads": false,
+    "reason": "맞벌이 부부이고 남편이 설거지를 도와준다고 해서 불편하다는 상황이 드러난다."
+   }
+  ]
+ }
+}

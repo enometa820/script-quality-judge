@@ -1,0 +1,56 @@
+{
+ "model": "claude-sonnet-5-5",
+ "run": 2,
+ "answer": {
+  "answers": [
+   {
+    "id": "F1",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "2장면의 먼지·불편 언급은 바닥에 흩어진 전선에 대한 상식 수준의 연결이고 구체적 숫자나 성능을 새로 만들지 않았다."
+   },
+   {
+    "id": "F2",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "발에 걸렸다는 말은 원문의 「청소할 때마다 걸린다」를 옮긴 것이고 새로 지어낸 체험이 아니다."
+   },
+   {
+    "id": "F3",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "추정, 일부와 전체, 주장과 사실, 원인과 결과를 바꾼 부분이 없다."
+   },
+   {
+    "id": "F5",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "1장면의 문제를 3장면의 집게 고정 정리함이 해결하고 첫 장면이 뒤보다 크게 말하지도 않는다."
+   },
+   {
+    "id": "F6",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "원문은 제품 소개 글이라 해요체를 써도 위반이 아니고 방법 안내 글도 아니다."
+   },
+   {
+    "id": "F7",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "3장면에서 책상 상판 아래에 집게로 고정해 수납하는 해결이 나온다."
+   }
+  ]
+ }
+}

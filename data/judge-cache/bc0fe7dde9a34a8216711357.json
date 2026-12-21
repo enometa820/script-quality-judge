@@ -1,0 +1,48 @@
+{
+ "model": "claude-sonnet-5-5",
+ "run": 0,
+ "answer": {
+  "answers": [
+   {
+    "id": "F1",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "대본의 수치와 내용은 모두 원문에 있고 새로 만든 사실이 없다."
+   },
+   {
+    "id": "F2",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "누군가 직접 겪은 일처럼 말하는 구절이 없다."
+   },
+   {
+    "id": "F3",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "보온 시간은 제조사 설명으로 밝혔고 뚜껑이 튈 수 있다는 가능성과 패킹 교체 권고도 원문 그대로라서 단정하거나 바꾼 것이 없다."
+   },
+   {
+    "id": "F5",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "1장면의 탄산음료 주의를 2장면이 뚜껑이 튈 수 있다는 이유로 바로 뒷받침한다."
+   },
+   {
+    "id": "F6",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "원문은 제품 소개 글이라 해요체를 써도 위반이 아니고 경험담이나 뉴스 또는 안내 글에 해당하지도 않는다."
+   }
+  ]
+ }
+}

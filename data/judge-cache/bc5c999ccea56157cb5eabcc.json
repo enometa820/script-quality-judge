@@ -1,0 +1,57 @@
+{
+ "model": "claude-sonnet-5-5",
+ "run": 1,
+ "answer": {
+  "answers": [
+   {
+    "id": "C4",
+    "covered": false,
+    "quote": "",
+    "misleads": false,
+    "reason": "대본은 활화산·휴면·사화산 구분을 전혀 다루지 않아 오해를 부를 말도 없다."
+   },
+   {
+    "id": "C3",
+    "covered": false,
+    "quote": "",
+    "misleads": true,
+    "reason": "대본이 판 경계에 화산이 있다고만 하고 변환 단층 경계에는 화산이 없다는 점을 빼서 모든 판 경계에 화산이 있다고 오해할 수 있다."
+   },
+   {
+    "id": "C2",
+    "covered": false,
+    "quote": "",
+    "misleads": true,
+    "reason": "대본이 화산을 판 경계와 연결해 말해 판 경계 밖 열점 화산의 존재를 모르면 모든 화산이 판 경계에 있다고 오해할 수 있다."
+   },
+   {
+    "id": "C1",
+    "covered": false,
+    "quote": "",
+    "misleads": true,
+    "reason": "발산 경계 화산 사례만 말하고 폭발성 차이를 빼서 수렴 경계 화산도 비슷하게 온순하다고 오해할 수 있다."
+   },
+   {
+    "id": "N3",
+    "covered": false,
+    "quote": "",
+    "misleads": false,
+    "reason": "대규모 분화가 기후와 기근에 미치는 영향이나 중요성을 대본이 전혀 말하지 않는다."
+   },
+   {
+    "id": "N2",
+    "covered": true,
+    "quote": "지구의 화산은 판이 발산하거나 수렴하는 곳에서 가장 흔하게 발견되죠.",
+    "misleads": false,
+    "reason": "원문의 답과 같은 내용이 대본에 그대로 있다."
+   },
+   {
+    "id": "N1",
+    "covered": true,
+    "quote": "지표로 마그마가 솟는 화산을 찾을 때 바다를 빼놓을 수 없어요.",
+    "misleads": false,
+    "reason": "화산을 지표로 마그마가 솟는 곳으로 말해 정의의 핵심을 알 수 있다."
+   }
+  ]
+ }
+}

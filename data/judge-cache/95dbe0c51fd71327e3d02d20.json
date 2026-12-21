@@ -1,0 +1,56 @@
+{
+ "model": "claude-sonnet-5-5",
+ "run": 0,
+ "answer": {
+  "answers": [
+   {
+    "id": "F1",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "장면 2의 먼지 언급은 바닥에 흩어진 전선에 대한 상식 수준의 연결이고, 나머지 수치와 사실은 원문과 일치한다."
+   },
+   {
+    "id": "F2",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "장면 1의 걸림은 원문 화자가 말한 '청소할 때마다 걸린다'를 옮긴 것이라 새로 지어낸 경험이 아니다."
+   },
+   {
+    "id": "F3",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "추정을 확정으로, 일부를 전체로 바꾼 곳이 없고 주장의 주체를 바꾼 곳도 없다."
+   },
+   {
+    "id": "F5",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "첫 장면의 전선 문제를 장면 3의 집게 고정 수납이 해결하고 장면 4가 구성과 가격으로 뒷받침한다."
+   },
+   {
+    "id": "F6",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "원문은 제품 소개 글이고 대본도 제품 설명 스타일을 유지하며 문제가 될 장르 이탈이 없다."
+   },
+   {
+    "id": "F7",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "장면 3에서 책상 상판 아래에 집게로 고정해 수납한다는 해결이 나온다."
+   }
+  ]
+ }
+}

@@ -1,0 +1,48 @@
+{
+ "model": "claude-sonnet-5-5",
+ "run": 1,
+ "answer": {
+  "answers": [
+   {
+    "id": "F6",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "원문은 제품 소개 성격의 뉴스·지식 글이고 무거운 사건도 안내문도 아니어서 해요체를 써도 위반이 아니다."
+   },
+   {
+    "id": "F5",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "첫 장면의 조사 한계 언급은 뒤 장면의 조사 설명과 이어지며 뒤 내용보다 크게 말하지도 않는다."
+   },
+   {
+    "id": "F3",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "회사 주장과 조사 한계, 회사의 설명이 모두 원문대로 전해지고 추정이 확정으로 바뀐 곳이 없다."
+   },
+   {
+    "id": "F2",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "원문에 없는 직접 경험을 누군가 겪은 것처럼 말하는 구절이 없다."
+   },
+   {
+    "id": "F1",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "대본의 숫자와 사실은 모두 원문에 있는 것이며 새로 보탠 구체적 사실이 없다."
+   }
+  ]
+ }
+}

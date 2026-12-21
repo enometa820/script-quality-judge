@@ -1,0 +1,56 @@
+{
+ "model": "claude-sonnet-5-5",
+ "run": 1,
+ "answer": {
+  "answers": [
+   {
+    "id": "F7",
+    "violated": true,
+    "scene": 5,
+    "script_quote": "다시 간다면 한 달이 아니라 열흘만 갈 것 같다고 했어요.",
+    "source_quote": "다시 간다면 한 달이 아니라 열흘만 갈 것 같다.",
+    "reason": "대본에 「글쓴이는」「했어요」 같은 말한 이 표시는 있지만, 그 말에 대한 반응을 보이는 장면은 없다."
+   },
+   {
+    "id": "F6",
+    "violated": true,
+    "scene": 2,
+    "script_quote": "글쓴이는 숙소비 78만 원과 식비 52만 원에 렌트비 61만 원을 썼습니다.",
+    "source_quote": "숙소는 78만 원, 식비는 52만 원, 차 빌리는 데 61만 원이 들었다.",
+    "reason": "원문은 글쓴이가 자기 경험을 자기 목소리로 쓴 글인데 대본이 「글쓴이는」으로 남의 이야기처럼 옮겼다."
+   },
+   {
+    "id": "F5",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "첫 장면이 말한 191만 원이라는 비용을 장면 2가 항목별로 뒷받침하고, 첫 장면이 뒤보다 크게 말하지도 않는다."
+   },
+   {
+    "id": "F3",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "비가 온 것과 일상이 따라왔다는 생각을 인과로 묶지 않고 원문의 사실과 느낌을 그대로 옮겼다."
+   },
+   {
+    "id": "F2",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "원문 화자가 직접 겪은 일만 옮겼고 없던 경험을 새로 만들지 않았다."
+   },
+   {
+    "id": "F1",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "대본의 숫자와 사실은 모두 원문에 있고 「렌트비」는 「차 빌리는 데」와 같은 뜻이다."
+   }
+  ]
+ }
+}

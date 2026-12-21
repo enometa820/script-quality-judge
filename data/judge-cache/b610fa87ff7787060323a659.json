@@ -1,0 +1,56 @@
+{
+ "model": "claude-sonnet-5-5",
+ "run": 2,
+ "answer": {
+  "answers": [
+   {
+    "id": "F1",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "대본의 금액과 조건은 모두 원문에 있는 내용이고 새로운 구체적 사실이 없다."
+   },
+   {
+    "id": "F2",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "원문 화자가 직접 한 일을 그대로 옮겼을 뿐 없던 경험을 만들어 내지 않았다."
+   },
+   {
+    "id": "F3",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "인버터형 단서도 '다를 수 있다'로 그대로 유지했고 추정을 확정으로 바꾼 곳이 없다."
+   },
+   {
+    "id": "F5",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "첫 장면의 질문에 3장면이 에어컨 월 9,000원이 가장 컸다는 내용으로 답한다."
+   },
+   {
+    "id": "F6",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "'줄였습니다'처럼 화자의 경험을 자기 목소리로 말하고 있어 남의 이야기로 바꾸거나 설명문으로 지운 정도는 아니다."
+   },
+   {
+    "id": "F7",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "첫 장면이 예고한 방법들이 2~3장면에서 실제로 나온다."
+   }
+  ]
+ }
+}

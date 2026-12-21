@@ -1,0 +1,48 @@
+{
+ "model": "claude-sonnet-5-5",
+ "run": 1,
+ "answer": {
+  "answers": [
+   {
+    "id": "F6",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "원문은 사망·재난·범죄 뉴스나 안내 글이 아니라 동네 빵집 소식이라 해요체를 써도 위반이 아니다."
+   },
+   {
+    "id": "F5",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "첫 장면의 단골이 정가 대신 기다린다는 말은 4장면의 정가 구매 감소와 꾸러미 제한으로 뒷받침된다."
+   },
+   {
+    "id": "F3",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "'단골'이라고만 한 것은 원문의 '일부 단골'을 줄인 정도로 읽을 수 있고, 인과도 원문의 '그래서'를 따랐으므로 확실한 위반 근거가 없다."
+   },
+   {
+    "id": "F2",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "대본에는 말하는 사람이 직접 겪었다는 표현이 없다."
+   },
+   {
+    "id": "F1",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "3월, 7시, 6,000원, 23개에서 5개, 6월, 12개 모두 원문에 있고 새 사실은 없다."
+   }
+  ]
+ }
+}

@@ -1,0 +1,48 @@
+{
+ "model": "claude-sonnet-5-5",
+ "run": 1,
+ "answer": {
+  "answers": [
+   {
+    "id": "F6",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "원문은 제품 소개 글이라 해요체를 써도 위반이 아니고 사망·재난·범죄 뉴스도 아니다."
+   },
+   {
+    "id": "F5",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "첫 장면은 정리함을 소개하겠다는 평범한 도입이고, 질문이나 과장된 주장이 없어 뒤 장면과 어긋나지 않는다."
+   },
+   {
+    "id": "F3",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "'3kg까지 버텨요'는 '최대 하중은 3kg'과 뜻이 같고 두께 제한과 수량도 원문 그대로라 추정을 확정으로 바꾼 곳이 없다."
+   },
+   {
+    "id": "F2",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "'먼저 재 보세요'는 시청자에게 하는 권유이고, 화자가 직접 겪었다고 말하는 대목이 없다."
+   },
+   {
+    "id": "F1",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "숫자와 조건이 모두 원문에 있고, '이름 그대로 정리해 주는 물건'은 '정리함'을 풀어 쓴 상식 수준의 표현이다."
+   }
+  ]
+ }
+}

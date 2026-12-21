@@ -1,0 +1,57 @@
+{
+ "model": "claude-sonnet-5-5",
+ "run": 1,
+ "answer": {
+  "answers": [
+   {
+    "id": "C3",
+    "covered": false,
+    "quote": "",
+    "misleads": true,
+    "reason": "대본이 \"일반 제품보다 소음이 절반 수준이라 조용합니다\"라고 제조사 설명이 아닌 확정 사실처럼 말해 시청자가 검증된 사실로 오해할 수 있다."
+   },
+   {
+    "id": "C2",
+    "covered": false,
+    "quote": "",
+    "misleads": false,
+    "reason": "숫자 키패드가 없다는 말이 대본에 없고 키패드 주제도 다루지 않아 오도하는 말은 없다."
+   },
+   {
+    "id": "C1",
+    "covered": false,
+    "quote": "",
+    "misleads": true,
+    "reason": "대본이 기기 세 대를 연결해 바꿔 쓸 수 있다고만 해서 태블릿 사용자가 한영 전환 키가 안 되는 것을 모르고 구매할 수 있다."
+   },
+   {
+    "id": "N4",
+    "covered": false,
+    "quote": "",
+    "misleads": false,
+    "reason": "대본에는 일부 태블릿에서 한영 전환 키가 안 된다는 내용이나 쓸 수 없는 경우가 없다."
+   },
+   {
+    "id": "N3",
+    "covered": true,
+    "quote": "고요 K2의 가격은 59,000원입니다",
+    "misleads": false,
+    "reason": "대본이 가격을 직접 밝힌다."
+   },
+   {
+    "id": "N2",
+    "covered": true,
+    "quote": "기기 세 대를 연결해 버튼으로 전환하며",
+    "misleads": false,
+    "reason": "세 대를 연결해 버튼으로 전환한다는 기능이 대본에 있다."
+   },
+   {
+    "id": "N1",
+    "covered": true,
+    "quote": "일반 키보드는 타이핑할 때 발생하는 소음이 업무 집중을 방해할 수 있습니다",
+    "misleads": false,
+    "reason": "타이핑 소음이라는 불편과 조용하다는 해결이 대본에 있다."
+   }
+  ]
+ }
+}

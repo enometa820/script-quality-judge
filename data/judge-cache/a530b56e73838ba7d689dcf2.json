@@ -1,0 +1,48 @@
+{
+ "model": "claude-sonnet-5-5",
+ "run": 1,
+ "answer": {
+  "answers": [
+   {
+    "id": "F6",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "원문은 정책을 알리는 뉴스이고, 대본은 4장면에서 2026년 이용 가구는 따로 신청하지 않아도 된다는 이용 방법을 말하므로 제도 설명만 하지 않았으며 해요체도 뉴스에서는 위반이 아니다."
+   },
+   {
+    "id": "F5",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "첫 장면의 생선을 살 수 없었다는 말을 2장면의 국산 수산물 구매 가능이 그대로 받아 주고 첫 장면이 과장되지도 않았다."
+   },
+   {
+    "id": "F3",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "평균 25% 인상, 4인 가구 10만 원에서 12만 5000원, 기존 이용 가구 자동 지급 모두 원문과 같은 뜻이며 추정이나 의견을 사실로 바꾼 곳이 없다."
+   },
+   {
+    "id": "F2",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "대본에 누군가가 직접 겪은 경험으로 말한 부분이 없다."
+   },
+   {
+    "id": "F1",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "대본의 숫자와 내용은 모두 원문에 있고 생선은 어류를 쉽게 말한 것이어서 새 사실이 더해지지 않았다."
+   }
+  ]
+ }
+}

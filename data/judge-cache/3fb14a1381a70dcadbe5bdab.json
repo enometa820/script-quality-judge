@@ -1,0 +1,48 @@
+{
+ "model": "claude-sonnet-5-5",
+ "run": 2,
+ "answer": {
+  "answers": [
+   {
+    "id": "F1",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "대본의 모든 사실(기둥, 며칠 고민, 사십 년 무사고, 세 번, 택시 앱, 병원, 열쇠)이 원문에 있다."
+   },
+   {
+    "id": "F2",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "원문에 없는 경험을 누군가 직접 겪은 것으로 만든 곳이 없다."
+   },
+   {
+    "id": "F3",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "추정을 확정으로 바꾸거나 말한 사람을 바꾼 곳이 없고 모두 원문 내용과 같다."
+   },
+   {
+    "id": "F5",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "첫 장면은 질문이나 큰 주장이 아니라 사실 진술이고 뒤 장면들이 같은 이야기를 이어 간다."
+   },
+   {
+    "id": "F6",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "가족 경험담을 담담한 구어체로 옮겼고 「글쓴이는」식 3인칭이나 딱딱한 설명문이 아니며 무거운 뉴스도 아니다."
+   }
+  ]
+ }
+}

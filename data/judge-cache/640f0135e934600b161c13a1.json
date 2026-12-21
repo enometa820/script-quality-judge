@@ -1,0 +1,50 @@
+{
+ "model": "claude-sonnet-5-5",
+ "run": 0,
+ "answer": {
+  "answers": [
+   {
+    "id": "N1",
+    "covered": true,
+    "quote": "면접에서 탈락했던 회사로부터 6개월 뒤에 다시 연락이 왔어요.",
+    "misleads": false,
+    "reason": "탈락한 회사에서 6개월 뒤 다시 연락이 온 상황이 그대로 나온다."
+   },
+   {
+    "id": "N2",
+    "covered": true,
+    "quote": "회사는 경력이 아니라 희망 연봉이 문제였다고 탈락 이유를 말했죠.",
+    "misleads": false,
+    "reason": "다시 면접을 봤고 탈락 이유가 희망 연봉이었다는 핵심이 있다."
+   },
+   {
+    "id": "N3",
+    "covered": true,
+    "quote": "글쓴이는 연봉을 낮추지 않았고 결국 입사를 포기했습니다.",
+    "misleads": false,
+    "reason": "연봉을 낮추지 않고 입사를 포기한 결말이 나온다."
+   },
+   {
+    "id": "N4",
+    "covered": false,
+    "quote": "",
+    "misleads": false,
+    "reason": "후회하냐는 물음에 반반이라는 감정이 대본에 없고, 자존심이 상했다는 것은 다른 시점의 감정이다."
+   },
+   {
+    "id": "C1",
+    "covered": true,
+    "quote": "글쓴이는 당시 탈락시킨 담당자가 퇴사했다는 소식을 듣게 됐습니다.",
+    "misleads": false,
+    "reason": "담당자 퇴사 소식은 있으나, 그것이 다시 연락 온 이유라고 명시하지는 않아도 맥락상 알 수 있다."
+   },
+   {
+    "id": "C2",
+    "covered": true,
+    "quote": "회사는 경력이 아니라 희망 연봉이 문제였다고 탈락 이유를 말했죠.",
+    "misleads": false,
+    "reason": "경력이 아니라 희망 연봉이 탈락 이유였다고 명확히 말한다."
+   }
+  ]
+ }
+}

@@ -1,0 +1,64 @@
+{
+ "model": "claude-sonnet-5-5",
+ "run": 1,
+ "answer": {
+  "answers": [
+   {
+    "id": "C4",
+    "covered": false,
+    "quote": "",
+    "misleads": false,
+    "reason": "대본은 맞신고와 가중 조치를 전혀 언급하지 않아 오해를 일으키지도 않는다."
+   },
+   {
+    "id": "C3",
+    "covered": false,
+    "quote": "",
+    "misleads": false,
+    "reason": "대본은 가해 학생에게 별도 조치를 하지 않을 수 있다는 내용을 말하지 않는다."
+   },
+   {
+    "id": "C2",
+    "covered": true,
+    "quote": "고의나 중대한 과실이 없다면 신고하지 않은 행위를 폭력 축소나 은폐로 보지 않도록 명문화합니다.",
+    "misleads": false,
+    "reason": "고의나 중대한 과실이 없을 때라는 조건이 대본에 그대로 있다."
+   },
+   {
+    "id": "C1",
+    "covered": false,
+    "quote": "",
+    "misleads": false,
+    "reason": "대본은 관계회복 프로그램의 대상 조건이나 확대 적용을 말하지 않는다."
+   },
+   {
+    "id": "N4",
+    "covered": false,
+    "quote": "",
+    "misleads": false,
+    "reason": "대본에 대입 반영이나 졸업 이후 조치 근거 내용이 없다."
+   },
+   {
+    "id": "N3",
+    "covered": true,
+    "quote": "가해 학생이 불이익을 회피할 수 없도록 엄정하게 대응하고 교육적으로 회복하는 데 초점을 뒀습니다.",
+    "misleads": false,
+    "reason": "가해 학생의 불이익 회피 차단과 교육적 회복에 초점을 뒀다는 배경이 있다."
+   },
+   {
+    "id": "N2",
+    "covered": true,
+    "quote": "교육부는 21일 학교폭력 사안처리 제도 개선 방안을 발표했습니다.",
+    "misleads": false,
+    "reason": "교육부가 주체이고 교원과 가해 학생 등이 대상임이 대본에서 드러난다."
+   },
+   {
+    "id": "N1",
+    "covered": true,
+    "quote": "교육부는 21일 학교폭력 사안처리 제도 개선 방안을 발표했습니다.",
+    "misleads": false,
+    "reason": "교육부의 제도 개선 방안 발표와 교육적 회복·엄정 대응이라는 핵심이 대본에 있다."
+   }
+  ]
+ }
+}

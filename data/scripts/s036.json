@@ -1,0 +1,114 @@
+{
+ "id": "s036",
+ "kind": "news",
+ "style": "정책",
+ "round": 3,
+ "source_text": "내년부터 서민금융 복합지원 이용자에 대해 공공임대·전월세 지원 등 주거복지서비스 연계를 공식 개시한다. 또한 신용카드와 햇살론카드 모두 발급이 어려운 복합지원 이용자를 대상으로 월 50만 원 한도 소액 신용카드 출시도 추진한다. 이억원 금융위원장은 21일 허태정 대전광역시장, 김은경 서민금융진흥원장, 함영주 하나금융지주 회장 등 지방정부, 유관기관, 민간금융사 관계자와 함께 '대전 서민금융 복합지원센터' 개소식에 참석해 대전 지역 밀착형 복합지원 강화를 위한 업무협약 체결 및 센터 개소를 축하한 뒤 이같은 내용의 2027년 복합지원 업무계획을 발표했다. 이억원 금융위원장이 21일 대전 서구에서 열린 '대전 시민금융 복합지원센터' 개소식에서 발언하고 있다. 2026.12.21 (ⓒ뉴스1, 금융위원회 제공, 무단 전재-재배포 금지) ◆ 대전 복합지원센터 전국 3번째 개소 민·관 협업을 통해 금융·고용·복지 복합지원과 지역 민간금융을 한 곳에서 아우르는 '서민금융 복합지원센터'가 21일 전국 3번째로 대전에서 개소했다. 대전 복합지원센터에는 서민금융진흥원(서금원), 신용회복위원회(신복위), 하나은행, 하나미소금융 등 다양한 기관이 입주하며 정책서민금융, 채무조정, 고용·복지 등 복합지원 상담·연계와 함께 하나은행이 제공하는 금융상담까지 원스톱으로 제공해 복합적 어려움을 겪는 대전지역 서민·취약계층과 청년의 재기를 지원할 예정이다. 하나은행은 서금원 등 유관기관과 협업해 대전 지역 거주 복합지원 이용자를 대상으로 금리우대 등 지역 특화 전용 대출·적금상품(하나금융사다리)을 출시한다. 아울러, 대전 복합지원센터 입주기관들은 지역 내 복지·고용 등 유관기관과 함께 센터 방문에 어려움을 겪는 취약계층 지원을 위해 지역 곳곳을 방문하는 '찾아가는 복합지원' 서비스를 실시한다. 이억원 금융위원장은 모두발언을 통해 \"청년 한 사람의 경제적 자립은 한 개인의 성장을 넘어 지역의 활력이 되고, 나아가 대한민국의 새로운 성장동력이 될 것\"이라며 \"복합지원을 통해 학업, 취업준비, 창업 등 사회 진출 과정에서 지역 청년과 서민·취약계층이 마주하는 경제적 어려움을 민관이 함께 세심히 살피고 지원하겠다\"고 밝혔다. ◆ 2027년 복합지원 업무계획 한편 복합지원 개시 3주년을 맞아 서민·취약계층의 든든한 사회안전망으로 지속 기능할 수 있도록 복합지원 개선·고도화를 위한 2027년 업무계획을 마련했다.",
+ "source_license": "공공누리 제1유형(텍스트)",
+ "source_url": "https://www.korea.kr/news/policyNewsView.do?newsId=148978411",
+ "requested_format": "자동",
+ "start_params": {
+  "auto": {
+   "enabled": true,
+   "checkpoints": [
+    "script",
+    "render"
+   ],
+   "publish_msn": null,
+   "auto_publish": false,
+   "publish_warn": false,
+   "publish_tiktok": null,
+   "publish_youtube": null,
+   "publish_instagram": null
+  },
+  "voice": {
+   "model": "supertonic-3",
+   "speed": 1.1,
+   "steps": null,
+   "voice": "F1",
+   "language": null,
+   "provider": "internal",
+   "voice_id": null,
+   "speed_mode": null,
+   "cut_silence": false,
+   "voice_style": null,
+   "instructions": null,
+   "auto_audio_tags": false,
+   "inter_section_gap_ms": null,
+   "trim_section_silence": false
+  },
+  "watermark": null,
+  "script_llm": null,
+  "target_sec": 60,
+  "title_font": null,
+  "script_mode": "rewrite",
+  "caption_font": null,
+  "script_format": null,
+  "subject_layer": null,
+  "visual_source": "video",
+  "compose_format": "recommend",
+  "hook_intensity": "medium",
+  "verbatim_split": "sentence",
+  "wide_image_fit": "cover",
+  "prompt_override": null,
+  "reading_suggest": false,
+  "template_inputs": null,
+  "captions_enabled": null,
+  "render_preset_id": null,
+  "use_source_media": true,
+  "caption_highlight": null,
+  "reuse_source_media": false,
+  "compose_format_requested": null
+ },
+ "target_sec": 60,
+ "applied_format": "auto",
+ "collected_at": "2026-12-22 04:15:56",
+ "script": {
+  "id": "c2a80def-a47e-48e3-8a5d-026a8f64b6b2",
+  "text_source_id": "87bb59fc-3f03-434c-b1fc-db48b43bcc9f",
+  "status": "draft",
+  "full_text": "내년 서민금융 복합지원 계획에 공공임대가 함께 등장해요. 내년부터 복합지원 이용자에게 공공임대 등 주거복지서비스 연계를 공식 개시합니다. 신용카드와 햇살론카드 발급이 모두 어려운 이용자용 카드 출시도 추진하죠. 출시를 추진하는 소액 신용카드의 한도는 월 50만 원이래요.",
+  "sections": [
+   {
+    "role": "hook",
+    "text": "내년 서민금융 복합지원 계획에 공공임대가 함께 등장해요.",
+    "estimated_sec": 5.7,
+    "ungrounded_numbers": [],
+    "ungrounded_facts": []
+   },
+   {
+    "role": "point",
+    "text": "내년부터 복합지원 이용자에게 공공임대 등 주거복지서비스 연계를 공식 개시합니다.",
+    "estimated_sec": 8.3,
+    "ungrounded_numbers": [],
+    "ungrounded_facts": []
+   },
+   {
+    "role": "point",
+    "text": "신용카드와 햇살론카드 발급이 모두 어려운 이용자용 카드 출시도 추진하죠.",
+    "estimated_sec": 7.4,
+    "ungrounded_numbers": [],
+    "ungrounded_facts": []
+   },
+   {
+    "role": "cta",
+    "text": "출시를 추진하는 소액 신용카드의 한도는 월 50만 원이래요.",
+    "estimated_sec": 5.8,
+    "ungrounded_numbers": [],
+    "ungrounded_facts": []
+   }
+  ],
+  "estimated_duration_sec": 27.3,
+  "narration_sec": 21.142857142857142,
+  "narration_max_sec": 100.0,
+  "provider": "agent",
+  "error": null,
+  "translation": null,
+  "credit_quote": {
+   "credits": 12,
+   "max_credits": 14,
+   "ai_chars": 119
+  },
+  "start_translate": null
+ }
+}

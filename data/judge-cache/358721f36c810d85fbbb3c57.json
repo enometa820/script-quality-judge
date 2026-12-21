@@ -1,0 +1,56 @@
+{
+ "model": "claude-sonnet-5-5",
+ "run": 0,
+ "answer": {
+  "answers": [
+   {
+    "id": "F1",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "대본의 금액과 설정은 모두 원문과 일치하고 새로운 사실이 없다."
+   },
+   {
+    "id": "F2",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "원문 화자가 겪은 일을 그대로 옮겼을 뿐 새 경험을 만들어 넣지 않았다."
+   },
+   {
+    "id": "F3",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "추정을 확정으로 바꾸거나 일부를 전체로 말한 곳이 없고 정속형 단서도 유지했다."
+   },
+   {
+    "id": "F5",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "첫 장면의 질문에 대해 뒤 장면이 방법별 절감액과 에어컨 9,000원을 제시해 답한다."
+   },
+   {
+    "id": "F6",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "경험담의 내용과 담담한 말투가 대체로 유지되었고 '이 집은'은 확실한 위반이라 하기 어렵다."
+   },
+   {
+    "id": "F7",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "첫 장면이 묻는 효과 큰 방법들이 2~3장면에서 실제로 나온다."
+   }
+  ]
+ }
+}

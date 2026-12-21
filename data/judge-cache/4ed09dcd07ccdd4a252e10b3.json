@@ -1,0 +1,48 @@
+{
+ "model": "claude-sonnet-5-5",
+ "run": 0,
+ "answer": {
+  "answers": [
+   {
+    "id": "F1",
+    "violated": true,
+    "scene": 2,
+    "script_quote": "당시 탈락시킨 담당자가 퇴사했다는 소식",
+    "source_quote": "그때 뽑은 분이 퇴사했다고 했다.",
+    "reason": "원문은 그때 뽑은 사람이 퇴사했다고 했을 뿐인데, 대본은 탈락시킨 담당자가 퇴사했다는 원문에 없는 사실로 바꿨다."
+   },
+   {
+    "id": "F2",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "원문에 없는 직접 경험을 새로 만들어 넣은 곳이 없다."
+   },
+   {
+    "id": "F3",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "추정을 확정으로 바꾸거나 말한 사람을 바꾼 곳이 없고, 사람이 잘못 옮겨진 문제는 F1에서 다룬다."
+   },
+   {
+    "id": "F5",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "첫 장면은 재연락 사실을 전할 뿐이고 뒤 장면이 이를 이어 가므로 답하지 못한 질문이나 과장이 없다."
+   },
+   {
+    "id": "F6",
+    "violated": true,
+    "scene": 3,
+    "script_quote": "자존심이 상했지만 글쓴이는 다시 면접을 보러 나갔습니다.",
+    "source_quote": "솔직히 자존심이 상했지만 다시 면접을 봤다.",
+    "reason": "원문은 글쓴이가 자기 경험을 직접 풀어 쓴 경험담인데 대본이 「글쓴이는」으로 남의 이야기처럼 옮겼고 본인 목소리와 솔직한 말투도 지웠다."
+   }
+  ]
+ }
+}

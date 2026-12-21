@@ -1,0 +1,50 @@
+{
+ "model": "claude-sonnet-5-5",
+ "run": 0,
+ "answer": {
+  "answers": [
+   {
+    "id": "S1",
+    "needed": false,
+    "scene": 0,
+    "script_quote": "",
+    "advice": ""
+   },
+   {
+    "id": "S3",
+    "needed": false,
+    "scene": 0,
+    "script_quote": "",
+    "advice": ""
+   },
+   {
+    "id": "S4",
+    "needed": true,
+    "scene": 5,
+    "script_quote": "정가는 189,000원인데 이번 달까지는 149,000원이에요.",
+    "advice": "가격만 말하고 끝나므로 어디서 어떻게 살 수 있는지 등 다음에 할 행동을 한마디 덧붙여 맺어야 한다."
+   },
+   {
+    "id": "S5",
+    "needed": false,
+    "scene": 0,
+    "script_quote": "",
+    "advice": ""
+   },
+   {
+    "id": "S6",
+    "needed": false,
+    "scene": 0,
+    "script_quote": "",
+    "advice": ""
+   },
+   {
+    "id": "S7",
+    "needed": true,
+    "scene": 3,
+    "script_quote": "한 번 충전하면 표준 모드로 40분, 강력 모드로 9분을 써요.",
+    "advice": "무게와 사용 시간 같은 사양이 누구에게 왜 좋은지 빠져 있으니 \"한 번에 방 한두 곳을 청소할 수 있다\"처럼 사용자 이점으로 풀어 써야 한다."
+   }
+  ]
+ }
+}

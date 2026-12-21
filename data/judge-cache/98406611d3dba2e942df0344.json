@@ -1,0 +1,50 @@
+{
+ "model": "claude-sonnet-5-5",
+ "run": 0,
+ "answer": {
+  "answers": [
+   {
+    "id": "N1",
+    "covered": true,
+    "quote": "밤 11시마다 윗집에서 쿵쿵 소리가 나자 쪽지를 썼어요.",
+    "misleads": false,
+    "reason": "밤 11시 윗집 쿵쿵 소음으로 쪽지를 쓰게 됐다는 상황과 이사 석 달 된 점이 대본에 있다."
+   },
+   {
+    "id": "N2",
+    "covered": true,
+    "quote": "쪽지를 붙이러 올라가자 문이 열렸고, 할머니 한 분이 재활 운동 중이었죠.",
+    "misleads": false,
+    "reason": "쪽지를 붙이러 가다 재활 운동 중인 할머니를 만난 일이 나오고, 수술 후 운동이라는 점도 다음 문장에 있다."
+   },
+   {
+    "id": "N3",
+    "covered": true,
+    "quote": "다음 날 두꺼운 운동 매트를 사서 올려 드렸대요.",
+    "misleads": false,
+    "reason": "매트를 사서 드렸고 소음이 절반쯤 줄었다는 결말이 있다."
+   },
+   {
+    "id": "N4",
+    "covered": true,
+    "quote": "요즘 글쓴이는 그 소리가 나면 오늘도 운동하시는구나 하고 생각하죠.",
+    "misleads": false,
+    "reason": "소리를 이제 받아들이는 심정이 그대로 나온다."
+   },
+   {
+    "id": "C1",
+    "covered": true,
+    "quote": "소리는 절반쯤 줄었고",
+    "misleads": false,
+    "reason": "완전히 사라지지 않고 절반쯤 줄었다고 말한다."
+   },
+   {
+    "id": "C2",
+    "covered": true,
+    "quote": "낮에는 손주를 봐서 밤에만 할 수 있다고 했습니다.",
+    "misleads": false,
+    "reason": "낮에 손주를 봐야 해서 밤에만 운동할 수 있다는 이유가 대본에 있다."
+   }
+  ]
+ }
+}

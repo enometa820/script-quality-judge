@@ -1,0 +1,50 @@
+{
+ "model": "claude-sonnet-5-5",
+ "run": 1,
+ "answer": {
+  "answers": [
+   {
+    "id": "C3",
+    "covered": false,
+    "quote": "",
+    "misleads": false,
+    "reason": "대본은 선천 면역의 하위 구분이나 종·개인별 특정 전염병 비감염 가능성을 전혀 다루지 않아 오해를 부를 말도 없다."
+   },
+   {
+    "id": "C2",
+    "covered": true,
+    "quote": "하지만 면역계가 이물질 대신 자신에게 작동하는 상태는 질병에 해당해요.",
+    "misleads": false,
+    "reason": "면역계가 자신에게 작동하면 질병이라는 조건이 대본에 있다."
+   },
+   {
+    "id": "C1",
+    "covered": false,
+    "quote": "",
+    "misleads": false,
+    "reason": "대본은 선천 면역과 후천 면역의 구분이나 감염·예방접종으로 얻는 면역을 말하지 않으며, 틀린 결론을 유도하는 말도 없다."
+   },
+   {
+    "id": "N3",
+    "covered": false,
+    "quote": "",
+    "misleads": false,
+    "reason": "대본은 면역이 침입을 막아 재발병을 방지하고 건강의 바탕이 된다는 중요성을 말하지 않는다."
+   },
+   {
+    "id": "N2",
+    "covered": true,
+    "quote": "면역계는 이물질에 반응하지만, 자기 자신 앞에서는 달라요.",
+    "misleads": false,
+    "reason": "이물질에는 반응하고 자신에게는 반응하지 않도록 프로그램되어 있다는 작동 방식이 대본에 나온다."
+   },
+   {
+    "id": "N1",
+    "covered": true,
+    "quote": "면역은 병원균을 죽이거나 무력화해 감염과 질병에 대항하는 작용이죠.",
+    "misleads": false,
+    "reason": "면역의 정의가 대본에 거의 그대로 들어 있다."
+   }
+  ]
+ }
+}

@@ -1,0 +1,48 @@
+{
+ "model": "claude-sonnet-5-5",
+ "run": 1,
+ "answer": {
+  "answers": [
+   {
+    "id": "F6",
+    "violated": true,
+    "scene": 2,
+    "script_quote": "글쓴이는 송장을 확인해 보니 옆 동 같은 호수에서 온 택배라는 사실을 발견했죠.",
+    "source_quote": "송장을 보니 옆 동 같은 호수였다.",
+    "reason": "원문은 글쓴이가 자기 목소리로 쓴 경험담인데, 대본이 「글쓴이는」처럼 남의 이야기로 옮기고 「~죠」 식의 해설 말투로 바꿨다."
+   },
+   {
+    "id": "F5",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "첫 장면의 엉뚱한 택배 상황을 뒤 장면들이 이어받아 풀어 주고, 첫 장면이 뒤의 내용보다 크게 말하지도 않는다."
+   },
+   {
+    "id": "F3",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "추정이나 주장을 확정으로 바꾼 곳이 없고, 말한 사람을 바꾼 곳도 없다."
+   },
+   {
+    "id": "F2",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "원문에 없는 경험을 누군가 직접 겪은 것처럼 말한 곳이 없다."
+   },
+   {
+    "id": "F1",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "원문에 없는 구체적 사실을 더한 곳이 없다."
+   }
+  ]
+ }
+}

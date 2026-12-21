@@ -1,0 +1,56 @@
+{
+ "model": "claude-sonnet-5-5",
+ "run": 0,
+ "answer": {
+  "answers": [
+   {
+    "id": "F1",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "대본의 숫자와 사실은 모두 원문에 있고 새로 보탠 구체적 사실이 없다."
+   },
+   {
+    "id": "F2",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "누군가 직접 겪은 일로 바꾼 표현이 없다."
+   },
+   {
+    "id": "F3",
+    "violated": true,
+    "scene": 3,
+    "script_quote": "지하철 공사로 두 역이 닫혀 있는 영향도 있으며",
+    "source_quote": "같은 기간 지하철 공사로 두 역이 닫혀 있어 그 영향도 있다고 시는 설명했다.",
+    "reason": "원문은 시의 설명으로 전한 공사 영향을 대본이 출처 없이 확정된 사실처럼 말했다."
+   },
+   {
+    "id": "F5",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "첫 장면의 증가 주장을 뒤 장면이 시의 조치와 배경으로 뒷받침하고 과장도 없다."
+   },
+   {
+    "id": "F6",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "원문은 가벼운 행정 뉴스이고 대본은 합니다체 보도 문체를 유지했다."
+   },
+   {
+    "id": "F7",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "1장면에서 17%가 작년보다 늘어난 한빛시 버스 이용객임을 밝혔다."
+   }
+  ]
+ }
+}

@@ -1,0 +1,48 @@
+{
+ "model": "claude-sonnet-5-5",
+ "run": 0,
+ "answer": {
+  "answers": [
+   {
+    "id": "F1",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "대본의 수치와 설명은 모두 원문에 있는 내용이거나 뜻이 같은 표현이다."
+   },
+   {
+    "id": "F2",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "대본에 누군가가 직접 겪은 경험으로 바뀐 서술이 없다."
+   },
+   {
+    "id": "F3",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "원문도 고도 40°보다 높으면 보이지 않는다고 단정하므로 추정을 확정으로 바꾼 곳이 없고, 장면 5의 일반화는 위반으로 볼 만큼 확실하지 않다."
+   },
+   {
+    "id": "F5",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "첫 장면은 질문이 아니라 사실 진술이고, 뒤 장면들이 태양 고도와 무지개의 관계를 이어서 뒷받침한다."
+   },
+   {
+    "id": "F6",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "원문은 지식 설명문이고 대본도 설명 문체를 유지했으며 해요체도 이 경우 위반이 아니다."
+   }
+  ]
+ }
+}

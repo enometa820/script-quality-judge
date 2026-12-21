@@ -1,0 +1,57 @@
+{
+ "model": "claude-sonnet-5-5",
+ "run": 2,
+ "answer": {
+  "answers": [
+   {
+    "id": "N1",
+    "covered": true,
+    "quote": "한빛시에서 중고 거래 사기 조직이 붙잡혔습니다.",
+    "misleads": false,
+    "reason": "중고 거래 사기 조직 검거라는 사건이 명확히 나온다."
+   },
+   {
+    "id": "N2",
+    "covered": true,
+    "quote": "경찰은 총책 30대 남성 등 6명을 검거해 2명을 구속했다고 밝혔습니다.",
+    "misleads": false,
+    "reason": "한빛시 경찰이 총책 30대 남성 등 6명을 검거했다는 주체가 드러난다."
+   },
+   {
+    "id": "N3",
+    "covered": true,
+    "quote": "1년 동안 가짜 안전 결제 주소를 보내 212명에게서 3억 원을 가로챈 혐의를 받습니다.",
+    "misleads": false,
+    "reason": "범행 수법과 피해 규모가 나온다."
+   },
+   {
+    "id": "N4",
+    "covered": true,
+    "quote": "경찰은 거래 전에 판매자 계좌를 사기 조회 사이트에서 확인하라고 당부했습니다.",
+    "misleads": false,
+    "reason": "시청자가 할 행동이 안내된다."
+   },
+   {
+    "id": "C1",
+    "covered": true,
+    "quote": "6명을 검거해 2명을 구속했다고 밝혔습니다.",
+    "misleads": false,
+    "reason": "6명 검거, 2명 구속이 구분되어 있다."
+   },
+   {
+    "id": "C2",
+    "covered": true,
+    "quote": "3억 원을 가로챈 혐의를 받습니다.",
+    "misleads": false,
+    "reason": "'혐의를 받습니다'로 혐의 단계임이 드러난다."
+   },
+   {
+    "id": "C3",
+    "covered": false,
+    "quote": "",
+    "misleads": false,
+    "reason": "대본은 한빛시가 가상의 도시라고 밝히지 않지만, 이 주제를 말하지 않아 오해를 부르는 말도 없다."
+   }
+  ]
+ }
+}

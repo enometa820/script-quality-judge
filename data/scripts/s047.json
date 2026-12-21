@@ -1,0 +1,121 @@
+{
+ "id": "s047",
+ "kind": "news",
+ "style": "안내",
+ "round": 4,
+ "source_text": "가상의 도시 한빛시가 5월부터 어린이 예방접종 알림 서비스를 연다. 만 12세 이하 자녀를 둔 한빛시 주민이면 누구나 쓸 수 있다. 시 누리집의 '우리 아이 접종' 메뉴에서 보호자 휴대폰 번호와 아이의 생년월일을 넣으면 가입이 끝난다. 접종일 일주일 전과 하루 전에 문자로 알려 준다. 접종을 맞을 수 있는 가까운 병원 세 곳도 문자에 같이 나온다. 이용료는 없다. 다만 독감처럼 해마다 맞는 접종은 10월에만 알려 준다. 번호가 바뀌면 누리집에서 직접 고쳐야 알림이 이어진다.",
+ "source_license": "직접 지은 가상 사례",
+ "source_url": null,
+ "requested_format": "자동",
+ "start_params": {
+  "auto": {
+   "enabled": true,
+   "checkpoints": [
+    "script",
+    "render"
+   ],
+   "publish_msn": null,
+   "auto_publish": false,
+   "publish_warn": false,
+   "publish_tiktok": null,
+   "publish_youtube": null,
+   "publish_instagram": null
+  },
+  "voice": {
+   "model": "supertonic-3",
+   "speed": 1.1,
+   "steps": null,
+   "voice": "F1",
+   "language": null,
+   "provider": "internal",
+   "voice_id": null,
+   "speed_mode": null,
+   "cut_silence": false,
+   "voice_style": null,
+   "instructions": null,
+   "auto_audio_tags": false,
+   "inter_section_gap_ms": null,
+   "trim_section_silence": false
+  },
+  "watermark": null,
+  "script_llm": null,
+  "target_sec": 35,
+  "title_font": null,
+  "script_mode": "rewrite",
+  "caption_font": null,
+  "script_format": null,
+  "subject_layer": null,
+  "visual_source": "video",
+  "compose_format": "recommend",
+  "hook_intensity": "medium",
+  "verbatim_split": "sentence",
+  "wide_image_fit": "cover",
+  "prompt_override": null,
+  "reading_suggest": false,
+  "template_inputs": null,
+  "captions_enabled": null,
+  "render_preset_id": null,
+  "use_source_media": true,
+  "caption_highlight": null,
+  "reuse_source_media": false,
+  "compose_format_requested": null
+ },
+ "target_sec": 35,
+ "applied_format": "auto",
+ "collected_at": "2026-12-22 04:50:35",
+ "script": {
+  "id": "f193290c-1bb9-4007-a592-4531cda90b8c",
+  "text_source_id": "2cf5ab89-a716-4749-a871-978b1c88f62e",
+  "status": "draft",
+  "full_text": "한빛시가 아이의 예방접종 시기를 놓치지 않도록 문자 알림을 보내기로 했어요. 5월부터 만 12세 이하 자녀를 둔 주민이라면 누구나 알림 서비스를 신청할 수 있습니다. 시 누리집에서 보호자 번호와 아이 생년월일을 입력하면 접종 일주일 전과 하루 전에 문자가 발송됩니다. 알림 문자에는 가까운 병원 세 곳 정보도 포함되며 이용료는 없습니다. 단 독감 같은 매년 맞는 접종은 10월에만 알림이 제공됩니다.",
+  "sections": [
+   {
+    "role": "hook",
+    "text": "한빛시가 아이의 예방접종 시기를 놓치지 않도록 문자 알림을 보내기로 했어요.",
+    "estimated_sec": 7.6,
+    "ungrounded_numbers": [],
+    "ungrounded_facts": []
+   },
+   {
+    "role": "point",
+    "text": "5월부터 만 12세 이하 자녀를 둔 주민이라면 누구나 알림 서비스를 신청할 수 있습니다.",
+    "estimated_sec": 8.6,
+    "ungrounded_numbers": [],
+    "ungrounded_facts": []
+   },
+   {
+    "role": "point",
+    "text": "시 누리집에서 보호자 번호와 아이 생년월일을 입력하면 접종 일주일 전과 하루 전에 문자가 발송됩니다.",
+    "estimated_sec": 10.0,
+    "ungrounded_numbers": [],
+    "ungrounded_facts": []
+   },
+   {
+    "role": "point",
+    "text": "알림 문자에는 가까운 병원 세 곳 정보도 포함되며 이용료는 없습니다.",
+    "estimated_sec": 6.7,
+    "ungrounded_numbers": [],
+    "ungrounded_facts": []
+   },
+   {
+    "role": "cta",
+    "text": "단 독감 같은 매년 맞는 접종은 10월에만 알림이 제공됩니다.",
+    "estimated_sec": 5.8,
+    "ungrounded_numbers": [],
+    "ungrounded_facts": []
+   }
+  ],
+  "estimated_duration_sec": 38.7,
+  "narration_sec": 31.285714285714285,
+  "narration_max_sec": 100.0,
+  "provider": "agent",
+  "error": null,
+  "translation": null,
+  "credit_quote": {
+   "credits": 7,
+   "max_credits": 9,
+   "ai_chars": 168
+  },
+  "start_translate": null
+ }
+}

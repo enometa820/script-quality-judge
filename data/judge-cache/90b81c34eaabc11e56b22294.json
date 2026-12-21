@@ -1,0 +1,48 @@
+{
+ "model": "claude-sonnet-5-5",
+ "run": 0,
+ "answer": {
+  "answers": [
+   {
+    "id": "F1",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "대본의 숫자, 지명, 원인, 주장은 모두 원문에 있는 내용이고 새로 덧붙인 사실이 없다."
+   },
+   {
+    "id": "F2",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "누군가 직접 겪었다고 바꾼 표현이 없고 모두 기관이나 당사자의 발표·주장으로 전한다."
+   },
+   {
+    "id": "F3",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "가능성, 주장, 반박이라는 원문의 단서를 그대로 유지해 추정과 주장을 확정이나 사실로 바꾸지 않았다."
+   },
+   {
+    "id": "F5",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "첫 장면의 폭발 사고 사실을 뒤 장면이 원인 조사, 공방, 대피로 이어 가며 뒷받침하고 첫 장면이 과장되지도 않았다."
+   },
+   {
+    "id": "F6",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "사망 사고 뉴스를 '~습니다' 합니다체로 담담하게 전해 해요체나 흥미 위주의 말투가 없다."
+   }
+  ]
+ }
+}

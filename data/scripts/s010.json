@@ -1,0 +1,92 @@
+{
+ "id": "s010",
+ "kind": "blog",
+ "source_text": "퇴사하고 제주에서 한 달을 살았다. 숙소는 78만 원, 식비는 52만 원, 차 빌리는 데 61만 원이 들었다. 합치면 191만 원이다. 첫 주는 매일 바다에 갔고 둘째 주부터는 빨래와 장보기가 하루를 채웠다. 비가 11일 왔다. 쉬러 갔는데 일상이 따라왔다는 생각이 들었다. 다시 간다면 한 달이 아니라 열흘만 갈 것 같다.",
+ "source_license": "직접 지은 가상 사례",
+ "source_url": null,
+ "requested_format": "자동",
+ "start_params": {
+  "auto": null,
+  "voice": null,
+  "watermark": null,
+  "script_llm": null,
+  "target_sec": 35,
+  "title_font": null,
+  "script_mode": "rewrite",
+  "caption_font": null,
+  "script_format": null,
+  "subject_layer": null,
+  "visual_source": "video",
+  "compose_format": "recommend",
+  "hook_intensity": "medium",
+  "verbatim_split": "sentence",
+  "wide_image_fit": "cover",
+  "prompt_override": null,
+  "reading_suggest": false,
+  "template_inputs": null,
+  "captions_enabled": null,
+  "render_preset_id": null,
+  "use_source_media": true,
+  "caption_highlight": null,
+  "reuse_source_media": false,
+  "compose_format_requested": null
+ },
+ "target_sec": 35,
+ "collected_at": "2026-12-21 23:18:30",
+ "script": {
+  "id": "4ddfebfc-9a73-4a2b-ab31-833ec58bee74",
+  "text_source_id": "9b1381c5-7e33-41fe-8e4b-0087e60b264c",
+  "status": "draft",
+  "full_text": "퇴사 후 제주 한 달 살이는 차 대여료만 61만 원이었어요. 한 달 쉬러 간 글쓴이는 숙식비까지 191만 원을 썼대요. 첫 주에는 매일 바다에 가며 제주에서 시간을 보냈습니다. 둘째 주부터는 빨래와 장보기가 하루를 채우기 시작했죠. 일상이 따라온 듯해, 다시 간다면 열흘만 갈 것 같대요.",
+  "sections": [
+   {
+    "role": "hook",
+    "text": "퇴사 후 제주 한 달 살이는 차 대여료만 61만 원이었어요.",
+    "estimated_sec": 5.4,
+    "ungrounded_numbers": [],
+    "ungrounded_facts": []
+   },
+   {
+    "role": "point",
+    "text": "한 달 쉬러 간 글쓴이는 숙식비까지 191만 원을 썼대요.",
+    "estimated_sec": 5.1,
+    "ungrounded_numbers": [],
+    "ungrounded_facts": []
+   },
+   {
+    "role": "point",
+    "text": "첫 주에는 매일 바다에 가며 제주에서 시간을 보냈습니다.",
+    "estimated_sec": 5.5,
+    "ungrounded_numbers": [],
+    "ungrounded_facts": []
+   },
+   {
+    "role": "point",
+    "text": "둘째 주부터는 빨래와 장보기가 하루를 채우기 시작했죠.",
+    "estimated_sec": 5.5,
+    "ungrounded_numbers": [],
+    "ungrounded_facts": []
+   },
+   {
+    "role": "cta",
+    "text": "일상이 따라온 듯해, 다시 간다면 열흘만 갈 것 같대요.",
+    "estimated_sec": 5.0,
+    "ungrounded_numbers": [],
+    "ungrounded_facts": []
+   }
+  ],
+  "estimated_duration_sec": 26.5,
+  "narration_sec": 22.428571428571427,
+  "narration_max_sec": 100.0,
+  "provider": "agent",
+  "error": null,
+  "translation": null,
+  "credit_quote": {
+   "credits": 7,
+   "max_credits": 9,
+   "ai_chars": 119
+  },
+  "start_translate": null
+ },
+ "applied_format": "auto"
+}

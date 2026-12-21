@@ -1,0 +1,121 @@
+{
+ "id": "s030",
+ "kind": "community",
+ "style": "경험담",
+ "round": 2,
+ "source_text": "서른다섯에 처음으로 혼자 영화관에 갔다. 표를 한 장만 끊는 게 괜히 민망해서 키오스크 앞에서 한참 서 있었다. 막상 들어가 보니 혼자 온 사람이 나 말고도 여섯 명은 됐다. 팝콘을 나눠 먹을 사람이 없으니 제일 작은 걸 샀는데 그것도 남았다. 영화가 끝나고 아무와도 감상을 나누지 않고 걸어 나오는데, 그게 생각보다 좋았다. 여운이 다른 사람 말에 덮이지 않았다. 다음 달에도 혼자 갈 생각이다. 다만 팝콘은 안 살 거다.",
+ "source_license": "직접 지은 가상 사례",
+ "source_url": null,
+ "requested_format": "자동",
+ "start_params": {
+  "auto": {
+   "enabled": true,
+   "checkpoints": [
+    "script",
+    "render"
+   ],
+   "publish_msn": null,
+   "auto_publish": false,
+   "publish_warn": false,
+   "publish_tiktok": null,
+   "publish_youtube": null,
+   "publish_instagram": null
+  },
+  "voice": {
+   "model": "supertonic-3",
+   "speed": 1.1,
+   "steps": null,
+   "voice": "F1",
+   "language": null,
+   "provider": "internal",
+   "voice_id": null,
+   "speed_mode": null,
+   "cut_silence": false,
+   "voice_style": null,
+   "instructions": null,
+   "auto_audio_tags": false,
+   "inter_section_gap_ms": null,
+   "trim_section_silence": false
+  },
+  "watermark": null,
+  "script_llm": null,
+  "target_sec": 35,
+  "title_font": null,
+  "script_mode": "rewrite",
+  "caption_font": null,
+  "script_format": null,
+  "subject_layer": null,
+  "visual_source": "video",
+  "compose_format": "recommend",
+  "hook_intensity": "medium",
+  "verbatim_split": "sentence",
+  "wide_image_fit": "cover",
+  "prompt_override": null,
+  "reading_suggest": false,
+  "template_inputs": null,
+  "captions_enabled": null,
+  "render_preset_id": null,
+  "use_source_media": true,
+  "caption_highlight": null,
+  "reuse_source_media": false,
+  "compose_format_requested": null
+ },
+ "target_sec": 35,
+ "applied_format": "auto",
+ "collected_at": "2026-12-22 03:06:05",
+ "script": {
+  "id": "3f2c9420-c410-4733-a1ae-9140879c06d6",
+  "text_source_id": "0c6cabe7-b49c-4397-8ca3-b01b8d2ede0b",
+  "status": "draft",
+  "full_text": "서른다섯 살에 처음으로 혼자 영화관에 갔는데 표를 한 장만 끊는 게 민망했어요. 글쓴이는 키오스크 앞에서 표를 끊는 게 쑥스러워 한참을 서 있었다고 합니다. 막상 입장하니 혼자 온 사람이 본인 말고도 여섯 명이나 있었죠. 영화가 끝나고 아무와도 감상을 나누지 않고 걸어 나오는데 생각보다 좋았다고 해요. 다음 달에도 혼자 갈 생각이지만 팝콘은 사지 않기로 했습니다.",
+  "sections": [
+   {
+    "role": "hook",
+    "text": "서른다섯 살에 처음으로 혼자 영화관에 갔는데 표를 한 장만 끊는 게 민망했어요.",
+    "estimated_sec": 7.6,
+    "ungrounded_numbers": [],
+    "ungrounded_facts": []
+   },
+   {
+    "role": "point",
+    "text": "글쓴이는 키오스크 앞에서 표를 끊는 게 쑥스러워 한참을 서 있었다고 합니다.",
+    "estimated_sec": 7.4,
+    "ungrounded_numbers": [],
+    "ungrounded_facts": []
+   },
+   {
+    "role": "point",
+    "text": "막상 입장하니 혼자 온 사람이 본인 말고도 여섯 명이나 있었죠.",
+    "estimated_sec": 6.0,
+    "ungrounded_numbers": [],
+    "ungrounded_facts": []
+   },
+   {
+    "role": "point",
+    "text": "영화가 끝나고 아무와도 감상을 나누지 않고 걸어 나오는데 생각보다 좋았다고 해요.",
+    "estimated_sec": 8.1,
+    "ungrounded_numbers": [],
+    "ungrounded_facts": []
+   },
+   {
+    "role": "cta",
+    "text": "다음 달에도 혼자 갈 생각이지만 팝콘은 사지 않기로 했습니다.",
+    "estimated_sec": 6.0,
+    "ungrounded_numbers": [],
+    "ungrounded_facts": []
+   }
+  ],
+  "estimated_duration_sec": 35.0,
+  "narration_sec": 28.571428571428573,
+  "narration_max_sec": 100.0,
+  "provider": "agent",
+  "error": null,
+  "translation": null,
+  "credit_quote": {
+   "credits": 7,
+   "max_credits": 9,
+   "ai_chars": 152
+  },
+  "start_translate": null
+ }
+}

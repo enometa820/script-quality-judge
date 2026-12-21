@@ -1,0 +1,48 @@
+{
+ "model": "claude-sonnet-5-5",
+ "run": 0,
+ "answer": {
+  "answers": [
+   {
+    "id": "F1",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "대본의 사실은 모두 원문에 있는 내용이며 새로운 구체적 사실이 없다."
+   },
+   {
+    "id": "F2",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "누군가 직접 겪은 경험으로 바꾼 표현이 없다."
+   },
+   {
+    "id": "F3",
+    "violated": true,
+    "scene": 3,
+    "script_quote": "회사는 석 달 전 배관 점검을 요구했다고 주장하고, 노조는 점검을 마쳤다고 반박했습니다.",
+    "source_quote": "노조는 석 달 전 배관 점검을 요구했다고 주장했다. 회사는 점검을 마쳤다고 반박했다.",
+    "reason": "주장 주체가 뒤바뀌어 노조의 요구 주장과 회사의 반박이 서로 반대로 옮겨졌다."
+   },
+   {
+    "id": "F5",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "첫 장면의 폭발 사실을 뒤 장면들이 원인 조사와 대피 등으로 이어 받쳐 준다."
+   },
+   {
+    "id": "F6",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "사망 사고 뉴스에 맞게 합니다체를 쓰고 있으며 농담이나 감탄이 없다."
+   }
+  ]
+ }
+}

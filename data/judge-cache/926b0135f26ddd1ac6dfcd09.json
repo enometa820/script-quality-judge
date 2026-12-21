@@ -1,0 +1,48 @@
+{
+ "model": "claude-sonnet-5-5",
+ "run": 0,
+ "answer": {
+  "answers": [
+   {
+    "id": "F1",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "대본의 사실은 모두 원문에 있는 내용이다."
+   },
+   {
+    "id": "F2",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "원문에 없는 경험을 겪은 것처럼 말한 곳이 없다."
+   },
+   {
+    "id": "F3",
+    "violated": true,
+    "scene": 3,
+    "script_quote": "212명에게서 3억 원이나 가로챘거든요.",
+    "source_quote": "212명에게서 3억 원을 가로챈 혐의를 받는다.",
+    "reason": "원문은 혐의를 받는다고 했는데 대본은 가로챘다고 확정으로 말했다."
+   },
+   {
+    "id": "F5",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "첫 장면은 사건을 알리고 뒤 장면이 그 내용을 이어 뒷받침한다."
+   },
+   {
+    "id": "F6",
+    "violated": true,
+    "scene": 1,
+    "script_quote": "한빛시에서 중고 거래 사기 조직이 붙잡혔대요.",
+    "source_quote": "가상의 도시 한빛시에서 중고 거래 사기 조직이 붙잡혔다.",
+    "reason": "범죄 수사·검거를 전하는 무거운 뉴스인데 「~대요·~죠·~거든요」 같은 가벼운 어미를 썼다."
+   }
+  ]
+ }
+}

@@ -1,0 +1,48 @@
+{
+ "model": "claude-sonnet-5-5",
+ "run": 0,
+ "answer": {
+  "answers": [
+   {
+    "id": "F1",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "대본의 사실은 모두 원문에 있고 '가볍게 사용할 수 있다'는 1.4kg에 대한 상식적 연결이다."
+   },
+   {
+    "id": "F2",
+    "violated": true,
+    "scene": 1,
+    "script_quote": "안내를 받았습니다",
+    "source_quote": "제조사가 안내한다",
+    "reason": "원문의 제조사 안내를 말하는 사람이 직접 안내를 받은 경험처럼 바꿨다."
+   },
+   {
+    "id": "F3",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "추정이나 주장을 확정으로 바꾼 곳이 없고 카펫 흡입력 저하도 제조사 안내로 유지되었다."
+   },
+   {
+    "id": "F5",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "첫 장면은 질문이나 과장된 주장이 아니라 단점 안내이고 뒤 장면과 충돌하거나 더 크게 말하지 않는다."
+   },
+   {
+    "id": "F6",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "원문은 제품 설명글이라 해요체가 아닌 합쇼체 설명도 목소리에 맞고 위반 조건에 해당하지 않는다."
+   }
+  ]
+ }
+}

@@ -1,0 +1,36 @@
+{
+ "model": "claude-sonnet-5-5",
+ "run": 0,
+ "answer": {
+  "answers": [
+   {
+    "id": "S1",
+    "needed": false,
+    "scene": 0,
+    "script_quote": "",
+    "advice": ""
+   },
+   {
+    "id": "S3",
+    "needed": false,
+    "scene": 0,
+    "script_quote": "",
+    "advice": ""
+   },
+   {
+    "id": "S4",
+    "needed": false,
+    "scene": 0,
+    "script_quote": "",
+    "advice": ""
+   },
+   {
+    "id": "S5",
+    "needed": true,
+    "scene": 5,
+    "script_quote": "사장은 버리는 양을 줄인 것이 가장 큰 성과라고 했어요",
+    "advice": "3장면에서 이미 말한 '버리는 빵이 줄었다'는 내용을 되풀이하므로, 이 구절을 빼고 꾸러미 제한 이후 매출이나 버리는 양이 어떻게 됐는지 새 정보로 바꾸세요."
+   }
+  ]
+ }
+}

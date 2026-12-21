@@ -1,0 +1,56 @@
+{
+ "model": "claude-sonnet-5-5",
+ "run": 1,
+ "answer": {
+  "answers": [
+   {
+    "id": "F7",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "1장면에서 시장이 말한 것이 나오고 3장면에서 시민 설문으로 그에 대한 반응이 나온다."
+   },
+   {
+    "id": "F6",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "원문은 사망·재난·범죄 피해 뉴스도, 안내 글도, 개인 글도 아닌 일반 뉴스라 해요체는 위반이 아니다."
+   },
+   {
+    "id": "F5",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "첫 장면의 시장 발언을 뒤 장면의 시 안과 설문이 이어받아 뒷받침하고 첫 장면이 과장되지도 않았다."
+   },
+   {
+    "id": "F3",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "시장 발언은 발언으로, 설문 수치는 원문 그대로 옮겼고 결정 예정도 원문과 같아 추정이나 주장이 사실로 바뀐 곳이 없다."
+   },
+   {
+    "id": "F2",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "원문에 없는 직접 경험을 말하는 구절이 없다."
+   },
+   {
+    "id": "F1",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "숫자와 내용이 모두 원문에 있고 새로 보탠 사실이 없다."
+   }
+  ]
+ }
+}

@@ -1,0 +1,48 @@
+{
+ "model": "claude-sonnet-5-5",
+ "run": 0,
+ "answer": {
+  "answers": [
+   {
+    "id": "F1",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "대본의 날짜, 기관, 제도 내용은 모두 원문에 있는 것이고 새로 보탠 구체적 사실이 없다."
+   },
+   {
+    "id": "F2",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "누군가 직접 겪은 일처럼 말하는 구절이 없다."
+   },
+   {
+    "id": "F3",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "각 장면이 원문의 조건과 범위를 그대로 옮겼고 추정을 확정으로 바꾸거나 일부를 전체로 말한 곳이 없다."
+   },
+   {
+    "id": "F5",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "첫 장면의 질문에 장면 3이 고의나 중대한 과실이 없으면 은폐로 보지 않는다고 답하고, 첫 장면이 뒤 내용보다 크게 말하지도 않는다."
+   },
+   {
+    "id": "F6",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "원문은 정책 발표 기사이고 대본은 합니다체의 설명으로 옮겼으며 피해 뉴스나 안내 글에 해당하지 않아 세 경우 모두 아니다."
+   }
+  ]
+ }
+}

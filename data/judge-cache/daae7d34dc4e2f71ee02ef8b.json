@@ -1,0 +1,48 @@
+{
+ "model": "claude-sonnet-5-5",
+ "run": 1,
+ "answer": {
+  "answers": [
+   {
+    "id": "F6",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "원문은 제품 설명이라 해요체를 써도 위반이 아니고 글쓴이의 개인 경험담도 아니다."
+   },
+   {
+    "id": "F5",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "첫 장면이 던진 불편 문제를 뒤 장면이 정리함의 기능으로 받아 답하고 첫 장면이 과장되지도 않았다."
+   },
+   {
+    "id": "F3",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "추정이나 의견을 사실로 바꾼 곳이 없고 상판 두께 제한 등도 원문과 같은 뜻이다."
+   },
+   {
+    "id": "F2",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "누군가 직접 겪은 경험으로 바꾼 표현이 없다."
+   },
+   {
+    "id": "F1",
+    "violated": true,
+    "scene": 3,
+    "script_quote": "8kg까지 버텨요",
+    "source_quote": "최대 하중은 3kg 이다.",
+    "reason": "원문의 최대 하중은 3kg인데 대본은 8kg이라는 다른 숫자를 말한다."
+   }
+  ]
+ }
+}

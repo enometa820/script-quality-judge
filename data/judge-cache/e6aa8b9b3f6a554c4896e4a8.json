@@ -1,0 +1,48 @@
+{
+ "model": "claude-sonnet-5-5",
+ "run": 0,
+ "answer": {
+  "answers": [
+   {
+    "id": "F1",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "대본의 금액, 기간, 조건, 인원 등은 모두 원문에 있는 내용이고 새로 덧붙인 사실이 없다."
+   },
+   {
+    "id": "F2",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "누군가 직접 겪은 일처럼 말하는 구절이 없다."
+   },
+   {
+    "id": "F3",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "추정을 확정으로 바꾸거나 일부를 전체로 일반화한 곳이 없고, 장면 1의 조건은 장면 2에서 바로 보완된다."
+   },
+   {
+    "id": "F5",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "첫 장면의 주장(10만 원 이용권)을 뒤 장면이 대상, 신청, 사용처로 뒷받침하고, 첫 장면이 과장되지도 않았다."
+   },
+   {
+    "id": "F6",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "안내 글인 원문의 신청 방법(기간, 장소, 신분증)을 대본이 장면 3에서 그대로 전하고 있다."
+   }
+  ]
+ }
+}

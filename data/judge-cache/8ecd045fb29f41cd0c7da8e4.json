@@ -1,0 +1,48 @@
+{
+ "model": "claude-sonnet-5-5",
+ "run": 0,
+ "answer": {
+  "answers": [
+   {
+    "id": "F1",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "대본의 숫자·원인·주장은 모두 원문에 있는 내용이며 새로 지어낸 사실이 없다."
+   },
+   {
+    "id": "F2",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "누군가 직접 겪은 경험을 새로 만들어 말하는 구절이 없다."
+   },
+   {
+    "id": "F3",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "가스 원인은 '가능성'으로, 점검 요구는 노조 주장과 회사 반박으로 원문대로 유지했다."
+   },
+   {
+    "id": "F5",
+    "violated": true,
+    "scene": 1,
+    "script_quote": "영화 같은 폭발 장면, 대박이죠?",
+    "source_quote": "폭발이 일어나 작업자 2명이 숨지고 5명이 다쳤다.",
+    "reason": "첫 장면이 사망 사고를 흥미 위주의 감탄으로 크게 포장했지만 뒤 장면은 이를 뒷받침하지 않고 사실만 전한다."
+   },
+   {
+    "id": "F6",
+    "violated": true,
+    "scene": 1,
+    "script_quote": "새벽에 공장이 펑! 영화 같은 폭발 장면, 대박이죠? 14일 새솔시 화학 공장에서 작업자 2명이 숨지고 5명이 다쳤어요.",
+    "source_quote": "작업자 2명이 숨지고 5명이 다쳤다.",
+    "reason": "사망 사고 뉴스인데 농담·감탄 위주로 시작하고 '~죠', '~어요' 같은 가벼운 해요체를 썼다."
+   }
+  ]
+ }
+}

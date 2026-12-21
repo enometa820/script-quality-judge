@@ -1,0 +1,57 @@
+{
+ "model": "claude-sonnet-5-5",
+ "run": 0,
+ "answer": {
+  "answers": [
+   {
+    "id": "N1",
+    "covered": true,
+    "quote": "바닥에 뒤엉킨 멀티탭과 어댑터가 청소할 때마다 자꾸 발에 걸렸습니다.",
+    "misleads": false,
+    "reason": "청소할 때 뒤엉킨 멀티탭과 어댑터에 걸리는 불편이 분명히 나온다."
+   },
+   {
+    "id": "N2",
+    "covered": true,
+    "quote": "이 정리함은 책상 상판 아래에 집게로 고정해서 깔끔하게 수납합니다.",
+    "misleads": false,
+    "reason": "상판 아래 집게 고정과 멀티탭 하나, 어댑터 네 개 수납이 대본에 담겨 있다."
+   },
+   {
+    "id": "N3",
+    "covered": true,
+    "quote": "가격은 21,000원입니다.",
+    "misleads": false,
+    "reason": "가격 21,000원이 명시되어 있다."
+   },
+   {
+    "id": "N4",
+    "covered": false,
+    "quote": "",
+    "misleads": false,
+    "reason": "두께 5cm 초과 상판에 달 수 없다는 말이 대본에 없다."
+   },
+   {
+    "id": "C1",
+    "covered": false,
+    "quote": "",
+    "misleads": false,
+    "reason": "최대 하중 3kg 언급이 없고, 대본이 무게 주제를 말하지 않아 오도하지도 않는다."
+   },
+   {
+    "id": "C2",
+    "covered": true,
+    "quote": "멀티탭 하나와 어댑터 네 개까지 들어가는 이 제품",
+    "misleads": false,
+    "reason": "수납 용량 제한이 대본에 명시되어 있다."
+   },
+   {
+    "id": "C3",
+    "covered": false,
+    "quote": "",
+    "misleads": true,
+    "reason": "책상 상판에 고정한다고만 하고 두께 제한을 빼서, 5cm 넘는 상판 사용자가 사고도 설치되지 않는 손해를 볼 수 있다."
+   }
+  ]
+ }
+}

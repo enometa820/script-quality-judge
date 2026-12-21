@@ -1,0 +1,48 @@
+{
+ "model": "claude-sonnet-5-5",
+ "run": 2,
+ "answer": {
+  "answers": [
+   {
+    "id": "F1",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "대본의 숫자와 사실은 모두 원문에 있거나 같은 뜻의 표현이다."
+   },
+   {
+    "id": "F2",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "누군가 직접 겪은 경험으로 바뀐 내용이 없다."
+   },
+   {
+    "id": "F3",
+    "violated": true,
+    "scene": 1,
+    "script_quote": "이 빵집은 이 방법 하나로 매출이 폭발했어요.",
+    "source_quote": "다만 사장은 매출이 크게 늘지는 않았다고 말한다.",
+    "reason": "원문은 매출이 크게 늘지 않았다고 했는데 대본 첫 장면은 매출이 폭발했다고 사실을 뒤집었다."
+   },
+   {
+    "id": "F5",
+    "violated": true,
+    "scene": 1,
+    "script_quote": "이 빵집은 이 방법 하나로 매출이 폭발했어요.",
+    "source_quote": "다만 사장은 매출이 크게 늘지는 않았다고 말한다.",
+    "reason": "첫 장면의 매출 폭발 주장을 뒤 장면이 뒷받침하지 않고 오히려 매출이 크게 늘지 않았다고 말해 첫 장면이 과장이다."
+   },
+   {
+    "id": "F6",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "원문은 무거운 사건 뉴스나 안내 글이 아니라 일반 소식 글이라 해요체를 써도 위반이 아니다."
+   }
+  ]
+ }
+}

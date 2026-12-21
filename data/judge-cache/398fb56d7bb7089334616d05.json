@@ -1,0 +1,48 @@
+{
+ "model": "claude-sonnet-5-5",
+ "run": 1,
+ "answer": {
+  "answers": [
+   {
+    "id": "F6",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "안내 글인데 대본이 앱으로 신청하고 어려우면 전화로 신청하는 방법을 말하고 있어 장르에 맞다."
+   },
+   {
+    "id": "F5",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "첫 장면의 방식 변경을 뒤 장면이 앱 신청, 전화 신청, 요금, 스티커 종료로 뒷받침하고 과장도 없다."
+   },
+   {
+    "id": "F3",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "날짜, 요금, 환불 등이 원문과 같고 추정을 확정으로 바꾸거나 주체를 바꾼 곳이 없다."
+   },
+   {
+    "id": "F2",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "대본에 누군가 직접 겪은 경험을 말하는 구절이 없다."
+   },
+   {
+    "id": "F1",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "대본의 숫자와 이름은 모두 원문에 있고 새로 덧붙인 사실이 없다."
+   }
+  ]
+ }
+}

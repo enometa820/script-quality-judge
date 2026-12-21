@@ -1,0 +1,50 @@
+{
+ "model": "claude-sonnet-5-5",
+ "run": 0,
+ "answer": {
+  "answers": [
+   {
+    "id": "S1",
+    "needed": false,
+    "scene": 0,
+    "script_quote": "",
+    "advice": ""
+   },
+   {
+    "id": "S3",
+    "needed": false,
+    "scene": 0,
+    "script_quote": "",
+    "advice": ""
+   },
+   {
+    "id": "S4",
+    "needed": true,
+    "scene": 4,
+    "script_quote": "주민 300명이 대피했고, 시는 공기 검사에서 유해 물질이 나오지 않았다고 밝혔습니다.",
+    "advice": "원인 조사가 어떻게 이어지는지나 주민이 언제 돌아가는지 같은 앞으로의 일로 맺어 이야기가 끊기지 않게 하세요."
+   },
+   {
+    "id": "S5",
+    "needed": true,
+    "scene": 1,
+    "script_quote": "영화 같은 폭발 장면, 대박이죠?",
+    "advice": "사망자가 난 사고를 '대박'이라고 부르는 어색하고 부적절한 말투를 지우고 담담한 문장으로 바꾸세요."
+   },
+   {
+    "id": "S6",
+    "needed": false,
+    "scene": 0,
+    "script_quote": "",
+    "advice": ""
+   },
+   {
+    "id": "S7",
+    "needed": false,
+    "scene": 0,
+    "script_quote": "",
+    "advice": ""
+   }
+  ]
+ }
+}

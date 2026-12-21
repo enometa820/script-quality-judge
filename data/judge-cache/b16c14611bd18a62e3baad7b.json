@@ -1,0 +1,36 @@
+{
+ "model": "claude-sonnet-5-5",
+ "run": 0,
+ "answer": {
+  "answers": [
+   {
+    "id": "S1",
+    "needed": false,
+    "scene": 0,
+    "script_quote": "",
+    "advice": ""
+   },
+   {
+    "id": "S3",
+    "needed": false,
+    "scene": 0,
+    "script_quote": "",
+    "advice": ""
+   },
+   {
+    "id": "S4",
+    "needed": false,
+    "scene": 0,
+    "script_quote": "",
+    "advice": ""
+   },
+   {
+    "id": "S5",
+    "needed": true,
+    "scene": 3,
+    "script_quote": "주민은 당시 좁은 진입로로 소방차 한 대가 늦었다고 증언했습니다.",
+    "advice": "1장면에서 이미 말한 '좁은 진입로'를 되풀이하지 말고 '주민은 소방차 한 대가 10분쯤 늦게 왔다고 말했습니다'처럼 새 정보 중심의 짧은 문장으로 바꾸세요."
+   }
+  ]
+ }
+}

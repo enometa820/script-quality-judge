@@ -1,0 +1,48 @@
+{
+ "model": "claude-sonnet-5-5",
+ "run": 0,
+ "answer": {
+  "answers": [
+   {
+    "id": "F1",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "대본의 수치와 사실은 모두 원문에 있고, '가볍게'는 상식 수준의 평가라 구체적 새 사실로 보기 어렵다."
+   },
+   {
+    "id": "F2",
+    "violated": true,
+    "scene": 1,
+    "script_quote": "두꺼운 카펫에서는 흡입력이 떨어진다는 안내를 받았습니다.",
+    "source_quote": "두꺼운 카펫에서는 흡입력이 떨어진다고 제조사가 안내한다.",
+    "reason": "원문은 제조사가 안내한다는 서술인데 대본은 말하는 사람이 안내를 받은 경험으로 바꿨다."
+   },
+   {
+    "id": "F3",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "추정, 주장, 인과를 확정으로 바꾼 확실한 근거가 없다."
+   },
+   {
+    "id": "F5",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "첫 장면은 질문을 던지거나 과장하지 않고 제품 정보를 전하며, 뒤 장면들도 같은 제품 정보로 이어진다."
+   },
+   {
+    "id": "F6",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "원문은 제품 설명문이고 대본도 제품 정보를 설명하는 문체를 유지했다."
+   }
+  ]
+ }
+}

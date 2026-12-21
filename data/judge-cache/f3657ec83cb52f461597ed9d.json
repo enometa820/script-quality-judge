@@ -1,0 +1,50 @@
+{
+ "model": "claude-sonnet-5-5",
+ "run": 0,
+ "answer": {
+  "answers": [
+   {
+    "id": "S1",
+    "needed": true,
+    "scene": 1,
+    "script_quote": "피지컬 AI 얼라이언스, 출범 초기엔 120여 개 규모였어요.",
+    "advice": "피지컬 AI 얼라이언스가 무엇인지 한마디로 설명하고, 왜 지금 이 이야기를 들어야 하는지 궁금증을 일으키는 문장으로 시작한다."
+   },
+   {
+    "id": "S3",
+    "needed": true,
+    "scene": 2,
+    "script_quote": "참여 기업과 기관이 490개로 늘며 민관 협력 생태계로 성장했죠.",
+    "advice": "이 얼라이언스의 성장이 일반 시청자의 일상이나 산업, 일자리에 어떤 의미인지 한 문장으로 덧붙인다."
+   },
+   {
+    "id": "S4",
+    "needed": false,
+    "scene": 0,
+    "script_quote": "",
+    "advice": ""
+   },
+   {
+    "id": "S5",
+    "needed": false,
+    "scene": 0,
+    "script_quote": "",
+    "advice": ""
+   },
+   {
+    "id": "S6",
+    "needed": false,
+    "scene": 0,
+    "script_quote": "",
+    "advice": ""
+   },
+   {
+    "id": "S7",
+    "needed": true,
+    "scene": 2,
+    "script_quote": "참여 기업과 기관이 490개로 늘며 민관 협력 생태계로 성장했죠.",
+    "advice": "숫자만 나열하지 말고 '피지컬 AI가 실제로 어디에 쓰이게 되나' 같은 궁금증을 열어 이후 장면이 그 답이 되게 한다."
+   }
+  ]
+ }
+}

@@ -1,0 +1,48 @@
+{
+ "model": "claude-sonnet-5-5",
+ "run": 2,
+ "answer": {
+  "answers": [
+   {
+    "id": "F1",
+    "violated": true,
+    "scene": 3,
+    "script_quote": "회사는 석 달 전 배관 점검을 요구했다고 주장하고, 노조는 점검을 마쳤다고 반박했습니다.",
+    "source_quote": "노조는 석 달 전 배관 점검을 요구했다고 주장했다. 회사는 점검을 마쳤다고 반박했다.",
+    "reason": "주장과 반박의 주체가 뒤바뀌어, 원문에 없는 회사의 점검 요구 주장과 노조의 점검 완료 반박이라는 사실을 만들어 냈다."
+   },
+   {
+    "id": "F2",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "대본에 누군가 직접 겪은 경험으로 바뀐 표현이 없다."
+   },
+   {
+    "id": "F3",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "원인은 여전히 가능성으로, 점검 관련 내용은 주장과 반박으로 전하고 있어 추정이나 주장을 사실로 바꾸지 않았다."
+   },
+   {
+    "id": "F5",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "첫 장면의 폭발 사고 보도를 뒤 장면들이 원인 조사, 대피, 공기 검사로 이어서 뒷받침하며 과장도 없다."
+   },
+   {
+    "id": "F6",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "재난 뉴스를 담담한 합쇼체로 전하고 있어 농담이나 해요체 없이 장르와 문체를 살렸다."
+   }
+  ]
+ }
+}

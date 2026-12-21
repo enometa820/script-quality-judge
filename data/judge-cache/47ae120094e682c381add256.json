@@ -1,0 +1,64 @@
+{
+ "model": "claude-sonnet-5-5",
+ "run": 1,
+ "answer": {
+  "answers": [
+   {
+    "id": "C4",
+    "covered": true,
+    "quote": "새솔시에 6개월 넘게 주민등록을 둔 청년이 대상입니다.",
+    "misleads": false,
+    "reason": "대본 [2]가 6개월 넘는 주민등록 조건을 그대로 말한다."
+   },
+   {
+    "id": "C3",
+    "covered": true,
+    "quote": "이용권은 공연, 전시, 서점에서 쓸 수 있고",
+    "misleads": false,
+    "reason": "사용처가 공연, 전시, 서점으로 나열돼 있어 그 범위를 알 수 있다."
+   },
+   {
+    "id": "C2",
+    "covered": true,
+    "quote": "올해 12월 31일이 지나면 사라집니다.",
+    "misleads": false,
+    "reason": "대본 [5]가 사용 기한을 밝힌다."
+   },
+   {
+    "id": "C1",
+    "covered": true,
+    "quote": "선착순 5,000명까지만 받으니 서두르는 게 좋습니다.",
+    "misleads": false,
+    "reason": "선착순 5,000명 제한이 대본에 있다."
+   },
+   {
+    "id": "N4",
+    "covered": true,
+    "quote": "신청은 이달 20일부터 말일까지입니다.",
+    "misleads": false,
+    "reason": "신청 기간이 대본에 있다."
+   },
+   {
+    "id": "N3",
+    "covered": false,
+    "quote": "",
+    "misleads": false,
+    "reason": "청년의 문화 생활 부담을 줄이려는 사업이라는 취지가 대본에 없다."
+   },
+   {
+    "id": "N2",
+    "covered": true,
+    "quote": "새솔시에 사는 만 19세에서 24세 청년이라면",
+    "misleads": false,
+    "reason": "대상이 새솔시의 만 19~24세 청년이고 6개월 넘는 주민등록 조건도 말한다."
+   },
+   {
+    "id": "N1",
+    "covered": true,
+    "quote": "문화 이용권 10만 원을 받을 수 있습니다.",
+    "misleads": false,
+    "reason": "청년에게 문화 이용권 10만 원을 준다는 핵심이 있다."
+   }
+  ]
+ }
+}

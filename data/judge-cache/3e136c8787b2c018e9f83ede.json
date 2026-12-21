@@ -1,0 +1,48 @@
+{
+ "model": "claude-sonnet-5-5",
+ "run": 0,
+ "answer": {
+  "answers": [
+   {
+    "id": "F1",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "대본의 사실은 모두 원문에 있는 내용이거나 같은 뜻의 표현이다."
+   },
+   {
+    "id": "F2",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "'확인해보니'는 원문 화자가 실제로 겪은 일을 옮긴 것이라 없던 경험을 만들지 않았다."
+   },
+   {
+    "id": "F3",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "추정을 확정으로 바꾸거나 일부를 전체로 바꾼 곳이 없고, 원문도 사실로 서술했다."
+   },
+   {
+    "id": "F5",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "첫 장면이 푸딩이 사라졌다는 사건을 제시하고 뒤 장면이 그 원인을 밝혀 답하므로 문제가 없다."
+   },
+   {
+    "id": "F6",
+    "violated": true,
+    "scene": 2,
+    "script_quote": "글쓴이는 화가 나서 뚜껑에 이름을 적으라는 메모를 붙였죠.",
+    "source_quote": "화가 나서 뚜껑에 '드신 분 이름 적어 주세요'라고 써 붙였다.",
+    "reason": "원문은 글쓴이가 자기 경험을 1인칭으로 풀어 쓴 글인데, 대본이 '글쓴이는'과 '~죠' 해설체로 남의 이야기처럼 옮겼다."
+   }
+  ]
+ }
+}

@@ -1,0 +1,57 @@
+{
+ "model": "claude-sonnet-5-5",
+ "run": 0,
+ "answer": {
+  "answers": [
+   {
+    "id": "N1",
+    "covered": true,
+    "quote": "한빛시의 한 요양원에서 19일 새벽 불이 나 입소자 2명이 숨지고 9명이 병원으로 옮겨졌습니다.",
+    "misleads": false,
+    "reason": "요양원 화재로 2명이 숨지고 9명이 병원으로 옮겨졌다는 핵심이 있다."
+   },
+   {
+    "id": "N2",
+    "covered": true,
+    "quote": "한빛시의 한 요양원에서 19일 새벽 불이 나 입소자 2명이 숨지고",
+    "misleads": false,
+    "reason": "한빛시 요양원 입소자들의 일임을 알 수 있다."
+   },
+   {
+    "id": "N3",
+    "covered": true,
+    "quote": "소방 당국은 1층 세탁실 건조기 과열을 원인으로 보고 조사 중입니다.",
+    "misleads": false,
+    "reason": "건조기 과열이 원인으로 조사 중이라는 배경이 있다."
+   },
+   {
+    "id": "N4",
+    "covered": true,
+    "quote": "시는 관내 요양 시설 41곳을 다음 주까지 점검하기로 했어요.",
+    "misleads": false,
+    "reason": "시의 점검 계획이 그대로 있다."
+   },
+   {
+    "id": "C1",
+    "covered": false,
+    "quote": "",
+    "misleads": true,
+    "reason": "대본은 '원인으로 보고 조사 중'이라 해 원문의 '가능성'보다 단정에 가깝게 들려 시청자가 원인이 거의 확정된 것으로 오해할 수 있다."
+   },
+   {
+    "id": "C2",
+    "covered": true,
+    "quote": "스프링클러가 작동했음에도 요양원 방화문 하나가 열려 있어 연기가 퍼졌어요.",
+    "misleads": false,
+    "reason": "스프링클러 작동과 열린 방화문 때문에 연기가 퍼졌다는 점이 모두 있다."
+   },
+   {
+    "id": "C3",
+    "covered": true,
+    "quote": "유족들은 인력 부족을 주장했고 요양원 측은 법적 인원을 지켰다고 반박했습니다.",
+    "misleads": false,
+    "reason": "양측 주장이 엇갈린다는 점이 드러난다."
+   }
+  ]
+ }
+}

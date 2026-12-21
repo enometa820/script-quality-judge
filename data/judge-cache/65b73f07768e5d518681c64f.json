@@ -1,0 +1,48 @@
+{
+ "model": "claude-sonnet-5-5",
+ "run": 0,
+ "answer": {
+  "answers": [
+   {
+    "id": "F1",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "대본의 내용은 모두 원문에 있거나 부도체 특성에서 나오는 상식적 연결이라 새로운 구체적 사실이 없다."
+   },
+   {
+    "id": "F2",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "누군가 직접 겪은 경험으로 바꾼 표현이 없다."
+   },
+   {
+    "id": "F3",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "1장면의 '번개는 지표면으로 향해요'가 다소 넓게 말하지만 4장면이 다른 종류의 번개를 구분하고 있어 확정 근거가 될 만한 왜곡은 아니다."
+   },
+   {
+    "id": "F5",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "1장면의 의문(부도체인 공기에서 왜 번개가 치나)을 2·3장면이 전기장이 부도체 특성을 능가해 방전한다고 답한다."
+   },
+   {
+    "id": "F6",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "원문은 지식 설명문이라 해요체를 써도 위반이 아니다."
+   }
+  ]
+ }
+}

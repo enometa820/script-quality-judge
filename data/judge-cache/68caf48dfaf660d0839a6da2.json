@@ -1,0 +1,64 @@
+{
+ "model": "claude-sonnet-5-5",
+ "run": 0,
+ "answer": {
+  "answers": [
+   {
+    "id": "N1",
+    "covered": true,
+    "quote": "12월 31일 오후 6시부터 내년 1월 4일 오전 9시까지 모든 병무서비스가 중단됩니다.",
+    "misleads": false,
+    "reason": "서비스 중단이라는 사건과 기간이 명확히 나온다."
+   },
+   {
+    "id": "N2",
+    "covered": true,
+    "quote": "새해 첫날을 맞이한 병역 미필자와 복무자들에게 서비스 공백이 발생할 예정이에요.",
+    "misleads": false,
+    "reason": "병무서비스 이용자인 병역 미필자와 복무자의 일임을 알 수 있다."
+   },
+   {
+    "id": "N3",
+    "covered": true,
+    "quote": "병무행정시스템을 10년 만에 전면 개편하여 새로운 디지털플랫폼을 개통하기 때문입니다.",
+    "misleads": false,
+    "reason": "새 디지털플랫폼 개통이라는 이유가 나온다."
+   },
+   {
+    "id": "N4",
+    "covered": true,
+    "quote": "국외여행 허가는 서비스 중단 전에 미리 받아야 출국에 문제가 생기지 않습니다.",
+    "misleads": false,
+    "reason": "중단 전에 미리 처리해야 한다는 후속 행동이 나온다."
+   },
+   {
+    "id": "C1",
+    "covered": false,
+    "quote": "",
+    "misleads": false,
+    "reason": "중단 전에 허가를 받으라는 말은 있으나 12월 29일 신청 기한은 없고, 이를 몰라도 틀린 결론으로 이끄는 말은 없다."
+   },
+   {
+    "id": "C2",
+    "covered": false,
+    "quote": "",
+    "misleads": false,
+    "reason": "허가 대상 범위가 대본에 없으며 대본이 그에 대해 잘못 말하지는 않는다."
+   },
+   {
+    "id": "C3",
+    "covered": false,
+    "quote": "",
+    "misleads": false,
+    "reason": "인천공항 긴급허가와 요건 문제는 대본에 언급이 없다."
+   },
+   {
+    "id": "C4",
+    "covered": true,
+    "quote": "중단 기간에는 민원 신청은 물론 정부24를 통한 병적증명서 발급도 모두 제한됩니다.",
+    "misleads": false,
+    "reason": "민원 신청과 병적증명서 발급 제한이 나오며 핵심 의미가 전달된다."
+   }
+  ]
+ }
+}

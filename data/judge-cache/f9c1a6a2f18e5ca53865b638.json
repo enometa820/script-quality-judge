@@ -1,0 +1,56 @@
+{
+ "model": "claude-sonnet-5-5",
+ "run": 1,
+ "answer": {
+  "answers": [
+   {
+    "id": "F7",
+    "violated": true,
+    "scene": 1,
+    "script_quote": "도서관이 책을 빌리는 곳이 아니라 머무는 곳이 되어야 한다고 한빛시 시장이 말했어요.",
+    "source_quote": "사서 단체는 장서가 줄면 어린이와 노인이 불편하다며 반대했다.",
+    "reason": "시장의 발언은 나오지만 그에 대한 반응(사서 단체의 반대)이 대본 어디에도 없다."
+   },
+   {
+    "id": "F6",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "원문은 사망·재난·범죄 피해 뉴스가 아니라 정책 뉴스이므로 해요체를 써도 위반이 아니다."
+   },
+   {
+    "id": "F5",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "첫 장면의 시장 발언을 뒤 장면의 안, 설문, 결정 일정이 이어서 뒷받침하며 첫 장면이 과장되지도 않았다."
+   },
+   {
+    "id": "F3",
+    "violated": true,
+    "scene": 1,
+    "script_quote": "도서관이 책을 빌리는 곳이 아니라 머무는 곳이 되어야 한다고 한빛시 시장이 말했어요.",
+    "source_quote": "시는 다음 달 공청회를 연 뒤 결정한다.",
+    "reason": "해당 없음으로 보이나 아래 장면 4의 '최종 결정'이 원문의 '결정'과 같은 뜻이므로 실제로는 위반 아님."
+   },
+   {
+    "id": "F2",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "대본에 누군가 직접 겪은 경험으로 바뀐 내용이 없다."
+   },
+   {
+    "id": "F1",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "대본의 숫자와 사실은 모두 원문에 있고 새로 덧붙인 구체적 사실이 없다."
+   }
+  ]
+ }
+}

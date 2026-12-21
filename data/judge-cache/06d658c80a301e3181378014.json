@@ -1,0 +1,43 @@
+{
+ "model": "claude-sonnet-5-5",
+ "run": 1,
+ "answer": {
+  "answers": [
+   {
+    "id": "C3",
+    "covered": true,
+    "quote": "태양의 고도가 40도보다 높으면 무지개를 전혀 볼 수 없다는 사실이 있습니다.",
+    "misleads": false,
+    "reason": "대본이 40도 초과 시 무지개가 안 보이고 수평선 가까이일 때 가장 잘 보인다고 둘 다 말한다."
+   },
+   {
+    "id": "C2",
+    "covered": false,
+    "quote": "",
+    "misleads": false,
+    "reason": "대본은 2차 무지개나 색 순서 반대를 전혀 언급하지 않아 오해를 부를 말도 없다."
+   },
+   {
+    "id": "C1",
+    "covered": false,
+    "quote": "",
+    "misleads": false,
+    "reason": "대본은 색의 개수나 일곱 색을 언급하지 않아 문화권별 차이를 알 수 없지만 틀린 말도 하지 않는다."
+   },
+   {
+    "id": "N2",
+    "covered": true,
+    "quote": "무지개는 공기 중의 물방울에 햇빛이 닿아 굴절과 반사가 일어나며 분산되는 현상이에요.",
+    "misleads": false,
+    "reason": "물방울에 빛이 닿아 굴절·반사되고 분산되어 생긴다는 핵심이 있다."
+   },
+   {
+    "id": "N1",
+    "covered": false,
+    "quote": "",
+    "misleads": false,
+    "reason": "대본은 무지개가 하늘의 반원형 호를 이루는 색의 띠라는 정의를 말하지 않고 현상이라고만 한다."
+   }
+  ]
+ }
+}

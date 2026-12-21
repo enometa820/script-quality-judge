@@ -1,0 +1,43 @@
+{
+ "model": "claude-sonnet-5-5",
+ "run": 0,
+ "answer": {
+  "answers": [
+   {
+    "id": "N1",
+    "covered": false,
+    "quote": "",
+    "misleads": false,
+    "reason": "대본은 오로라가 무엇인지(태양 입자가 대기 자기장과 마찰해 내는 빛 현상) 정의하지 않는다."
+   },
+   {
+    "id": "N2",
+    "covered": false,
+    "quote": "",
+    "misleads": false,
+    "reason": "태양풍 입자가 지구 자기장에 이끌려 대기로 들어가 빛을 낸다는 원리가 대본에 없다."
+   },
+   {
+    "id": "N3",
+    "covered": true,
+    "quote": "강한 지자기 폭풍은 전력망과 위성 운용, 항법과 통신에 영향을 줄 수 있어요.",
+    "misleads": false,
+    "reason": "지자기 폭풍이 전력망·위성·항법·통신에 영향을 준다는 중요성이 담겨 있다."
+   },
+   {
+    "id": "C1",
+    "covered": true,
+    "quote": "극지방에서 보기 쉬운 오로라, 남쪽 관측에는 조건이 있어요.",
+    "misleads": false,
+    "reason": "극지방에서 잘 보이고 태양 활동이 강해 지자기 폭풍이 생길 때 저위도로 확장된다는 조건이 있다."
+   },
+   {
+    "id": "C2",
+    "covered": false,
+    "quote": "",
+    "misleads": false,
+    "reason": "대본은 2024년 5월 중위도 관측을 말하지만 G5, 2003년 이후 최강이라는 점과 흔치 않은 사례라는 점이 없어 조건을 알 수 없고, 오해를 부를 말도 아니다."
+   }
+  ]
+ }
+}

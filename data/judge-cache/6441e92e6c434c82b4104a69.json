@@ -1,0 +1,43 @@
+{
+ "model": "claude-sonnet-5-5",
+ "run": 2,
+ "answer": {
+  "answers": [
+   {
+    "id": "N1",
+    "covered": true,
+    "quote": "소방청은 24일부터 내년 1월 3일까지 소방안전대책을 추진합니다.",
+    "misleads": false,
+    "reason": "소방청이 기간을 정해 소방안전대책을 추진한다는 핵심이 있다."
+   },
+   {
+    "id": "N2",
+    "covered": true,
+    "quote": "소방청은 24일부터 내년 1월 3일까지 소방안전대책을 추진합니다. / 서울 명동과 부산 광안리 등 17곳이 중점관리지역으로 정해졌죠.",
+    "misleads": false,
+    "reason": "주체인 소방청과 중점관리지역 17곳이 언급된다."
+   },
+   {
+    "id": "N3",
+    "covered": false,
+    "quote": "",
+    "misleads": false,
+    "reason": "연말연시에 사람이 많이 모일 것으로 예상된다는 배경이 대본에 없다."
+   },
+   {
+    "id": "N4",
+    "covered": false,
+    "quote": "",
+    "misleads": false,
+    "reason": "사고 시 초기 대응이나 긴급구조통제단, 전국 소방동원령 같은 후속 대응이 없고 구급차 근접 배치는 사전 대비일 뿐이다."
+   },
+   {
+    "id": "C1",
+    "covered": false,
+    "quote": "",
+    "misleads": false,
+    "reason": "집중관리기간에 대한 언급이 대본에 없고, 이 주제를 말하지 않으므로 오도하지도 않는다."
+   }
+  ]
+ }
+}

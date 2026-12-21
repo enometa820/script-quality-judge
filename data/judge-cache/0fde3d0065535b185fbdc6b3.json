@@ -1,0 +1,48 @@
+{
+ "model": "claude-sonnet-5-5",
+ "run": 1,
+ "answer": {
+  "answers": [
+   {
+    "id": "F6",
+    "violated": true,
+    "scene": 1,
+    "script_quote": "6개를 바다로 열어버렸어요.",
+    "source_quote": "16개의 칸 중 6개를 바다로 열었다.",
+    "reason": "원문은 천 명 넘는 사망자가 난 해양 참사를 전하는 글인데, 대본이 「~어요」 같은 가벼운 해요체와 '열어버렸어요'라는 말투를 썼다."
+   },
+   {
+    "id": "F5",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "첫 장면은 질문이나 과장된 주장을 던지지 않고 충돌 상황을 서술하며, 뒤 장면들이 침몰과 그 여파를 이어서 설명한다."
+   },
+   {
+    "id": "F3",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "구명정 부족과 느슨한 규정, 피난처 부재, 권고와 협약 설립은 모두 원문이 같은 맥락으로 이어서 말한 내용이라 확실한 왜곡이 없다."
+   },
+   {
+    "id": "F2",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "대본에는 누군가 직접 겪은 경험으로 바꾼 말이 없다."
+   },
+   {
+    "id": "F1",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "대본의 숫자와 이름은 모두 원문에 있고, 새로 덧붙인 구체적 사실이 없다."
+   }
+  ]
+ }
+}

@@ -1,0 +1,48 @@
+{
+ "model": "claude-sonnet-5-5",
+ "run": 1,
+ "answer": {
+  "answers": [
+   {
+    "id": "F6",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "원문은 지식 설명문이고 대본도 설명 위주여서 장르와 문체가 어긋나지 않으며, 해요체는 위반이 아니다."
+   },
+   {
+    "id": "F5",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "첫 장면의 태양 고도 주장을 뒤 장면이 태양 높이와 무지개의 관계로 이어 받쳐 주고, 첫 장면이 뒤보다 크게 말한다고 할 근거도 없다."
+   },
+   {
+    "id": "F3",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "대본은 원문의 서술을 추정이나 일부·전체, 주장·사실 관계를 바꾸지 않고 옮겼다."
+   },
+   {
+    "id": "F2",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "대본에 누군가 직접 겪은 경험으로 말하는 구절이 없다."
+   },
+   {
+    "id": "F1",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "대본에 원문에 없는 숫자나 이름, 원인, 결과 같은 구체적 사실이 없고 모두 원문 내용 안에 있다."
+   }
+  ]
+ }
+}

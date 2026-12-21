@@ -1,0 +1,56 @@
+{
+ "model": "claude-sonnet-5-5",
+ "run": 2,
+ "answer": {
+  "answers": [
+   {
+    "id": "F1",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "렌트비는 차 빌리는 비용과 같은 뜻이고 금액과 사실이 원문과 일치한다."
+   },
+   {
+    "id": "F2",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "원문에 없는 경험을 새로 만들어 말한 곳이 없다."
+   },
+   {
+    "id": "F3",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "추정, 전체와 일부, 주장의 주체가 바뀐 곳이 없고 원문 내용을 그대로 옮겼다."
+   },
+   {
+    "id": "F5",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "첫 장면의 총비용 191만 원을 장면 2의 항목별 금액이 뒷받침한다."
+   },
+   {
+    "id": "F6",
+    "violated": true,
+    "scene": 2,
+    "script_quote": "글쓴이는 숙소비 78만 원과 식비 52만 원에 렌트비 61만 원을 썼습니다.",
+    "source_quote": "숙소는 78만 원, 식비는 52만 원, 차 빌리는 데 61만 원이 들었다.",
+    "reason": "원문은 글쓴이가 자기 경험을 자기 목소리로 쓴 글인데 대본은 「글쓴이는」처럼 남의 이야기로 옮기고 3인칭 전달투로 바꿨다."
+   },
+   {
+    "id": "F7",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "글쓴이가 말한 내용이 나오고 장면 4와 5에 글쓴이의 반응과 생각이 담겨 있다."
+   }
+  ]
+ }
+}

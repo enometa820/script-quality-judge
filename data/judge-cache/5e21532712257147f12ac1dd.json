@@ -1,0 +1,48 @@
+{
+ "model": "claude-sonnet-5-5",
+ "run": 1,
+ "answer": {
+  "answers": [
+   {
+    "id": "F6",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "원문은 제품 소개 글이라 해요체를 써도 위반이 아니고, 경험담이나 무거운 뉴스, 신청 안내 글에도 해당하지 않는다."
+   },
+   {
+    "id": "F5",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "첫 장면은 소개를 알리는 평범한 문장이고, 뒤 장면이 정리함의 수납량, 하중, 제한, 가격을 이어서 설명하므로 질문이나 과장이 없다."
+   },
+   {
+    "id": "F3",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "3kg 하중, 5cm 상판 제한, 수납 개수는 원문과 같은 사실이며 추정을 확정으로 바꾼 곳이 없다."
+   },
+   {
+    "id": "F2",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "대본에는 누군가 써 봤거나 겪었다는 말이 없고, '재 보세요'는 청자에게 하는 권유일 뿐이다."
+   },
+   {
+    "id": "F1",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "대본의 숫자와 조건은 모두 원문에 있고, '이름 그대로 정리해 주는 물건'은 상식 수준의 표현이다."
+   }
+  ]
+ }
+}

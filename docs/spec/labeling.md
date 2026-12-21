@@ -21,6 +21,12 @@ created: 2026-12-22
 
 실행: `python3 tools/label/server.py --port 4700 --round round2`
 
+## 검토 단계
+
+혼자 붙인 라벨을 고정한 뒤, 판정기의 의견과 원문 근거를 보면서 최종 판단을 다시 고른다. 처음 라벨(`round2.json`)은 바뀌지 않고 최종 판단은 `round2-reviewed.json` 에 `first_verdict` 와 같이 남는다. 판정기의 의견을 본 뒤의 판단이라 판정기의 정확도를 재는 데는 쓰지 않는다.
+
+실행: `python3 tools/label/server.py --port 4700 --review`
+
 ## 파일
 
 | 파일 | 내용 |

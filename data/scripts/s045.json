@@ -1,0 +1,121 @@
+{
+ "id": "s045",
+ "kind": "news",
+ "style": "정책",
+ "round": 4,
+ "source_text": "비대면진료가 오는 24일부터 본격 시행된다. 초진은 7일 이내 처방을 원칙으로 하되, 6개월 이내 해당 의료기관에서 같은 증상으로 대면진료를 받은 사람에게는 지역이나 처방일수 제한 없이 처방할 수 있도록 했다. 또 의료기관별 비대면진료 비율은 반기 30% 이내로 제한하고, 환자의 상태를 시각적으로 확인하는 것이 필수인 질환에 대해서는 화상진료를 실시하도록 했다. 보건복지부는 개정 '의료법'에 따라 12월 24일부터 비대면진료 제도를 본격 시행한다고 밝혔다. 이번 제도화는 대면진료를 원칙으로 하되, 만성질환자와 의료취약계층의 편의성을 높이고 의약품 오남용 등의 안전 우려를 해소하는 데 중점을 두었다. 시행 초기 6개월은 계도기간을 운영한다. 정부는 지난 2020년 2월 코로나19 확산에 대응하기 위해 비대면진료를 한시적으로 허용했으며, 2023년 6월부터 비대면진료 시범사업을 운영하면서 보완·확대해 왔다. 코로나19 확진 판정을 받은 환자에게 전화 걸어 비대면 진료를 보고 있는 모습. 2022.2.17 (ⓒ뉴스1, 무단 전재-재배포 금지) ◆ 6개월 내 동일 기관·증상 대면 진료 시 처방 제한 없어 6개월 이내 해당 의료기관에서 동일한 증상으로 대면진료를 받은 환자는 지역이나 처방일수에 별도 제한 없이 비대면진료를 이용할 수 있다. 이에 따라 지속적 치료와 장기처방이 필요한 만성질환자 등도 정기 대면진료와 비대면진료를 병행해 편리하게 건강관리를 할 수 있다. 초진 비대면진료의 경우 환자의 정확한 건강상태와 치료 경과를 파악하는 데 한계가 있어 별도의 안전장치를 마련했다. 비대면진료 이후 필요한 경우 신속하게 대면진료로 연계할 수 있도록 환자의 주민등록상 주소지 또는 실거주지가 속한 시·도 내 의료기관을 이용하도록 했다. 초진 비대면진료는 대면진료를 받기 전까지 치료가 끊기지 않도록 하는 보완 수단으로, 장기·반복 처방에 따른 환자 안전 문제와 의약품 오남용을 방지하기 위해 7일 이내 처방을 원칙으로 했다. 다만, 기존 치료의 지속이 필요한 환자의 불편을 최소화하기 위해 진료·처방이력이 확인되는 등 일정 요건을 충족하는 경우 환자별 연 1회(다른 의료기관에서 처방받은 경우 포함)에 한해 30일 이내 처방을 허용한다. ◆ 의료취약계층의 의료접근성 보장 및 안전장치 마련 희귀질환자, 제1형 당뇨병 환자, 장애인 등은 질환의 특성과 진료의 연속성을 고려해 지역 및 의료기관 종별 제한에 예외를 인정한다. 의약품은 약국 방문 수령을 원칙으로 하되 섬·벽지 거주자, 장기요양수급자, 등록장애인, 희귀질환자 등은 약국 외 수령이 가능하도록 했다.",
+ "source_license": "공공누리 제1유형(텍스트)",
+ "source_url": "https://www.korea.kr/news/policyNewsView.do?newsId=148978400",
+ "requested_format": "자동",
+ "start_params": {
+  "auto": {
+   "enabled": true,
+   "checkpoints": [
+    "script",
+    "render"
+   ],
+   "publish_msn": null,
+   "auto_publish": false,
+   "publish_warn": false,
+   "publish_tiktok": null,
+   "publish_youtube": null,
+   "publish_instagram": null
+  },
+  "voice": {
+   "model": "supertonic-3",
+   "speed": 1.1,
+   "steps": null,
+   "voice": "F1",
+   "language": null,
+   "provider": "internal",
+   "voice_id": null,
+   "speed_mode": null,
+   "cut_silence": false,
+   "voice_style": null,
+   "instructions": null,
+   "auto_audio_tags": false,
+   "inter_section_gap_ms": null,
+   "trim_section_silence": false
+  },
+  "watermark": null,
+  "script_llm": null,
+  "target_sec": 35,
+  "title_font": null,
+  "script_mode": "rewrite",
+  "caption_font": null,
+  "script_format": null,
+  "subject_layer": null,
+  "visual_source": "video",
+  "compose_format": "recommend",
+  "hook_intensity": "medium",
+  "verbatim_split": "sentence",
+  "wide_image_fit": "cover",
+  "prompt_override": null,
+  "reading_suggest": false,
+  "template_inputs": null,
+  "captions_enabled": null,
+  "render_preset_id": null,
+  "use_source_media": true,
+  "caption_highlight": null,
+  "reuse_source_media": false,
+  "compose_format_requested": null
+ },
+ "target_sec": 35,
+ "applied_format": "auto",
+ "collected_at": "2026-12-22 04:48:50",
+ "script": {
+  "id": "c26ab1f4-3c3f-46e8-9bcc-5549cf42c85a",
+  "text_source_id": "ac84ce29-d01f-4882-83a2-1323d86d88ee",
+  "status": "draft",
+  "full_text": "비대면진료를 하려고 해도 환자의 상태에 따라 제한이 따를 수 있어요. 보건복지부는 개정 의료법에 따라 12월 24일부터 비대면진료 제도를 본격 시행합니다. 만성질환자와 의료취약계층의 편의성을 높이고 의약품 오남용 등의 안전 우려를 해소하는 데 중점을 두었습니다. 초진 비대면진료는 7일 이내 처방을 원칙으로 하며 의료기관별 비대면진료 비율은 반기 30% 이내로 제한합니다. 시행 초기 6개월은 계도기간을 운영합니다.",
+  "sections": [
+   {
+    "role": "hook",
+    "text": "비대면진료를 하려고 해도 환자의 상태에 따라 제한이 따를 수 있어요.",
+    "estimated_sec": 6.7,
+    "ungrounded_numbers": [],
+    "ungrounded_facts": []
+   },
+   {
+    "role": "point",
+    "text": "보건복지부는 개정 의료법에 따라 12월 24일부터 비대면진료 제도를 본격 시행합니다.",
+    "estimated_sec": 8.6,
+    "ungrounded_numbers": [],
+    "ungrounded_facts": []
+   },
+   {
+    "role": "point",
+    "text": "만성질환자와 의료취약계층의 편의성을 높이고 의약품 오남용 등의 안전 우려를 해소하는 데 중점을 두었습니다.",
+    "estimated_sec": 11.0,
+    "ungrounded_numbers": [],
+    "ungrounded_facts": []
+   },
+   {
+    "role": "stat",
+    "text": "초진 비대면진료는 7일 이내 처방을 원칙으로 하며 의료기관별 비대면진료 비율은 반기 30% 이내로 제한합니다.",
+    "estimated_sec": 11.0,
+    "ungrounded_numbers": [],
+    "ungrounded_facts": []
+   },
+   {
+    "role": "cta",
+    "text": "시행 초기 6개월은 계도기간을 운영합니다.",
+    "estimated_sec": 4.4,
+    "ungrounded_numbers": [],
+    "ungrounded_facts": []
+   }
+  ],
+  "estimated_duration_sec": 41.6,
+  "narration_sec": 32.57142857142857,
+  "narration_max_sec": 100.0,
+  "provider": "agent",
+  "error": null,
+  "translation": null,
+  "credit_quote": {
+   "credits": 7,
+   "max_credits": 9,
+   "ai_chars": 181
+  },
+  "start_translate": null
+ }
+}

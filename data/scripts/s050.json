@@ -1,0 +1,121 @@
+{
+ "id": "s050",
+ "kind": "community",
+ "style": "경험담",
+ "round": 4,
+ "source_text": "마흔이 넘어서 수영을 배우기 시작했다. 첫날 킥판을 잡고 25미터를 가는 데 세 번을 섰다. 옆 레인 초등학생이 나를 두 번 앞질렀다. 창피해서 그만둘까 했는데 강사님이 물을 무서워하지 않는 것만으로도 절반은 한 거라고 했다. 석 달째인 지금은 자유형으로 50미터를 쉬지 않고 간다. 숨이 차서 벽을 잡으면 그 초등학생이 엄지를 들어 준다. 수영을 하고 온 날은 잠이 잘 온다. 살은 하나도 안 빠졌다. 그래도 화요일과 목요일이 기다려진다.",
+ "source_license": "직접 지은 가상 사례",
+ "source_url": null,
+ "requested_format": "자동",
+ "start_params": {
+  "auto": {
+   "enabled": true,
+   "checkpoints": [
+    "script",
+    "render"
+   ],
+   "publish_msn": null,
+   "auto_publish": false,
+   "publish_warn": false,
+   "publish_tiktok": null,
+   "publish_youtube": null,
+   "publish_instagram": null
+  },
+  "voice": {
+   "model": "supertonic-3",
+   "speed": 1.1,
+   "steps": null,
+   "voice": "F1",
+   "language": null,
+   "provider": "internal",
+   "voice_id": null,
+   "speed_mode": null,
+   "cut_silence": false,
+   "voice_style": null,
+   "instructions": null,
+   "auto_audio_tags": false,
+   "inter_section_gap_ms": null,
+   "trim_section_silence": false
+  },
+  "watermark": null,
+  "script_llm": null,
+  "target_sec": 35,
+  "title_font": null,
+  "script_mode": "rewrite",
+  "caption_font": null,
+  "script_format": null,
+  "subject_layer": null,
+  "visual_source": "video",
+  "compose_format": "recommend",
+  "hook_intensity": "medium",
+  "verbatim_split": "sentence",
+  "wide_image_fit": "cover",
+  "prompt_override": null,
+  "reading_suggest": false,
+  "template_inputs": null,
+  "captions_enabled": null,
+  "render_preset_id": null,
+  "use_source_media": true,
+  "caption_highlight": null,
+  "reuse_source_media": false,
+  "compose_format_requested": null
+ },
+ "target_sec": 35,
+ "applied_format": "auto",
+ "collected_at": "2026-12-22 04:53:02",
+ "script": {
+  "id": "7bc6955d-7129-42ea-86d4-226acfba4bef",
+  "text_source_id": "56b77df4-e9c9-4bca-888d-4c6126bc61b1",
+  "status": "draft",
+  "full_text": "수영 첫날, 옆 레인 초등학생이 글쓴이를 두 번 앞질렀어요. 마흔이 넘어 수영을 시작한 글쓴이는 창피해 그만둘까 했대요. 강사는 물을 안 무서워하는 것만으로 절반은 한 거라 했죠. 석 달째 자유형 50미터를 가면 그 아이가 엄지를 듭니다. 살은 하나도 안 빠졌지만 화요일과 목요일이 기다려진대요.",
+  "sections": [
+   {
+    "role": "hook",
+    "text": "수영 첫날, 옆 레인 초등학생이 글쓴이를 두 번 앞질렀어요.",
+    "estimated_sec": 5.5,
+    "ungrounded_numbers": [],
+    "ungrounded_facts": []
+   },
+   {
+    "role": "point",
+    "text": "마흔이 넘어 수영을 시작한 글쓴이는 창피해 그만둘까 했대요.",
+    "estimated_sec": 6.0,
+    "ungrounded_numbers": [],
+    "ungrounded_facts": []
+   },
+   {
+    "role": "point",
+    "text": "강사는 물을 안 무서워하는 것만으로 절반은 한 거라 했죠.",
+    "estimated_sec": 5.5,
+    "ungrounded_numbers": [],
+    "ungrounded_facts": []
+   },
+   {
+    "role": "point",
+    "text": "석 달째 자유형 50미터를 가면 그 아이가 엄지를 듭니다.",
+    "estimated_sec": 5.4,
+    "ungrounded_numbers": [],
+    "ungrounded_facts": []
+   },
+   {
+    "role": "cta",
+    "text": "살은 하나도 안 빠졌지만 화요일과 목요일이 기다려진대요.",
+    "estimated_sec": 5.7,
+    "ungrounded_numbers": [],
+    "ungrounded_facts": []
+   }
+  ],
+  "estimated_duration_sec": 28.0,
+  "narration_sec": 23.0,
+  "narration_max_sec": 100.0,
+  "provider": "agent",
+  "error": null,
+  "translation": null,
+  "credit_quote": {
+   "credits": 7,
+   "max_credits": 9,
+   "ai_chars": 124
+  },
+  "start_translate": null
+ }
+}

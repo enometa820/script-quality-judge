@@ -1,0 +1,48 @@
+{
+ "model": "claude-sonnet-5-5",
+ "run": 0,
+ "answer": {
+  "answers": [
+   {
+    "id": "F1",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "대본의 사실(14일 새벽, 사망 2명·부상 5명, 가스 가능성, 300명 대피, 공기 검사)은 모두 원문에 있다."
+   },
+   {
+    "id": "F2",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "원문에 없는 직접 경험을 누군가 겪은 것처럼 말하는 구절이 없다."
+   },
+   {
+    "id": "F3",
+    "violated": true,
+    "scene": 3,
+    "script_quote": "회사는 석 달 전 노조의 점검 요구를 무시했습니다.",
+    "source_quote": "노조는 석 달 전 배관 점검을 요구했다고 주장했다. 회사는 점검을 마쳤다고 반박했다.",
+    "reason": "노조의 주장이고 회사가 반박한 내용을 회사가 요구를 무시했다는 확정 사실로 바꿨다."
+   },
+   {
+    "id": "F5",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "첫 장면은 사건 개요를 전할 뿐이고 뒤 장면이 이를 뒷받침하며 과장도 없다."
+   },
+   {
+    "id": "F6",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "사망 사고 뉴스에 맞게 '~습니다' 합쇼체를 쓰고 농담이나 감탄이 없다."
+   }
+  ]
+ }
+}

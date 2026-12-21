@@ -1,0 +1,48 @@
+{
+ "model": "claude-sonnet-5-5",
+ "run": 1,
+ "answer": {
+  "answers": [
+   {
+    "id": "F6",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "원문은 제품 소개 글이라 해요체 사용이 위반이 아니고 경험담이나 안내 글 유형에도 해당하지 않는다."
+   },
+   {
+    "id": "F5",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "첫 장면의 문제 제기(걸린다)를 뒤 장면의 정리함 설명이 해결책으로 받고 있고 과장도 없다."
+   },
+   {
+    "id": "F3",
+    "violated": true,
+    "scene": 4,
+    "script_quote": "상판 두께와 상관없이 어떤 책상에도 달 수 있어요.",
+    "source_quote": "두께 5cm 가 넘는 상판에는 달 수 없다.",
+    "reason": "원문은 두께 5cm 초과 상판에 달 수 없다는 제한을 뒀는데 대본은 이를 어떤 책상에도 가능하다고 일반화했다."
+   },
+   {
+    "id": "F2",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "대본에 누군가 직접 겪었다는 경험 서술이 없다."
+   },
+   {
+    "id": "F1",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "대본의 구체적 사실은 모두 원문에 있고 새로 지어낸 사실이 없다."
+   }
+  ]
+ }
+}

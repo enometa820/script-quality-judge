@@ -133,6 +133,9 @@ class RulesTest(unittest.TestCase):
         for bad in ("달 수 없다 … 정리함은", "가격은 22,000원", "가격", "", "…"):
             self.assertFalse(rules.has_quote(bad, SOURCE), bad)
 
+    def test_light_endings(self):
+        self.assertEqual(rules.light_endings(["검거했대요. 처벌받죠.", "밝혔습니다.", "좋아요"]), 2)
+
     def test_numbers_and_amount(self):
         self.assertEqual(rules.new_numbers("21,000원", ["21000원이고 5개"]), [{"scene": 1, "number": "5"}])
         self.assertEqual(rules.amount(["가" * 154], 35, 21.6)["chars_short"], 96)

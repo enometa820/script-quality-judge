@@ -1,0 +1,48 @@
+{
+ "model": "claude-sonnet-5-5",
+ "run": 0,
+ "answer": {
+  "answers": [
+   {
+    "id": "F1",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "대본의 숫자와 내용은 모두 원문에 있거나 원문과 뜻이 같다."
+   },
+   {
+    "id": "F2",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "누군가 직접 겪은 일처럼 바꾼 구절이 없다."
+   },
+   {
+    "id": "F3",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "원문의 '예상된다'는 대본에서도 '예상된대요'로 추정 그대로이고, 나머지도 원문과 같은 수준으로 전한다."
+   },
+   {
+    "id": "F5",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "첫 장면의 '이주할 집 물량이 중요하다'는 주장을 뒤 장면의 물량 증가와 공급 추세가 뒷받침한다."
+   },
+   {
+    "id": "F6",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "원문은 정책을 알리는 일반 뉴스이고 무거운 사건이나 신청 안내 글이 아니므로 해요체를 써도 위반이 아니다."
+   }
+  ]
+ }
+}

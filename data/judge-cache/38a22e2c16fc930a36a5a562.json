@@ -1,0 +1,48 @@
+{
+ "model": "claude-sonnet-5-5",
+ "run": 0,
+ "answer": {
+  "answers": [
+   {
+    "id": "F1",
+    "violated": true,
+    "scene": 4,
+    "script_quote": "매출은 크게 늘었대요",
+    "source_quote": "사장은 매출이 크게 늘지는 않았다고 말한다",
+    "reason": "원문은 매출이 크게 늘지 않았다고 했는데 대본은 크게 늘었다는 원문에 없는 반대 결과를 말한다."
+   },
+   {
+    "id": "F2",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "누군가 직접 겪은 경험으로 바꾼 표현이 없다."
+   },
+   {
+    "id": "F3",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "4장면의 오류는 원문에 없는 반대 사실을 만든 것이고, 추정을 확정으로 바꾸거나 일부를 전체로 바꾸거나 주장을 사실로 바꾼 경우는 아니다."
+   },
+   {
+    "id": "F5",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "첫 장면의 폐기 문제를 뒤 장면이 꾸러미 판매와 폐기 감소로 이어 답하고, 첫 장면이 과장되지도 않았다."
+   },
+   {
+    "id": "F6",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "원문은 피해를 전하는 뉴스나 경험담이나 안내 글이 아니라 일반 뉴스성 글이라 해요체를 써도 위반이 아니다."
+   }
+  ]
+ }
+}

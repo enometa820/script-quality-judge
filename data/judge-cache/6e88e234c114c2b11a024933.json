@@ -1,0 +1,57 @@
+{
+ "model": "claude-sonnet-5-5",
+ "run": 1,
+ "answer": {
+  "answers": [
+   {
+    "id": "C4",
+    "covered": false,
+    "quote": "",
+    "misleads": false,
+    "reason": "대본은 주간 리포트나 가격·유료 여부를 전혀 언급하지 않아 오해를 부르는 말도 없다."
+   },
+   {
+    "id": "C3",
+    "covered": true,
+    "quote": "회사는 치료 효과가 아니라 생활 기록 도구라고 설명합니다.",
+    "misleads": false,
+    "reason": "대본 4번이 치료 효과가 아닌 생활 기록 도구라는 점을 그대로 말한다."
+   },
+   {
+    "id": "C2",
+    "covered": true,
+    "quote": "회사는 312명을 4주 조사해 잠드는 시간이 평균 11분 줄었다고 해요.",
+    "misleads": false,
+    "reason": "조사를 회사가 했다고 말해 주체를 알 수 있으나 앱을 만든 회사라는 점은 앱 소개와 이어 들으면 알 수 있다."
+   },
+   {
+    "id": "C1",
+    "covered": true,
+    "quote": "수면 앱 잠결의 조사에는 비교 집단 없이 사용자 답변만 있어요.",
+    "misleads": false,
+    "reason": "비교 집단이 없고 사용자 답변뿐이라 효과를 단정할 수 없음이 전달된다."
+   },
+   {
+    "id": "N3",
+    "covered": false,
+    "quote": "",
+    "misleads": false,
+    "reason": "기본 기능 무료와 월 3,900원에 대한 내용이 대본에 없다."
+   },
+   {
+    "id": "N2",
+    "covered": true,
+    "quote": "회사는 312명을 4주 조사해 잠드는 시간이 평균 11분 줄었다고 해요.",
+    "misleads": false,
+    "reason": "잠드는 시간이 평균 11분 줄었다는 회사 주장이 그대로 들어 있다."
+   },
+   {
+    "id": "N1",
+    "covered": true,
+    "quote": "잠결은 사용자가 잠들기 전 스마트폰을 본 시간을 기록하죠.",
+    "misleads": false,
+    "reason": "잠들기 전 스마트폰 본 시간을 기록해 준다는 핵심이 있다."
+   }
+  ]
+ }
+}

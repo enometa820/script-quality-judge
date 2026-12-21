@@ -1,0 +1,43 @@
+{
+ "model": "claude-sonnet-5-5",
+ "run": 0,
+ "answer": {
+  "answers": [
+   {
+    "id": "N1",
+    "covered": true,
+    "quote": "회사 냉장고에 넣어 둔 푸딩이 사흘 연속 사라졌어요.",
+    "misleads": false,
+    "reason": "대본 첫 문장이 상황을 직접 말한다."
+   },
+   {
+    "id": "N2",
+    "covered": true,
+    "quote": "다음 날 확인해보니 메모에 적힌 이름은 바로 글쓴이 본인이었답니다.",
+    "misleads": false,
+    "reason": "메모를 붙였고 다음 날 메모에 본인 이름이 적혔다는 내용이 있다."
+   },
+   {
+    "id": "N3",
+    "covered": true,
+    "quote": "알고 보니 야근한 날마다 본인이 새벽에 먹고 잊어버린 것이었죠.",
+    "misleads": false,
+    "reason": "원인과 CCTV를 보자던 팀장님께 커피를 산 결말이 모두 있다."
+   },
+   {
+    "id": "N4",
+    "covered": true,
+    "quote": "글쓴이는 화가 나서 뚜껑에 이름을 적으라는 메모를 붙였죠.",
+    "misleads": false,
+    "reason": "화가 났다고 명시한다."
+   },
+   {
+    "id": "C1",
+    "covered": true,
+    "quote": "알고 보니 야근한 날마다 본인이 새벽에 먹고 잊어버린 것이었죠.",
+    "misleads": false,
+    "reason": "범인이 본인이고 야근한 날 새벽에 먹고 잊었다는 점이 대본에 있다."
+   }
+  ]
+ }
+}

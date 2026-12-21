@@ -1,0 +1,50 @@
+{
+ "model": "claude-sonnet-5-5",
+ "run": 0,
+ "answer": {
+  "answers": [
+   {
+    "id": "S1",
+    "needed": false,
+    "scene": 0,
+    "script_quote": "",
+    "advice": ""
+   },
+   {
+    "id": "S3",
+    "needed": false,
+    "scene": 0,
+    "script_quote": "",
+    "advice": ""
+   },
+   {
+    "id": "S4",
+    "needed": false,
+    "scene": 0,
+    "script_quote": "",
+    "advice": ""
+   },
+   {
+    "id": "S5",
+    "needed": true,
+    "scene": 5,
+    "script_quote": "가해 학생이 불이익을 회피할 수 없도록 엄정하게 대응하고 교육적으로 회복하는 데 초점을 뒀습니다.",
+    "advice": "두 내용을 한 문장에 몰아 들으면 누가 무엇을 회복하는지 헷갈리니, \"가해 학생에게는 엄정하게 대응하고, 피해 학생의 회복을 돕는 데 초점을 뒀습니다\"처럼 나눠 짧게 쓰세요."
+   },
+   {
+    "id": "S6",
+    "needed": false,
+    "scene": 0,
+    "script_quote": "",
+    "advice": ""
+   },
+   {
+    "id": "S7",
+    "needed": false,
+    "scene": 0,
+    "script_quote": "",
+    "advice": ""
+   }
+  ]
+ }
+}

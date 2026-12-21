@@ -64,6 +64,15 @@ def amount(scenes: list[str], target_sec: float | None, narration_sec: float | N
     return out
 
 
+LIGHT = re.compile(r"(대요|래요|죠|거든요)[.?!]?$")
+
+
+def light_endings(scenes: list[str]) -> int:
+    """「~대요 · ~죠 · ~거든요」로 끝나는 문장 수를 센다. 라벨 30개에서 뉴스에 2개 이상 있던 대본 3개는 모두 수정 필요였다."""
+    sentences = [x.strip() for s in scenes for x in re.split(r"(?<=[.?!])\s+", s) if x.strip()]
+    return sum(bool(LIGHT.search(x)) for x in sentences)
+
+
 def dense_scenes(scenes: list[str]) -> list[int]:
     """숫자가 3개 이상이라 한 번 듣고 따라가기 어려울 장면 번호를 돌려준다(S2)."""
     return [i for i, s in enumerate(scenes, 1) if len(numbers(s)) >= 3]

@@ -1,0 +1,48 @@
+{
+ "model": "claude-sonnet-5-5",
+ "run": 0,
+ "answer": {
+  "answers": [
+   {
+    "id": "F1",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "대본의 숫자와 사실은 모두 원문에 있는 내용이거나 같은 뜻의 표현이다."
+   },
+   {
+    "id": "F2",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "대본에는 원문에 없는 직접 경험이 나오지 않고, 사장의 말도 원문대로 전달한다."
+   },
+   {
+    "id": "F3",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "매출 정체의 이유와 사장의 평가를 원문처럼 단골 일부와 사장의 말로 옮겼고, 추정을 확정으로 바꾼 곳이 없다."
+   },
+   {
+    "id": "F5",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "첫 장면이 보여 준 하루 23개 폐기 문제를 뒤 장면이 꾸러미 판매와 5개로 줄어든 결과로 받아 준다."
+   },
+   {
+    "id": "F6",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "원문은 재난이나 범죄를 다루는 뉴스도, 안내 글도, 개인 경험담도 아닌 일반 소식이어서 해요체를 써도 위반이 아니다."
+   }
+  ]
+ }
+}

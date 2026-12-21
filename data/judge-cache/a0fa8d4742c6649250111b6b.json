@@ -1,0 +1,48 @@
+{
+ "model": "claude-sonnet-5-5",
+ "run": 1,
+ "answer": {
+  "answers": [
+   {
+    "id": "F6",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "원문은 사망·재난·범죄 뉴스가 아닌 제품 소개 글이라 해요체를 써도 위반이 아니고, 글쓴이의 개인 목소리를 지운 것도 아니다."
+   },
+   {
+    "id": "F5",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "첫 장면이 내세운 비교 집단 없는 조사라는 점을 3장면의 조사 내용과 4장면의 회사 설명이 이어받아 뒷받침하고, 첫 장면이 과하게 크게 말하지도 않는다."
+   },
+   {
+    "id": "F3",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "조사 대상, 기간, 수치를 모두 '회사가 조사해 ~했다고 해요'로 회사의 주장으로 전달했고 추정을 확정으로 바꾸지 않았다."
+   },
+   {
+    "id": "F2",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "대본에는 원문에 없는 직접 경험을 누군가 겪은 것처럼 말하는 구절이 없다."
+   },
+   {
+    "id": "F1",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "대본의 숫자, 이름, 설명은 모두 원문에 있는 내용이고 새로운 구체적 사실을 더하지 않았다."
+   }
+  ]
+ }
+}

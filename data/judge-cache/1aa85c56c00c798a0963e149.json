@@ -1,0 +1,64 @@
+{
+ "model": "claude-sonnet-5-5",
+ "run": 0,
+ "answer": {
+  "answers": [
+   {
+    "id": "N1",
+    "covered": true,
+    "quote": "올해 3월부터 저녁 7시가 넘으면 남은 빵을 반값인 6,000원에 팔았는데",
+    "misleads": false,
+    "reason": "7시 이후 남은 빵을 반값에 팔아 버리는 빵이 줄었다는 내용이 있다."
+   },
+   {
+    "id": "N2",
+    "covered": true,
+    "quote": "서울의 한 동네 빵집은 하루 평균 23개의 빵을 버리고 있었어요.",
+    "misleads": false,
+    "reason": "서울의 한 동네 빵집이 주체로 나오고 사장도 언급된다."
+   },
+   {
+    "id": "N3",
+    "covered": true,
+    "quote": "서울의 한 동네 빵집은 하루 평균 23개의 빵을 버리고 있었어요.",
+    "misleads": false,
+    "reason": "하루 23개를 버리던 문제가 배경으로 나온다."
+   },
+   {
+    "id": "N4",
+    "covered": true,
+    "quote": "석 달 뒤 버리는 빵은 하루 5개로 줄었어요.",
+    "misleads": false,
+    "reason": "폐기 감소와 6월부터 12개 제한이 모두 있다."
+   },
+   {
+    "id": "C1",
+    "covered": true,
+    "quote": "매출은 크게 늘지 않았대요",
+    "misleads": false,
+    "reason": "매출이 크게 늘지 않았다고 직접 말한다."
+   },
+   {
+    "id": "C2",
+    "covered": true,
+    "quote": "일부 단골이 정가 대신 꾸러미를 기다려서",
+    "misleads": false,
+    "reason": "단골이 정가 대신 꾸러미를 기다렸다고 말한다."
+   },
+   {
+    "id": "C3",
+    "covered": true,
+    "quote": "6월부터 꾸러미를 하루 12개로 제한했고",
+    "misleads": false,
+    "reason": "6월부터 하루 12개 제한이 명시된다."
+   },
+   {
+    "id": "C4",
+    "covered": false,
+    "quote": "",
+    "misleads": false,
+    "reason": "가격 인하 계획이 없다는 말이 없고 대본은 그 주제를 다루지 않아 오해를 낳지 않는다."
+   }
+  ]
+ }
+}

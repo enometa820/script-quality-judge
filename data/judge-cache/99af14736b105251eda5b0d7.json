@@ -1,0 +1,36 @@
+{
+ "model": "claude-sonnet-5-5",
+ "run": 0,
+ "answer": {
+  "answers": [
+   {
+    "id": "S1",
+    "needed": true,
+    "scene": 1,
+    "script_quote": "커피 역사에는 홍해 주변의 음식 전통과 사원이 얽혀 있어요.",
+    "advice": "'음식 전통과 사원이 얽혀 있다'는 귀로 들어서 무슨 뜻인지 알기 어려우니, '매일 마시는 커피는 처음 어디서 마셨을까요?'처럼 구체적인 질문으로 시작하세요."
+   },
+   {
+    "id": "S3",
+    "needed": false,
+    "scene": 0,
+    "script_quote": "",
+    "advice": ""
+   },
+   {
+    "id": "S4",
+    "needed": false,
+    "scene": 0,
+    "script_quote": "",
+    "advice": ""
+   },
+   {
+    "id": "S5",
+    "needed": false,
+    "scene": 0,
+    "script_quote": "",
+    "advice": ""
+   }
+  ]
+ }
+}

@@ -1,0 +1,36 @@
+{
+ "model": "claude-sonnet-5-5",
+ "run": 0,
+ "answer": {
+  "answers": [
+   {
+    "id": "S1",
+    "needed": false,
+    "scene": 0,
+    "script_quote": "",
+    "advice": ""
+   },
+   {
+    "id": "S3",
+    "needed": false,
+    "scene": 0,
+    "script_quote": "",
+    "advice": ""
+   },
+   {
+    "id": "S4",
+    "needed": false,
+    "scene": 0,
+    "script_quote": "",
+    "advice": ""
+   },
+   {
+    "id": "S5",
+    "needed": true,
+    "scene": 3,
+    "script_quote": "첫 주에는 매일 바다에 가며 제주에서 시간을 보냈습니다.",
+    "advice": "'제주에서 시간을 보냈습니다'는 첫 장면의 제주 한 달 살이를 되풀이하고 문체도 '~대요'에서 '~습니다'로 바뀌니, '첫 주에는 매일 바다만 보러 다녔어요'처럼 줄이고 어미를 맞추세요."
+   }
+  ]
+ }
+}

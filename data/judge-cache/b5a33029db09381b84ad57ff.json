@@ -1,0 +1,48 @@
+{
+ "model": "claude-sonnet-5-5",
+ "run": 0,
+ "answer": {
+  "answers": [
+   {
+    "id": "F1",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "숫자와 사건 모두 원문과 일치하며 새로 보탠 구체적 사실이 없다."
+   },
+   {
+    "id": "F2",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "원문 화자가 겪은 일만 옮겼고 새로 겪은 경험을 덧붙이지 않았다."
+   },
+   {
+    "id": "F3",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "추정, 전체와 일부, 주장의 주체가 바뀐 곳이 없고 사실 관계가 원문과 같다."
+   },
+   {
+    "id": "F5",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "첫 장면이 질문이나 큰 주장을 던지지 않고 뒤 장면이 이어서 사건을 풀어 준다."
+   },
+   {
+    "id": "F6",
+    "violated": true,
+    "scene": 1,
+    "script_quote": "글쓴이는 출근길 지하철에 우산을 두고 내렸습니다.",
+    "source_quote": "출근길에 지하철에서 우산을 두고 내렸다.",
+    "reason": "원문은 글쓴이가 자기 목소리로 쓴 경험담인데 대본이 「글쓴이는」으로 남의 이야기처럼 옮기고 말투도 딱딱한 설명문으로 바꿨다."
+   }
+  ]
+ }
+}

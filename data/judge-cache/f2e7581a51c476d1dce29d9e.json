@@ -1,0 +1,50 @@
+{
+ "model": "claude-sonnet-5-5",
+ "run": 0,
+ "answer": {
+  "answers": [
+   {
+    "id": "N1",
+    "covered": true,
+    "quote": "빛조차 빠져나올 수 없는 영역을 만듭니다.",
+    "misleads": false,
+    "reason": "대본 [5]가 블랙홀을 빛조차 빠져나올 수 없는 영역으로 설명한다."
+   },
+   {
+    "id": "N2",
+    "covered": true,
+    "quote": "블랙홀은 강력한 중력으로 시공간을 뒤틀어 빛조차 빠져나올 수 없는 영역을 만듭니다.",
+    "misleads": false,
+    "reason": "강한 중력이 시공간을 뒤틀어 블랙홀을 만든다는 핵심이 있다."
+   },
+   {
+    "id": "N3",
+    "covered": false,
+    "quote": "",
+    "misleads": false,
+    "reason": "대본은 상호작용으로 성질을 알아낼 수 있다는 점을 말하지 않는다."
+   },
+   {
+    "id": "C1",
+    "covered": true,
+    "quote": "하지만 바깥 관찰자에게는 물체의 속도가 점점 느려져 경계에 영원히 닿지 않는 것처럼 보입니다.",
+    "misleads": false,
+    "reason": "파멸적 영향과 바깥 관찰자에게 보이는 모습이 모두 대본에 있다."
+   },
+   {
+    "id": "C2",
+    "covered": false,
+    "quote": "",
+    "misleads": false,
+    "reason": "대본은 호킹 복사를 전혀 다루지 않아 오해를 일으키지 않는다."
+   },
+   {
+    "id": "C3",
+    "covered": false,
+    "quote": "",
+    "misleads": false,
+    "reason": "생성 과정의 추측성이나 초대질량 블랙홀에 관한 견해를 다루지 않으며, 틀린 결론을 유도하는 말도 없다."
+   }
+  ]
+ }
+}

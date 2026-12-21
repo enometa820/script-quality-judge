@@ -1,0 +1,43 @@
+{
+ "model": "claude-sonnet-5-5",
+ "run": 1,
+ "answer": {
+  "answers": [
+   {
+    "id": "C1",
+    "covered": true,
+    "quote": "살은 하나도 안 빠졌지만 화요일과 목요일이 기다려진대요.",
+    "misleads": false,
+    "reason": "대본이 살이 빠지지 않았다고 직접 말해 조건을 알 수 있다."
+   },
+   {
+    "id": "N4",
+    "covered": true,
+    "quote": "살은 하나도 안 빠졌지만 화요일과 목요일이 기다려진대요.",
+    "misleads": false,
+    "reason": "살은 안 빠졌어도 화요일과 목요일이 기다려진다는 느낌이 대본에 있다."
+   },
+   {
+    "id": "N3",
+    "covered": true,
+    "quote": "석 달째 자유형 50미터를 가면 그 아이가 엄지를 듭니다.",
+    "misleads": false,
+    "reason": "석 달째 자유형 50미터를 간다는 결과가 있고, 쉬지 않고라는 세부만 빠졌다."
+   },
+   {
+    "id": "N2",
+    "covered": true,
+    "quote": "수영 첫날, 옆 레인 초등학생이 글쓴이를 두 번 앞질렀어요.",
+    "misleads": false,
+    "reason": "첫날 초등학생에게 두 번 추월당한 일이 있고, 킥판과 세 번 선 세부만 빠졌다."
+   },
+   {
+    "id": "N1",
+    "covered": true,
+    "quote": "마흔이 넘어 수영을 시작한 글쓴이는 창피해 그만둘까 했대요.",
+    "misleads": false,
+    "reason": "마흔이 넘어 수영을 시작했다는 상황이 대본에 있다."
+   }
+  ]
+ }
+}

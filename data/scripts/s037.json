@@ -1,0 +1,121 @@
+{
+ "id": "s037",
+ "kind": "news",
+ "style": "안내",
+ "round": 3,
+ "source_text": "가상의 도시 한빛시가 다음 달부터 대형 폐기물을 버리는 방법을 바꾼다. 지금까지는 주민센터에서 스티커를 사서 붙여야 했다. 3월 1일부터는 '한빛 수거' 앱에서 품목을 고르고 수수료를 내면 된다. 결제하면 번호가 나오고, 그 번호를 종이에 적어 물건에 붙여 내놓는다. 수거는 신청한 다음 날 오전에 한다. 앱을 쓰기 어려운 주민은 주민센터에 전화로 신청할 수 있다. 종이 스티커는 6월 30일까지만 쓸 수 있고 남은 스티커는 주민센터에서 환불해 준다. 의자와 책상 같은 가구는 3,000원부터, 침대 매트리스는 8,000원이다.",
+ "source_license": "직접 지은 가상 사례",
+ "source_url": null,
+ "requested_format": "자동",
+ "start_params": {
+  "auto": {
+   "enabled": true,
+   "checkpoints": [
+    "script",
+    "render"
+   ],
+   "publish_msn": null,
+   "auto_publish": false,
+   "publish_warn": false,
+   "publish_tiktok": null,
+   "publish_youtube": null,
+   "publish_instagram": null
+  },
+  "voice": {
+   "model": "supertonic-3",
+   "speed": 1.1,
+   "steps": null,
+   "voice": "F1",
+   "language": null,
+   "provider": "internal",
+   "voice_id": null,
+   "speed_mode": null,
+   "cut_silence": false,
+   "voice_style": null,
+   "instructions": null,
+   "auto_audio_tags": false,
+   "inter_section_gap_ms": null,
+   "trim_section_silence": false
+  },
+  "watermark": null,
+  "script_llm": null,
+  "target_sec": 35,
+  "title_font": null,
+  "script_mode": "rewrite",
+  "caption_font": null,
+  "script_format": null,
+  "subject_layer": null,
+  "visual_source": "video",
+  "compose_format": "recommend",
+  "hook_intensity": "medium",
+  "verbatim_split": "sentence",
+  "wide_image_fit": "cover",
+  "prompt_override": null,
+  "reading_suggest": false,
+  "template_inputs": null,
+  "captions_enabled": null,
+  "render_preset_id": null,
+  "use_source_media": true,
+  "caption_highlight": null,
+  "reuse_source_media": false,
+  "compose_format_requested": null
+ },
+ "target_sec": 35,
+ "applied_format": "auto",
+ "collected_at": "2026-12-22 04:16:36",
+ "script": {
+  "id": "0d08ce58-cdd3-4d6a-a222-4a90b4c354ae",
+  "text_source_id": "bc306eb5-94f0-4a38-b787-691ffa206a06",
+  "status": "draft",
+  "full_text": "한빛시가 대형 폐기물을 버릴 때 필요한 종이 스티커 방식을 바꿉니다. 3월 1일부터 한빛 수거 앱에서 품목을 고르고 수수료를 내면 수거 번호가 나옵니다. 앱 사용이 어려운 주민은 주민센터에 전화로 신청할 수 있습니다. 의자와 책상은 3,000원부터, 침대 매트리스는 8,000원입니다. 종이 스티커는 6월 30일까지만 쓸 수 있고 남은 건 환불해 줍니다.",
+  "sections": [
+   {
+    "role": "hook",
+    "text": "한빛시가 대형 폐기물을 버릴 때 필요한 종이 스티커 방식을 바꿉니다.",
+    "estimated_sec": 6.7,
+    "ungrounded_numbers": [],
+    "ungrounded_facts": []
+   },
+   {
+    "role": "point",
+    "text": "3월 1일부터 한빛 수거 앱에서 품목을 고르고 수수료를 내면 수거 번호가 나옵니다.",
+    "estimated_sec": 8.4,
+    "ungrounded_numbers": [],
+    "ungrounded_facts": []
+   },
+   {
+    "role": "point",
+    "text": "앱 사용이 어려운 주민은 주민센터에 전화로 신청할 수 있습니다.",
+    "estimated_sec": 6.2,
+    "ungrounded_numbers": [],
+    "ungrounded_facts": []
+   },
+   {
+    "role": "stat",
+    "text": "의자와 책상은 3,000원부터, 침대 매트리스는 8,000원입니다.",
+    "estimated_sec": 5.5,
+    "ungrounded_numbers": [],
+    "ungrounded_facts": []
+   },
+   {
+    "role": "cta",
+    "text": "종이 스티커는 6월 30일까지만 쓸 수 있고 남은 건 환불해 줍니다.",
+    "estimated_sec": 6.5,
+    "ungrounded_numbers": [],
+    "ungrounded_facts": []
+   }
+  ],
+  "estimated_duration_sec": 33.2,
+  "narration_sec": 27.714285714285715,
+  "narration_max_sec": 100.0,
+  "provider": "agent",
+  "error": null,
+  "translation": null,
+  "credit_quote": {
+   "credits": 7,
+   "max_credits": 9,
+   "ai_chars": 151
+  },
+  "start_translate": null
+ }
+}

@@ -1,0 +1,85 @@
+{
+ "id": "s013",
+ "kind": "news",
+ "source_text": "가상의 한빛시 산기슭 마을에서 11일 밤 불이 나 주택 3채가 탔고 70대 주민 1명이 숨졌다. 불은 4시간 만에 꺼졌다. 소방 당국은 전기 난로 주변에서 시작한 것으로 추정하지만 정확한 원인은 조사하고 있다. 주민 26명은 마을회관으로 대피했다. 마을 진입로가 좁아 소방차 한 대가 늦게 도착했다는 주민 증언이 있다. 소방서는 도착 시각을 확인 중이라고 밝혔다.",
+ "source_license": "직접 지은 가상 사례",
+ "source_url": null,
+ "requested_format": "핵심 먼저",
+ "start_params": {
+  "auto": null,
+  "voice": null,
+  "watermark": null,
+  "script_llm": null,
+  "target_sec": 35,
+  "title_font": null,
+  "script_mode": "rewrite",
+  "caption_font": null,
+  "script_format": "lead_first",
+  "subject_layer": null,
+  "visual_source": "video",
+  "compose_format": "recommend",
+  "hook_intensity": "medium",
+  "verbatim_split": "sentence",
+  "wide_image_fit": "cover",
+  "prompt_override": null,
+  "reading_suggest": false,
+  "template_inputs": null,
+  "captions_enabled": null,
+  "render_preset_id": null,
+  "use_source_media": true,
+  "caption_highlight": null,
+  "reuse_source_media": false,
+  "compose_format_requested": null
+ },
+ "target_sec": 35,
+ "collected_at": "2026-12-21 23:12:28",
+ "script": {
+  "id": "d737a3ca-c30a-4230-a5ea-46254472e360",
+  "text_source_id": "298f939c-dd50-4adb-9596-4e4b3f255dfd",
+  "status": "draft",
+  "full_text": "한빛시 산기슭 마을에 불이 났는데, 진입로가 좁았어요. 가상의 한빛시에서 11일 밤 주택 3채가 타고 70대 주민 1명이 숨졌죠. 주민은 당시 좁은 진입로로 소방차 한 대가 늦었다고 증언했습니다. 소방서는 소방차의 현장 도착 시각을 확인 중이라고 밝혔대요.",
+  "sections": [
+   {
+    "role": "hook",
+    "text": "한빛시 산기슭 마을에 불이 났는데, 진입로가 좁았어요.",
+    "estimated_sec": 5.2,
+    "ungrounded_numbers": [],
+    "ungrounded_facts": []
+   },
+   {
+    "role": "point",
+    "text": "가상의 한빛시에서 11일 밤 주택 3채가 타고 70대 주민 1명이 숨졌죠.",
+    "estimated_sec": 7.2,
+    "ungrounded_numbers": [],
+    "ungrounded_facts": []
+   },
+   {
+    "role": "point",
+    "text": "주민은 당시 좁은 진입로로 소방차 한 대가 늦었다고 증언했습니다.",
+    "estimated_sec": 6.4,
+    "ungrounded_numbers": [],
+    "ungrounded_facts": []
+   },
+   {
+    "role": "cta",
+    "text": "소방서는 소방차의 현장 도착 시각을 확인 중이라고 밝혔대요.",
+    "estimated_sec": 6.0,
+    "ungrounded_numbers": [],
+    "ungrounded_facts": []
+   }
+  ],
+  "estimated_duration_sec": 24.8,
+  "narration_sec": 20.0,
+  "narration_max_sec": 100.0,
+  "provider": "agent",
+  "error": null,
+  "translation": null,
+  "credit_quote": {
+   "credits": 7,
+   "max_credits": 9,
+   "ai_chars": 109
+  },
+  "start_translate": null
+ },
+ "applied_format": "lead_first"
+}

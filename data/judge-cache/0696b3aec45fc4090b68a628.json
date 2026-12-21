@@ -1,0 +1,57 @@
+{
+ "model": "claude-sonnet-5-5",
+ "run": 1,
+ "answer": {
+  "answers": [
+   {
+    "id": "C3",
+    "covered": false,
+    "quote": "",
+    "misleads": false,
+    "reason": "대본은 공기 검사나 유해 물질 주제를 전혀 말하지 않아 오해를 유발하지는 않는다."
+   },
+   {
+    "id": "C2",
+    "covered": true,
+    "quote": "노조는 석 달 전 배관 점검을 요구했다고 주장하고, 회사는 점검을 마쳤다고 반박했습니다.",
+    "misleads": false,
+    "reason": "노조와 회사의 상반된 주장이 대본에 그대로 있다."
+   },
+   {
+    "id": "C1",
+    "covered": true,
+    "quote": "배관에서 샌 가스가 원인일 가능성을 두고 조사하고 있습니다.",
+    "misleads": false,
+    "reason": "원인이 가능성 단계이고 조사 중임이 드러난다."
+   },
+   {
+    "id": "N4",
+    "covered": false,
+    "quote": "",
+    "misleads": false,
+    "reason": "대피 주민이나 시의 조치에 관한 내용이 대본에 없다."
+   },
+   {
+    "id": "N3",
+    "covered": true,
+    "quote": "소방 당국은 배관에서 샌 가스가 원인일 가능성을 두고 조사하고 있습니다.",
+    "misleads": false,
+    "reason": "가스 누출 가능성과 소방 당국의 조사가 모두 들어 있다."
+   },
+   {
+    "id": "N2",
+    "covered": true,
+    "quote": "새솔시의 한 공장이 요즘 시끄럽습니다.",
+    "misleads": false,
+    "reason": "새솔시의 공장이라는 장소와 주체가 나온다."
+   },
+   {
+    "id": "N1",
+    "covered": false,
+    "quote": "",
+    "misleads": false,
+    "reason": "대본은 '시끄럽다'고만 하고 폭발이나 사망·부상 사실을 말하지 않는다."
+   }
+  ]
+ }
+}

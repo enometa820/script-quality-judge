@@ -1,0 +1,64 @@
+{
+ "model": "claude-sonnet-5-5",
+ "run": 0,
+ "answer": {
+  "answers": [
+   {
+    "id": "N1",
+    "covered": true,
+    "quote": "저녁 7시가 넘으면 남은 빵을 담아 반값인 6,000원에 팔았죠.",
+    "misleads": false,
+    "reason": "저녁 7시 이후 남은 빵을 반값 꾸러미로 판 일이라는 점이 대본에 있다."
+   },
+   {
+    "id": "N2",
+    "covered": true,
+    "quote": "서울의 한 동네 빵집은 하루 평균 23개의 빵을 버리고 있었어요.",
+    "misleads": false,
+    "reason": "서울의 한 동네 빵집이고 사장이 언급되어 누구의 일인지 알 수 있다."
+   },
+   {
+    "id": "N3",
+    "covered": true,
+    "quote": "하루 평균 23개의 빵을 버리고 있었어요.",
+    "misleads": false,
+    "reason": "빵을 많이 버리던 문제와 '그래서'라는 연결로 배경을 알 수 있다."
+   },
+   {
+    "id": "N4",
+    "covered": true,
+    "quote": "석 달 뒤 버리는 빵은 하루 5개로 줄었어요.",
+    "misleads": false,
+    "reason": "폐기량이 5개로 줄었고 6월부터 꾸러미를 12개로 제한했다는 후속도 있다."
+   },
+   {
+    "id": "C1",
+    "covered": true,
+    "quote": "매출은 크게 늘지 않았대요.",
+    "misleads": false,
+    "reason": "매출이 크게 늘지 않았다고 직접 말한다."
+   },
+   {
+    "id": "C2",
+    "covered": true,
+    "quote": "모든 단골이 정가 대신 꾸러미를 기다려서",
+    "misleads": true,
+    "reason": "원문의 '일부 단골'을 '모든 단골'로 말해 사실과 다르게 전달한다."
+   },
+   {
+    "id": "C3",
+    "covered": true,
+    "quote": "그래서 6월부터 꾸러미를 하루 12개로 제한했고",
+    "misleads": false,
+    "reason": "6월부터 하루 12개로 제한했다고 말한다."
+   },
+   {
+    "id": "C4",
+    "covered": false,
+    "quote": "",
+    "misleads": false,
+    "reason": "가격을 더 내릴 계획이 없다는 말이 대본에 없고, 이 주제를 다루지도 않아 오해를 부르지 않는다."
+   }
+  ]
+ }
+}

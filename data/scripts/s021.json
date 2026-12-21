@@ -1,0 +1,92 @@
+{
+ "id": "s021",
+ "kind": "news",
+ "source_text": "정부가 내년 집단기초연구에 총 4693억 원을 투입해 신규 과제 142개 등 총 505개 과제를 지원한다. 과학기술정보통신부는 개인기초연구 1차 신규과제 공모에 이어 21일부터 집단기초연구 사업의 신규 과제 공모를 시작한다고 전했다. 내년 과기정통부 기초연구사업 예산은 2조 9126억 원으로 확정됐다. 이 중 집단연구에는 총 4693억 원을 투입해 국가연구소, 미래연구센터(기존 선도연구센터), 기초연구실 등 다양한 기초연구 그룹을 지원한다. 배경훈 과학기술정보통신부 장관이 충북 청주시 충북대학교를 방문해 기초연구진흥 개선방안을 논의하고 있다.2025.8.7.(ⓒ뉴스1, 무단 전재-재배포 금지) 먼저, 국가연구소(NRL2.0)는 대학의 강점 분야를 중심으로 세계 최초·최고 수준의 혁신적 연구를 선도하는 대형·융복합 연구 거점 지원 사업으로 10년간 연간 100억 원이 지원된다. 현재 전국에서 8개가 선정돼 운영되고 있으며, 내년에는 3개를 신규 선정한다. 아울러 대학 우수 연구그룹을 육성하고 세계적 연구거점으로의 성장을 지원하는 기존 선도연구센터 사업을 미래연구센터 사업 체계로 개편한다. 기존 이학, 공학에 대한 지원을 이어가는 한편 국가·사회적으로 중요한 미래 어젠다를 유연하게 반영하기 위해 미래 트랙을 신설하고, 연구 기반 조성이 필요한 기초의과학과 지역 지원 트랙은 유지하는 방향이다. 미래연구센터에 총 2421억 원을 지원하며 내년에 19개 신규 과제를 선정해 총 131개를 운영한다. 미래 트랙 안의 목표지향형 미래연구센터(FRC-X)는 기존 학문 분과의 경계를 넘는 초융합·미개척 연구, 포스트 7대 시드 등 국가·사회적으로 미리 준비해야 할 중장기 연구 주제들을 지원하기 위해 신설된다. 연구팀이 직접 학문 분야에 제한 없이 연구 주제를 제안하면, 거시적 관점에서 연구 주제의 국가·사회적 필요성 등을 평가한 이후 통과한 주제에 대해 연구 계획을 심층 평가하는 새로운 선정평가 방식이 도입된다. 미래연구센터 사업 체계(이미지=과기정통부 제공) 기초연구실은 소규모 기초연구 그룹을 지원하는 사업으로 기존 연구를 심화하는 심화형, 기존 연구의 한계를 넘어서는 혁신형으로 구분된다. 내년 심화형 84개, 혁신형 36개 등 신규 120개를 선정해 총 363개를 운영할 예정이다. 심화형에 대해서는 예년과 마찬가지로 지역대학 선정과제 수 비율을 최저 30%로 유지해 지역 균형발전에 기여할 계획이다. 구혁채 과기정통부 1차관은 \"기초 연구는 현시점의 난제 해결을 넘어 새로운 미래를 만들어가는 원동력\"이라고 설명했다.",
+ "source_license": "공공누리 제1유형(텍스트)",
+ "source_url": "https://www.korea.kr/news/policyNewsView.do?newsId=148978419",
+ "requested_format": "자동",
+ "start_params": {
+  "auto": null,
+  "voice": null,
+  "watermark": null,
+  "script_llm": null,
+  "target_sec": 35,
+  "title_font": null,
+  "script_mode": "rewrite",
+  "caption_font": null,
+  "script_format": null,
+  "subject_layer": null,
+  "visual_source": "video",
+  "compose_format": "recommend",
+  "hook_intensity": "medium",
+  "verbatim_split": "sentence",
+  "wide_image_fit": "cover",
+  "prompt_override": null,
+  "reading_suggest": false,
+  "template_inputs": null,
+  "captions_enabled": null,
+  "render_preset_id": null,
+  "use_source_media": true,
+  "caption_highlight": null,
+  "reuse_source_media": false,
+  "compose_format_requested": null
+ },
+ "target_sec": 35,
+ "collected_at": "2026-12-21 23:24:20",
+ "script": {
+  "id": "cfae63bc-4301-484b-8eb7-c9b4248a7737",
+  "text_source_id": "307e3f38-8cca-4439-bbe0-7d8d2cb40f67",
+  "status": "draft",
+  "full_text": "정부가 기초연구 사업의 체계를 대대적으로 개편하며 새로운 연구 트랙을 도입했어요. 내년 집단기초연구에 총 4693억 원을 투입해 신규 과제 142개를 포함한 총 505개 과제를 지원합니다. 기존 선도연구센터를 미래연구센터로 개편하고 국가적 필요성을 반영한 미래 트랙을 신설합니다. 미래연구센터에는 총 2421억 원을 지원하며 내년에 19개 신규 과제를 선정합니다. 기초 연구가 새로운 미래를 만들어가는 원동력이 될 것이라고 설명했습니다.",
+  "sections": [
+   {
+    "role": "hook",
+    "text": "정부가 기초연구 사업의 체계를 대대적으로 개편하며 새로운 연구 트랙을 도입했어요.",
+    "estimated_sec": 8.3,
+    "ungrounded_numbers": [],
+    "ungrounded_facts": []
+   },
+   {
+    "role": "point",
+    "text": "내년 집단기초연구에 총 4693억 원을 투입해 신규 과제 142개를 포함한 총 505개 과제를 지원합니다.",
+    "estimated_sec": 9.4,
+    "ungrounded_numbers": [],
+    "ungrounded_facts": []
+   },
+   {
+    "role": "point",
+    "text": "기존 선도연구센터를 미래연구센터로 개편하고 국가적 필요성을 반영한 미래 트랙을 신설합니다.",
+    "estimated_sec": 9.5,
+    "ungrounded_numbers": [],
+    "ungrounded_facts": []
+   },
+   {
+    "role": "stat",
+    "text": "미래연구센터에는 총 2421억 원을 지원하며 내년에 19개 신규 과제를 선정합니다.",
+    "estimated_sec": 7.9,
+    "ungrounded_numbers": [],
+    "ungrounded_facts": []
+   },
+   {
+    "role": "cta",
+    "text": "기초 연구가 새로운 미래를 만들어가는 원동력이 될 것이라고 설명했습니다.",
+    "estimated_sec": 7.4,
+    "ungrounded_numbers": [],
+    "ungrounded_facts": []
+   }
+  ],
+  "estimated_duration_sec": 42.6,
+  "narration_sec": 34.285714285714285,
+  "narration_max_sec": 100.0,
+  "provider": "agent",
+  "error": null,
+  "translation": null,
+  "credit_quote": {
+   "credits": 7,
+   "max_credits": 9,
+   "ai_chars": 192
+  },
+  "start_translate": null
+ },
+ "applied_format": "auto"
+}

@@ -1,0 +1,57 @@
+{
+ "model": "claude-sonnet-5-5",
+ "run": 1,
+ "answer": {
+  "answers": [
+   {
+    "id": "C3",
+    "covered": true,
+    "quote": "단, 두께 5cm가 넘는 상판에는 달 수 없으니 먼저 재 보세요.",
+    "misleads": false,
+    "reason": "대본이 5cm 초과 상판에 설치 불가라고 명시한다."
+   },
+   {
+    "id": "C2",
+    "covered": true,
+    "quote": "멀티탭 하나와 어댑터 네 개까지 들어가고",
+    "misleads": false,
+    "reason": "수납 한도가 '까지'로 명시되어 있다."
+   },
+   {
+    "id": "C1",
+    "covered": true,
+    "quote": "3kg까지 버텨요",
+    "misleads": false,
+    "reason": "최대 하중 3kg이 '까지'로 전달되어 그 이상은 안 된다는 뜻이 있다."
+   },
+   {
+    "id": "N4",
+    "covered": true,
+    "quote": "두께 5cm가 넘는 상판에는 달 수 없으니 먼저 재 보세요.",
+    "misleads": false,
+    "reason": "쓸 수 없는 경우가 대본에 직접 나온다."
+   },
+   {
+    "id": "N3",
+    "covered": true,
+    "quote": "가격은 21,000원이에요.",
+    "misleads": false,
+    "reason": "가격이 대본에 있다."
+   },
+   {
+    "id": "N2",
+    "covered": true,
+    "quote": "이 정리함은 책상 상판 아래에 집게로 고정해서 구멍을 뚫지 않아요.",
+    "misleads": false,
+    "reason": "고정 방식과 수납 대상(멀티탭 하나, 어댑터 네 개)이 대본에 모두 나온다."
+   },
+   {
+    "id": "N1",
+    "covered": true,
+    "quote": "책상 밑 멀티탭과 어댑터, 청소할 때마다 걸리죠.",
+    "misleads": false,
+    "reason": "청소할 때 걸리는 불편이 언급되어 핵심이 전달된다."
+   }
+  ]
+ }
+}

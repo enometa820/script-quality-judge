@@ -1,0 +1,48 @@
+{
+ "model": "claude-sonnet-5-5",
+ "run": 0,
+ "answer": {
+  "answers": [
+   {
+    "id": "F1",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "대본의 우산, 3년 전, 엄마, 유실물 센터, 열한 개라는 사실은 모두 원문에 있고 새 사실은 없다."
+   },
+   {
+    "id": "F2",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "대본이 말하는 경험은 모두 원문 화자가 실제로 겪었다고 한 일이다."
+   },
+   {
+    "id": "F3",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "'퇴근하자마자'는 '퇴근하고'와 뜻이 거의 같고, 추정을 확정으로 바꾸거나 인과를 새로 만들지 않았다."
+   },
+   {
+    "id": "F5",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "첫 장면은 우산을 두고 내렸다는 사실을 전하고, 둘째 장면이 찾으러 간 일로 이어 받쳐 준다. 첫 장면이 뒤보다 크게 말하지도 않는다."
+   },
+   {
+    "id": "F6",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "1인칭 경험담의 목소리를 해요체로 자연스럽게 살렸고 뉴스나 안내 글도 아니다."
+   }
+  ]
+ }
+}

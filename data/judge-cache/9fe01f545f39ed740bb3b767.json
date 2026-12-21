@@ -1,0 +1,64 @@
+{
+ "model": "claude-sonnet-5-5",
+ "run": 0,
+ "answer": {
+  "answers": [
+   {
+    "id": "N1",
+    "covered": true,
+    "quote": "교육부는 21일 학교폭력 사안처리 제도 개선 방안을 발표했습니다.",
+    "misleads": false,
+    "reason": "교육부가 학교폭력 사안처리 제도 개선 방안을 발표했다는 핵심이 대본에 있다."
+   },
+   {
+    "id": "N2",
+    "covered": true,
+    "quote": "교육부는 21일 학교폭력 사안처리 제도 개선 방안을 발표했습니다.",
+    "misleads": false,
+    "reason": "교육부가 주체이고 교원, 가해 학생 등 대상이 대본에서 드러난다."
+   },
+   {
+    "id": "N3",
+    "covered": true,
+    "quote": "가해 학생이 불이익을 회피할 수 없도록 엄정하게 대응하고 교육적으로 회복하는 데 초점을 뒀습니다.",
+    "misleads": false,
+    "reason": "개선 방안의 초점과 취지가 설명돼 있다."
+   },
+   {
+    "id": "N4",
+    "covered": false,
+    "quote": "",
+    "misleads": false,
+    "reason": "고교 졸업 시까지 발생한 사안의 대입 반영과 졸업 후 조치 근거는 대본에 없다."
+   },
+   {
+    "id": "C1",
+    "covered": false,
+    "quote": "",
+    "misleads": false,
+    "reason": "관계회복 프로그램 대상 확대는 대본에서 다루지 않는다."
+   },
+   {
+    "id": "C2",
+    "covered": true,
+    "quote": "고의나 중대한 과실이 없다면 신고하지 않은 행위를 폭력 축소나 은폐로 보지 않도록 명문화합니다.",
+    "misleads": false,
+    "reason": "고의나 중대한 과실이 없을 때라는 조건이 명시돼 있다."
+   },
+   {
+    "id": "C3",
+    "covered": false,
+    "quote": "",
+    "misleads": false,
+    "reason": "반성과 화해 시 별도 조치를 하지 않을 수 있다는 내용은 대본에 없다."
+   },
+   {
+    "id": "C4",
+    "covered": false,
+    "quote": "",
+    "misleads": false,
+    "reason": "맞신고 시 조치 가중은 대본에서 언급하지 않는다."
+   }
+  ]
+ }
+}

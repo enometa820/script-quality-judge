@@ -1,0 +1,36 @@
+{
+ "model": "claude-sonnet-5-5",
+ "run": 0,
+ "answer": {
+  "answers": [
+   {
+    "id": "S1",
+    "needed": false,
+    "scene": 0,
+    "script_quote": "",
+    "advice": ""
+   },
+   {
+    "id": "S3",
+    "needed": false,
+    "scene": 0,
+    "script_quote": "",
+    "advice": ""
+   },
+   {
+    "id": "S4",
+    "needed": true,
+    "scene": 5,
+    "script_quote": "정가 189,000원인 제품을 이번 달까지 149,000원에 판매합니다.",
+    "advice": "가격 안내로 끝내지 말고 어디서 어떻게 구매하는지 같은 다음 행동을 한 문장으로 덧붙이세요."
+   },
+   {
+    "id": "S5",
+    "needed": true,
+    "scene": 1,
+    "script_quote": "무선 청소기 A3를 사용할 때 두꺼운 카펫에서는 흡입력이 떨어진다는 안내를 받았습니다.",
+    "advice": "누구에게 받은 안내인지 모호하고 귀로 들으면 길고 어색하니 \"두꺼운 카펫에서는 흡입력이 조금 떨어집니다.\"처럼 짧게 직접 말하세요."
+   }
+  ]
+ }
+}

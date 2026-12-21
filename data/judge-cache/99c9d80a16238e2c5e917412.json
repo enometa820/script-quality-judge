@@ -1,0 +1,50 @@
+{
+ "model": "claude-sonnet-5-5",
+ "run": 0,
+ "answer": {
+  "answers": [
+   {
+    "id": "N1",
+    "covered": true,
+    "quote": "면역은 병원균을 죽이거나 무력화해 감염과 질병에 대항하는 작용이죠.",
+    "misleads": false,
+    "reason": "면역이 무엇인지 대본 2번 문장이 직접 정의한다."
+   },
+   {
+    "id": "N2",
+    "covered": true,
+    "quote": "면역계는 이물질에 반응하지만, 자기 자신 앞에서는 달라요.",
+    "misleads": false,
+    "reason": "이물질에는 반응하고 자신에게는 반응하지 않는다는 작동 방식이 대본에 있다."
+   },
+   {
+    "id": "N3",
+    "covered": false,
+    "quote": "",
+    "misleads": false,
+    "reason": "대본은 면역이 왜 중요한지, 즉 재발병 방지나 건강 유지의 바탕이라는 점을 말하지 않는다."
+   },
+   {
+    "id": "C1",
+    "covered": false,
+    "quote": "",
+    "misleads": false,
+    "reason": "선천 면역과 후천 면역의 구분이 대본에 없고, 이 주제 자체를 말하지 않아 오도하지도 않는다."
+   },
+   {
+    "id": "C2",
+    "covered": true,
+    "quote": "하지만 면역계가 이물질 대신 자신에게 작동하는 상태는 질병에 해당해요.",
+    "misleads": false,
+    "reason": "면역계가 자신을 공격하면 질병이라는 조건이 대본에 있다."
+   },
+   {
+    "id": "C3",
+    "covered": false,
+    "quote": "",
+    "misleads": false,
+    "reason": "선천 면역의 하위 구분이나 특정 전염병에 걸리지 않을 수 있다는 내용이 대본에 없고, 이 주제를 말하지 않아 오도하지 않는다."
+   }
+  ]
+ }
+}

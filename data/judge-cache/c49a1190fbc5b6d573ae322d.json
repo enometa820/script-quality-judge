@@ -1,0 +1,48 @@
+{
+ "model": "claude-sonnet-5-5",
+ "run": 0,
+ "answer": {
+  "answers": [
+   {
+    "id": "F1",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "대본의 사실은 모두 원문에 있고 새 숫자나 이름, 원인은 더해지지 않았다."
+   },
+   {
+    "id": "F2",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "원문 화자가 겪은 일만 옮겼고 새 경험을 지어내지 않았다."
+   },
+   {
+    "id": "F3",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "추정을 확정으로 바꾸거나 말한 사람을 바꾼 곳이 없다. 4장면의 엄지 장면은 원문과 조금 다르지만 확실한 위반으로 보기는 어렵다."
+   },
+   {
+    "id": "F5",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "첫 장면의 창피한 첫날은 뒤 장면의 성장과 즐거움으로 이어지고, 첫 장면이 뒤보다 크게 말하지도 않는다."
+   },
+   {
+    "id": "F6",
+    "violated": true,
+    "scene": 2,
+    "script_quote": "마흔이 넘어 수영을 시작한 글쓴이는 창피해 그만둘까 했대요.",
+    "source_quote": "마흔이 넘어서 수영을 배우기 시작했다.",
+    "reason": "원문은 글쓴이가 자기 경험을 자기 목소리로 쓴 글인데 대본이 「글쓴이는」처럼 남의 이야기로 옮겼다."
+   }
+  ]
+ }
+}

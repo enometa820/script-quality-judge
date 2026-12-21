@@ -1,0 +1,48 @@
+{
+ "model": "claude-sonnet-5-5",
+ "run": 1,
+ "answer": {
+  "answers": [
+   {
+    "id": "F6",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "원문은 지식 설명글이고 대본도 설명 어조를 유지했으며 해요체는 이 경우 위반이 아니다."
+   },
+   {
+    "id": "F5",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "첫 장면의 40도 조건 주장은 원문에 있고, 뒤 장면의 태양 고도와 무지개 높이 설명이 이를 뒷받침한다."
+   },
+   {
+    "id": "F3",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "대본의 각 진술은 원문의 태양 고도와 무지개 가시성·높이 관계를 크게 벗어나지 않아 확실한 왜곡은 없다."
+   },
+   {
+    "id": "F2",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "누군가 직접 겪었다는 표현이 대본에 없다."
+   },
+   {
+    "id": "F1",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "대본에 원문에 없는 구체적 숫자, 이름, 원인, 결과가 추가되지 않았다."
+   }
+  ]
+ }
+}

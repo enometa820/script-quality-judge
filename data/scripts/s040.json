@@ -1,0 +1,121 @@
+{
+ "id": "s040",
+ "kind": "community",
+ "style": "경험담",
+ "round": 3,
+ "source_text": "아버지가 일흔에 운전면허를 반납했다. 본인이 먼저 말을 꺼내서 가족 모두 놀랐다. 지난달 주차하다가 기둥을 긁고 나서 며칠을 고민했다고 한다. 반납하던 날 아버지는 면허증을 한참 들여다봤다. 사십 년 동안 무사고였다는 말을 세 번 했다. 나는 그날 아버지 휴대폰에 택시 앱을 깔아 드렸다. 첫 주에는 한 번도 안 쓰더니 지난주에는 혼자 병원에 다녀왔다고 자랑했다. 차 열쇠는 아직 현관 서랍에 있다. 버리자는 말은 아무도 안 한다.",
+ "source_license": "직접 지은 가상 사례",
+ "source_url": null,
+ "requested_format": "자동",
+ "start_params": {
+  "auto": {
+   "enabled": true,
+   "checkpoints": [
+    "script",
+    "render"
+   ],
+   "publish_msn": null,
+   "auto_publish": false,
+   "publish_warn": false,
+   "publish_tiktok": null,
+   "publish_youtube": null,
+   "publish_instagram": null
+  },
+  "voice": {
+   "model": "supertonic-3",
+   "speed": 1.1,
+   "steps": null,
+   "voice": "F1",
+   "language": null,
+   "provider": "internal",
+   "voice_id": null,
+   "speed_mode": null,
+   "cut_silence": false,
+   "voice_style": null,
+   "instructions": null,
+   "auto_audio_tags": false,
+   "inter_section_gap_ms": null,
+   "trim_section_silence": false
+  },
+  "watermark": null,
+  "script_llm": null,
+  "target_sec": 35,
+  "title_font": null,
+  "script_mode": "rewrite",
+  "caption_font": null,
+  "script_format": null,
+  "subject_layer": null,
+  "visual_source": "video",
+  "compose_format": "recommend",
+  "hook_intensity": "medium",
+  "verbatim_split": "sentence",
+  "wide_image_fit": "cover",
+  "prompt_override": null,
+  "reading_suggest": false,
+  "template_inputs": null,
+  "captions_enabled": null,
+  "render_preset_id": null,
+  "use_source_media": true,
+  "caption_highlight": null,
+  "reuse_source_media": false,
+  "compose_format_requested": null
+ },
+ "target_sec": 35,
+ "applied_format": "auto",
+ "collected_at": "2026-12-22 04:21:10",
+ "script": {
+  "id": "ca8b2f9c-b699-4aab-a22f-5ee130b2ddd2",
+  "text_source_id": "69b56145-d423-44ba-9e75-b55ce1acc59a",
+  "status": "draft",
+  "full_text": "지난달 주차하다 기둥을 긁은 아버지는 며칠을 고민했어요. 일흔에 먼저 면허 반납을 꺼내 가족 모두가 놀랐다고 하죠. 반납 날엔 면허증을 보며 사십 년 무사고를 세 번 말했대요. 택시 앱을 첫 주엔 안 쓰더니 혼자 병원에 다녀왔다고 자랑했죠. 차 열쇠는 현관 서랍에 그대로고 아무도 버리자는 말은 안 해요.",
+  "sections": [
+   {
+    "role": "hook",
+    "text": "지난달 주차하다 기둥을 긁은 아버지는 며칠을 고민했어요.",
+    "estimated_sec": 5.7,
+    "ungrounded_numbers": [],
+    "ungrounded_facts": []
+   },
+   {
+    "role": "point",
+    "text": "일흔에 먼저 면허 반납을 꺼내 가족 모두가 놀랐다고 하죠.",
+    "estimated_sec": 5.5,
+    "ungrounded_numbers": [],
+    "ungrounded_facts": []
+   },
+   {
+    "role": "point",
+    "text": "반납 날엔 면허증을 보며 사십 년 무사고를 세 번 말했대요.",
+    "estimated_sec": 5.5,
+    "ungrounded_numbers": [],
+    "ungrounded_facts": []
+   },
+   {
+    "role": "point",
+    "text": "택시 앱을 첫 주엔 안 쓰더니 혼자 병원에 다녀왔다고 자랑했죠.",
+    "estimated_sec": 6.0,
+    "ungrounded_numbers": [],
+    "ungrounded_facts": []
+   },
+   {
+    "role": "cta",
+    "text": "차 열쇠는 현관 서랍에 그대로고 아무도 버리자는 말은 안 해요.",
+    "estimated_sec": 6.0,
+    "ungrounded_numbers": [],
+    "ungrounded_facts": []
+   }
+  ],
+  "estimated_duration_sec": 28.6,
+  "narration_sec": 23.714285714285715,
+  "narration_max_sec": 100.0,
+  "provider": "agent",
+  "error": null,
+  "translation": null,
+  "credit_quote": {
+   "credits": 7,
+   "max_credits": 9,
+   "ai_chars": 125
+  },
+  "start_translate": null
+ }
+}

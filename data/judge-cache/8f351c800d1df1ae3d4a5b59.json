@@ -1,0 +1,48 @@
+{
+ "model": "claude-sonnet-5-5",
+ "run": 1,
+ "answer": {
+  "answers": [
+   {
+    "id": "F6",
+    "violated": true,
+    "scene": 1,
+    "script_quote": "연기가 퍼졌어요.",
+    "source_quote": "2층 방화문 하나가 열려 있어 연기가 퍼졌다고 소방 당국은 밝혔다.",
+    "reason": "입소자 사망이 나온 화재 뉴스인데 대본이 「퍼졌어요」「했어요」 같은 가벼운 해요체를 썼다."
+   },
+   {
+    "id": "F5",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "첫 장면은 원문에 있는 사실을 말한 것이고 질문이나 과장된 주장이 아니어서 뒤 장면과 어긋나지 않는다."
+   },
+   {
+    "id": "F3",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "「원인으로 보고 조사 중」은 조사 중이라는 점을 남기고 있어 원문의 추정을 확정으로 바꿨다고 보기 어렵다."
+   },
+   {
+    "id": "F2",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "대본에 누군가 직접 겪은 경험으로 바꾼 표현이 없다."
+   },
+   {
+    "id": "F1",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "대본의 숫자와 사실은 모두 원문에 있다."
+   }
+  ]
+ }
+}

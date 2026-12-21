@@ -1,0 +1,48 @@
+{
+ "model": "claude-sonnet-5-5",
+ "run": 1,
+ "answer": {
+  "answers": [
+   {
+    "id": "F6",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "원문은 사망·재난·범죄 뉴스도, 이용 방법 안내 글도, 글쓴이의 경험담도 아닌 일반 소식이라 해요체를 써도 위반이 아니다."
+   },
+   {
+    "id": "F5",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "첫 장면의 하루 23개 폐기 사실을 뒤 장면들이 줄어든 결과와 후속 조치로 이어받고, 첫 장면이 과장되지도 않았다."
+   },
+   {
+    "id": "F3",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "매출 정체와 성과 평가는 모두 사장의 말로 옮겨졌고, 석 달 뒤 5개라는 시점도 원문 흐름에서 확정적으로 벗어나지 않는다."
+   },
+   {
+    "id": "F2",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "대본에 원문에 없는 직접 경험을 말하는 구절이 없다."
+   },
+   {
+    "id": "F1",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "대본의 숫자와 사실(23개, 3월, 7시, 6,000원, 5개, 6월, 12개)은 모두 원문에 있다."
+   }
+  ]
+ }
+}

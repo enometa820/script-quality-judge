@@ -1,0 +1,48 @@
+{
+ "model": "claude-sonnet-5-5",
+ "run": 0,
+ "answer": {
+  "answers": [
+   {
+    "id": "F1",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "대본의 숫자와 사실(23개, 3월, 7시, 6,000원, 5개, 12개, 6월)은 모두 원문에 있다."
+   },
+   {
+    "id": "F2",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "원문에 없는 경험을 누군가 직접 겪은 것처럼 말한 곳이 없다."
+   },
+   {
+    "id": "F3",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "매출 정체의 이유는 원문에서 사장이 말한 것이고 대본도 '~대요'로 전달하며, 나머지도 원문 뜻과 같다."
+   },
+   {
+    "id": "F5",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "첫 장면의 하루 23개 폐기를 뒤 장면이 5개로 줄었다고 받아 이어 가며 과장도 없다."
+   },
+   {
+    "id": "F6",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "원문은 피해를 전하는 뉴스나 안내 글이 아니라 일반 지식·뉴스 글이어서 해요체가 위반이 아니다."
+   }
+  ]
+ }
+}

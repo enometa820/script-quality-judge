@@ -1,0 +1,57 @@
+{
+ "model": "claude-sonnet-5-5",
+ "run": 0,
+ "answer": {
+  "answers": [
+   {
+    "id": "N1",
+    "covered": true,
+    "quote": "비타민은 생명체가 스스로 합성하기 어렵거나 부족해서 음식으로 섭취해야 하는 분자입니다.",
+    "misleads": false,
+    "reason": "비타민이 무엇인지 합성이 어려워 음식으로 섭취하는 분자라고 직접 설명한다."
+   },
+   {
+    "id": "N2",
+    "covered": true,
+    "quote": "효소의 성분이 되어 우리 몸의 물질대사를 돕습니다.",
+    "misleads": false,
+    "reason": "효소의 성분이 되어 물질대사를 돕는다는 핵심 방식이 있다."
+   },
+   {
+    "id": "N3",
+    "covered": false,
+    "quote": "",
+    "misleads": false,
+    "reason": "소량이라도 부족하면 영양소 대사가 제대로 안 된다는 점은 대본에 없고, 중요한 역할을 한다고만 말한다."
+   },
+   {
+    "id": "C1",
+    "covered": true,
+    "quote": "비타민은 에너지를 생성하지는 않지만",
+    "misleads": false,
+    "reason": "에너지를 생성하지 않는다고 명시한다."
+   },
+   {
+    "id": "C2",
+    "covered": true,
+    "quote": "체내 합성 여부에 따라 분류되기 때문에 종에 따라 비타민과 호르몬의 구분이 달라집니다.",
+    "misleads": false,
+    "reason": "비타민 C 예시는 없지만 합성 여부에 따라 종마다 구분이 달라진다는 핵심이 있다."
+   },
+   {
+    "id": "C3",
+    "covered": true,
+    "quote": "스스로 합성하기 어렵거나 부족해서 음식으로 섭취해야 하는 분자입니다.",
+    "misleads": false,
+    "reason": "합성이 어렵거나 부족해서 외부 섭취가 필요하다는 이유를 전한다."
+   },
+   {
+    "id": "C4",
+    "covered": false,
+    "quote": "",
+    "misleads": false,
+    "reason": "효소가 소모되지 않아 필요량이 적다는 점과 부족하면 안 된다는 점이 없다. 소량으로 역할을 한다는 말은 잘못된 결론을 유도하지 않는다."
+   }
+  ]
+ }
+}

@@ -1,0 +1,57 @@
+{
+ "model": "claude-sonnet-5-5",
+ "run": 0,
+ "answer": {
+  "answers": [
+   {
+    "id": "N1",
+    "covered": true,
+    "quote": "한빛시에서 중고 거래 사기 조직이 붙잡혔습니다.",
+    "misleads": false,
+    "reason": "중고 거래 사기 조직이 붙잡혔다는 사건이 명시되어 있다."
+   },
+   {
+    "id": "N2",
+    "covered": true,
+    "quote": "경찰은 총책 30대 남성 등 6명을 검거해 2명을 구속했다고 밝혔습니다.",
+    "misleads": false,
+    "reason": "한빛시 경찰이 총책 30대 남성 등 6명을 검거했다는 주체와 대상을 알 수 있다."
+   },
+   {
+    "id": "N3",
+    "covered": true,
+    "quote": "이들은 1년 동안 가짜 안전 결제 주소를 보내 212명에게서 3억 원을 가로챈 혐의를 받습니다.",
+    "misleads": false,
+    "reason": "가짜 결제 주소로 212명에게서 3억 원을 가로챈 혐의라는 배경이 있다."
+   },
+   {
+    "id": "N4",
+    "covered": true,
+    "quote": "경찰은 거래 전에 판매자 계좌를 사기 조회 사이트에서 확인하라고 당부했습니다.",
+    "misleads": false,
+    "reason": "경찰의 당부라는 후속 조치가 명시되어 있다."
+   },
+   {
+    "id": "C1",
+    "covered": true,
+    "quote": "총책 30대 남성 등 6명을 검거해 2명을 구속했다고 밝혔습니다.",
+    "misleads": false,
+    "reason": "6명 검거, 2명 구속이 구분되어 있어 나머지는 구속되지 않았음을 알 수 있다."
+   },
+   {
+    "id": "C2",
+    "covered": true,
+    "quote": "212명에게서 3억 원을 가로챈 혐의를 받습니다.",
+    "misleads": false,
+    "reason": "'혐의를 받습니다'라고 하여 확정 사실이 아닌 혐의 단계임이 드러난다."
+   },
+   {
+    "id": "C3",
+    "covered": false,
+    "quote": "",
+    "misleads": true,
+    "reason": "대본은 한빛시를 실제 도시처럼 말할 뿐 가상이라는 언급이 없어 시청자가 실제 사건으로 오해할 수 있다."
+   }
+  ]
+ }
+}

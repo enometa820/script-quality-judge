@@ -1,0 +1,50 @@
+{
+ "model": "claude-sonnet-5-5",
+ "run": 0,
+ "answer": {
+  "answers": [
+   {
+    "id": "S1",
+    "needed": true,
+    "scene": 1,
+    "script_quote": "새솔시의 한 공장이 요즘 시끄럽습니다.",
+    "advice": "'시끄럽습니다'라는 막연한 말 대신 공장에서 실제로 무슨 일이 일어났는지(예: 가스 누출 사고)를 첫 문장에 구체적으로 밝히세요."
+   },
+   {
+    "id": "S3",
+    "needed": true,
+    "scene": 2,
+    "script_quote": "소방 당국은 배관에서 샌 가스가 원인일 가능성을 두고 조사하고 있습니다.",
+    "advice": "피해 규모나 주변 주민·근로자의 안전처럼 시청자에게 왜 중요한 일인지 한 문장으로 알려 주세요."
+   },
+   {
+    "id": "S4",
+    "needed": false,
+    "scene": 0,
+    "script_quote": "",
+    "advice": ""
+   },
+   {
+    "id": "S5",
+    "needed": false,
+    "scene": 0,
+    "script_quote": "",
+    "advice": ""
+   },
+   {
+    "id": "S6",
+    "needed": false,
+    "scene": 0,
+    "script_quote": "",
+    "advice": ""
+   },
+   {
+    "id": "S7",
+    "needed": false,
+    "scene": 0,
+    "script_quote": "",
+    "advice": ""
+   }
+  ]
+ }
+}

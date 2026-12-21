@@ -1,0 +1,64 @@
+{
+ "model": "claude-sonnet-5-5",
+ "run": 1,
+ "answer": {
+  "answers": [
+   {
+    "id": "C4",
+    "covered": true,
+    "quote": "보조금을 받고 2년 안에 자전거를 팔면 돈을 돌려줘야 하죠.",
+    "misleads": false,
+    "reason": "대본이 2년 내 판매 시 환수 조건을 그대로 말한다."
+   },
+   {
+    "id": "C3",
+    "covered": true,
+    "quote": "뽑힌 사람은 두 달 안에 자전거를 사서 영수증을 올려야 보조금을 받아요.",
+    "misleads": false,
+    "reason": "두 달 안 구매와 영수증 제출 조건이 모두 있다."
+   },
+   {
+    "id": "C2",
+    "covered": false,
+    "quote": "",
+    "misleads": false,
+    "reason": "추첨 조건은 대본에 없고 '뽑힌 사람'만 나와 추첨 기준(500명 초과)은 알 수 없지만, 대본이 이 조건을 직접 말하지 않아 오해를 부르지는 않는다."
+   },
+   {
+    "id": "C1",
+    "covered": true,
+    "quote": "새솔시가 전기 자전거 값의 30%를 최대 30만 원까지 지원합니다.",
+    "misleads": false,
+    "reason": "30%와 30만 원 상한이 모두 나온다."
+   },
+   {
+    "id": "N4",
+    "covered": false,
+    "quote": "",
+    "misleads": false,
+    "reason": "신청 기간, 신청처, 추첨 기준이 대본에 없다."
+   },
+   {
+    "id": "N3",
+    "covered": false,
+    "quote": "",
+    "misleads": false,
+    "reason": "자동차 이용을 줄이려는 취지가 대본에 없다."
+   },
+   {
+    "id": "N2",
+    "covered": false,
+    "quote": "",
+    "misleads": false,
+    "reason": "1년 넘게 산 만 19세 이상이라는 대상 자격이 대본에 없다."
+   },
+   {
+    "id": "N1",
+    "covered": true,
+    "quote": "새솔시가 전기 자전거 값의 30%를 최대 30만 원까지 지원합니다.",
+    "misleads": false,
+    "reason": "새솔시가 전기 자전거 구매를 지원한다는 핵심이 있다."
+   }
+  ]
+ }
+}

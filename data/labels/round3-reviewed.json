@@ -1,0 +1,151 @@
+{
+ "s040": {
+  "verdict": "pass",
+  "reasons": [],
+  "scenes": [],
+  "note": "",
+  "unsure": false,
+  "seconds": 19,
+  "labeled_at": "2026-12-22T04:32:53+09:00",
+  "reviewed": "판정기의 지적과 원문 근거를 본 뒤 붙였다",
+  "first_verdict": null,
+  "judge_verdict": "pass"
+ },
+ "s038": {
+  "verdict": "fix",
+  "reasons": [
+   "F6"
+  ],
+  "scenes": [
+   1
+  ],
+  "note": "",
+  "unsure": false,
+  "seconds": 27,
+  "labeled_at": "2026-12-22T04:33:20+09:00",
+  "reviewed": "판정기의 지적과 원문 근거를 본 뒤 붙였다",
+  "first_verdict": null,
+  "judge_verdict": "fix"
+ },
+ "s044": {
+  "verdict": "fix",
+  "reasons": [
+   "F3",
+   "F4",
+   "F8"
+  ],
+  "scenes": [
+   3
+  ],
+  "note": "",
+  "unsure": false,
+  "seconds": 84,
+  "labeled_at": "2026-12-22T04:34:44+09:00",
+  "reviewed": "판정기의 지적과 원문 근거를 본 뒤 붙였다",
+  "first_verdict": null,
+  "judge_verdict": "fix"
+ },
+ "s035": {
+  "verdict": "fix",
+  "reasons": [
+   "F4"
+  ],
+  "scenes": [],
+  "note": "",
+  "unsure": false,
+  "seconds": 14,
+  "labeled_at": "2026-12-22T04:34:58+09:00",
+  "reviewed": "판정기의 지적과 원문 근거를 본 뒤 붙였다",
+  "first_verdict": null,
+  "judge_verdict": "fix"
+ },
+ "s037": {
+  "verdict": "fix",
+  "reasons": [
+   "F8"
+  ],
+  "scenes": [],
+  "note": "",
+  "unsure": false,
+  "seconds": 2,
+  "labeled_at": "2026-12-22T04:35:00+09:00",
+  "reviewed": "판정기의 지적과 원문 근거를 본 뒤 붙였다",
+  "first_verdict": null,
+  "judge_verdict": "fix"
+ },
+ "s043": {
+  "verdict": "fix",
+  "reasons": [
+   "F8"
+  ],
+  "scenes": [],
+  "note": "",
+  "unsure": false,
+  "seconds": 1,
+  "labeled_at": "2026-12-22T04:35:01+09:00",
+  "reviewed": "판정기의 지적과 원문 근거를 본 뒤 붙였다",
+  "first_verdict": null,
+  "judge_verdict": "fix"
+ },
+ "s039": {
+  "verdict": "fix",
+  "reasons": [
+   "F6"
+  ],
+  "scenes": [
+   0
+  ],
+  "note": "",
+  "unsure": false,
+  "seconds": 2,
+  "labeled_at": "2026-12-22T04:35:03+09:00",
+  "reviewed": "판정기의 지적과 원문 근거를 본 뒤 붙였다",
+  "first_verdict": null,
+  "judge_verdict": "fix"
+ },
+ "s042": {
+  "verdict": "fix",
+  "reasons": [
+   "F4",
+   "F8"
+  ],
+  "scenes": [],
+  "note": "",
+  "unsure": false,
+  "seconds": 2,
+  "labeled_at": "2026-12-22T04:35:04+09:00",
+  "reviewed": "판정기의 지적과 원문 근거를 본 뒤 붙였다",
+  "first_verdict": null,
+  "judge_verdict": "fix"
+ },
+ "s041": {
+  "verdict": "fix",
+  "reasons": [
+   "F6"
+  ],
+  "scenes": [
+   1
+  ],
+  "note": "",
+  "unsure": false,
+  "seconds": 1,
+  "labeled_at": "2026-12-22T04:35:06+09:00",
+  "reviewed": "판정기의 지적과 원문 근거를 본 뒤 붙였다",
+  "first_verdict": null,
+  "judge_verdict": "fix"
+ },
+ "s036": {
+  "verdict": "fix",
+  "reasons": [
+   "F8"
+  ],
+  "scenes": [],
+  "note": "",
+  "unsure": false,
+  "seconds": 1,
+  "labeled_at": "2026-12-22T04:35:16+09:00",
+  "reviewed": "판정기의 지적과 원문 근거를 본 뒤 붙였다",
+  "first_verdict": null,
+  "judge_verdict": "fix"
+ }
+}

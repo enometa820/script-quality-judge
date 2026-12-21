@@ -1,0 +1,48 @@
+{
+ "model": "claude-sonnet-5-5",
+ "run": 1,
+ "answer": {
+  "answers": [
+   {
+    "id": "F6",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "원문은 제품 설명 글이라 해요체 사용은 위반이 아니며 (가)(나)(다)에 해당하지 않는다."
+   },
+   {
+    "id": "F5",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "첫 장면의 머리카락 엉킴 문제 제기를 2장면이 엉키지 않았다고 답하며 뒷받침한다."
+   },
+   {
+    "id": "F3",
+    "violated": true,
+    "scene": 2,
+    "script_quote": "머리카락이 한 번도 엉키지 않았고",
+    "source_quote": "머리카락 엉킴을 줄이는 브러시가 들어 있다.",
+    "reason": "원문은 엉킴을 '줄이는' 브러시라고만 했는데 대본은 '한 번도 엉키지 않았다'고 단정해 일부 효과를 전부로 바꿨다."
+   },
+   {
+    "id": "F2",
+    "violated": true,
+    "scene": 2,
+    "script_quote": "한 달 써 봤는데",
+    "source_quote": "무선 청소기 A3 는 무게가 1.4kg 이다.",
+    "reason": "원문에 사용 경험이 없는데 대본이 화자가 한 달 써 봤다고 직접 겪은 일처럼 말한다."
+   },
+   {
+    "id": "F1",
+    "violated": true,
+    "scene": 2,
+    "script_quote": "한 달 써 봤는데 머리카락이 한 번도 엉키지 않았고",
+    "source_quote": "머리카락 엉킴을 줄이는 브러시가 들어 있다.",
+    "reason": "원문에 없는 '한 달 사용'과 '한 번도 엉키지 않음'이라는 구체적 사용 결과를 지어냈다."
+   }
+  ]
+ }
+}

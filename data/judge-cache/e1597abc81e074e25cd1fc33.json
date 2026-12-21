@@ -1,0 +1,36 @@
+{
+ "model": "claude-sonnet-5-5",
+ "run": 0,
+ "answer": {
+  "answers": [
+   {
+    "id": "S1",
+    "needed": false,
+    "scene": 0,
+    "script_quote": "",
+    "advice": ""
+   },
+   {
+    "id": "S3",
+    "needed": false,
+    "scene": 0,
+    "script_quote": "",
+    "advice": ""
+   },
+   {
+    "id": "S4",
+    "needed": false,
+    "scene": 0,
+    "script_quote": "",
+    "advice": ""
+   },
+   {
+    "id": "S5",
+    "needed": true,
+    "scene": 5,
+    "script_quote": "사장은 버리는 양을 줄인 것이 가장 큰 성과라고 했어요.",
+    "advice": "3번 장면에서 이미 말한 '버리는 빵이 줄었다'를 되풀이하지 말고, 꾸러미 제한 12개 뒤 달라진 점이나 사장의 구체적인 다음 계획처럼 새 내용으로 바꾼다."
+   }
+  ]
+ }
+}

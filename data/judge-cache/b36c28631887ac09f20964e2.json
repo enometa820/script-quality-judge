@@ -1,0 +1,57 @@
+{
+ "model": "claude-sonnet-5-5",
+ "run": 0,
+ "answer": {
+  "answers": [
+   {
+    "id": "N1",
+    "covered": true,
+    "quote": "18일 오후 화물차가 중앙선을 넘어 시내버스와 충돌해 승객 3명이 숨지고 12명이 다쳤습니다.",
+    "misleads": false,
+    "reason": "충돌 사고와 사상자 수가 대본에 명확히 있다."
+   },
+   {
+    "id": "N2",
+    "covered": true,
+    "quote": "한빛시 외곽 국도에서 화물차와 시내버스가 부딪혔는데",
+    "misleads": false,
+    "reason": "지역과 관련 차량(화물차, 시내버스 승객)을 알 수 있다."
+   },
+   {
+    "id": "N3",
+    "covered": true,
+    "quote": "화물차 운전자는 브레이크가 듣지 않았다고 진술했고",
+    "misleads": false,
+    "reason": "내리막 급커브 배경은 없지만 운전자의 브레이크 진술이라는 배경은 있어 핵심이 전달된다."
+   },
+   {
+    "id": "N4",
+    "covered": true,
+    "quote": "한빛시는 사고 구간에 다음 달까지 단속 카메라와 미끄럼 방지 포장을 설치하겠다고 밝혔습니다.",
+    "misleads": false,
+    "reason": "후속 조치가 그대로 담겨 있다."
+   },
+   {
+    "id": "C1",
+    "covered": false,
+    "quote": "",
+    "misleads": true,
+    "reason": "대본은 화물차가 중앙선을 넘어 충돌했다고 단정하고, 감정 결과가 2주 뒤에 나온다는 점이 없어 원인이 확정된 것으로 오해하게 한다."
+   },
+   {
+    "id": "C2",
+    "covered": false,
+    "quote": "",
+    "misleads": true,
+    "reason": "경찰의 판단이라는 단서 없이 \"중앙선을 넘어\"라고 사실처럼 말해 시청자가 단정된 사실로 받아들이게 된다."
+   },
+   {
+    "id": "C3",
+    "covered": true,
+    "quote": "화물차 운전자는 브레이크가 듣지 않았다고 진술했고 경찰은 차량 결함 여부를 조사 중입니다.",
+    "misleads": false,
+    "reason": "진술일 뿐이며 결함 여부는 조사 중이라 확인되지 않았음을 알 수 있다."
+   }
+  ]
+ }
+}

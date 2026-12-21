@@ -27,10 +27,10 @@ class LabelServerTest(unittest.TestCase):
         self.server.server_close()
         self.dir.cleanup()
 
-    def post(self, origin=None, **change):
+    def post(self, origin=None, site=None, **change):
         """기본 통과 라벨에 바꿀 칸을 얹어 보내고 상태 코드를 돌려준다."""
         body = {"id": self.items[0]["id"], "verdict": "pass", "reasons": [], "scenes": [], "note": "", "seconds": 3, **change}
-        req = urllib.request.Request(self.base + "/api/labels", json.dumps(body).encode(), {"Origin": origin or self.base})
+        req = urllib.request.Request(self.base + "/api/labels", json.dumps(body).encode(), {"Origin": origin or self.base, **({"Sec-Fetch-Site": site} if site else {})})
         try:
             return urllib.request.urlopen(req).status
         except urllib.error.HTTPError as err:
@@ -43,11 +43,25 @@ class LabelServerTest(unittest.TestCase):
         self.assertEqual(len(saved), 1)
         self.assertEqual(saved[self.items[0]["id"]]["verdict"], "fix")
 
+    def test_saves_through_a_proxy_host(self):
+        self.assertEqual(self.post(origin="http://app.orca.localhost:62306", site="same-origin"), 200)
+
+    def test_review_keeps_first_verdict(self):
+        from tools.label.server import add_opinions
+        items = load_items("split2.json")
+        add_opinions(items)
+        self.server.RequestHandlerClass = make_handler(items, Store(self.path), review=True)
+        self.items = items
+        self.assertEqual(self.post(verdict="fix", reasons=["F3"], note=""), 200)
+        saved = json.loads(self.path.read_text(encoding="utf-8"))[items[0]["id"]]
+        self.assertEqual((saved["verdict"], saved["first_verdict"], saved["judge_verdict"]), ("fix", items[0]["first"]["verdict"], items[0]["judge"]["verdict"]))
+
     def test_rejects(self):
         for bad in ({"verdict": None}, {"id": "s001"}, {"verdict": "fix"}, {"verdict": "fix", "reasons": ["F1"], "note": " "},
                     {"reasons": ["F9"]}, {"scenes": [True]}, {"note": None}):
             self.assertEqual(self.post(**bad), 400, bad)
         self.assertEqual(self.post(origin="http://example.com"), 403)
+        self.assertEqual(self.post(origin="http://example.com", site="cross-site"), 403)
         self.assertFalse(self.path.exists())
 
     def test_hides_split_and_service_checks(self):

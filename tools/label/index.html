@@ -1,0 +1,141 @@
+<!doctype html>
+<!--
+대본 라벨 화면. 원문과 대본을 나란히 읽고 통과 · 수정 필요를 고른다.
+불리는 곳: tools/label/server.py 의 GET /
+입력: GET /api/items  출력: POST /api/labels
+부작용: 저장하지 않은 입력을 이 탭의 메모리에만 둔다. 규칙은 docs/spec/labeling.md 다.
+-->
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>대본 라벨</title>
+<style>
+:root{color-scheme:light dark;
+ --bg:light-dark(#f6f7f5,#151816);--panel:light-dark(#fff,#1d211f);--ink:light-dark(#1b211e,#e9eeea);--sub:light-dark(#56615b,#a3afa8);
+ --line:light-dark(#d8ddd9,#343b37);--pass:light-dark(#0b6b46,#5fd0a0);--fix:light-dark(#a8381b,#ff9b7d);--mark:light-dark(#fdeee8,#3a231c);--on:light-dark(#fff,#151816)}
+*{box-sizing:border-box}
+body{margin:0;height:100dvh;display:grid;grid-template-rows:auto 1fr auto;background:var(--bg);color:var(--ink);font:16px/1.7 "Apple SD Gothic Neo",Pretendard,system-ui,sans-serif;word-break:keep-all;overflow-wrap:break-word}
+button,textarea{font:inherit;color:inherit}
+button{min-height:44px;cursor:pointer;border:1px solid var(--line);border-radius:8px;background:var(--panel);padding:6px 14px}
+:focus-visible{outline:3px solid var(--pass);outline-offset:2px}
+header{display:flex;gap:16px;align-items:center;padding:10px 24px;border-bottom:1px solid var(--line);background:var(--panel)}
+h1{font-size:17px;margin:0;white-space:nowrap}
+#dots{display:flex;gap:4px;flex-wrap:wrap;flex:1}
+#dots button{min-height:30px;width:32px;padding:0;font-size:13px;font-variant-numeric:tabular-nums}
+#dots .done{background:var(--ink);color:var(--bg)}#dots [aria-current=true]{border:2px solid var(--pass);font-weight:700}
+main{display:grid;grid-template-columns:1fr 1fr;min-height:0}
+section{overflow:auto;padding:22px 28px}
+section+section{border-left:1px solid var(--line);background:var(--panel)}
+h2{font-size:15px;margin:0 0 4px}.meta{color:var(--sub);font-size:14px;margin:0 0 14px}
+#source{white-space:pre-wrap;max-width:38em;margin:0}
+#scenes{list-style:none;margin:0;padding:0;max-width:38em}
+#scenes button{display:grid;grid-template-columns:28px 1fr;width:100%;text-align:left;border:0;border-bottom:1px solid var(--line);border-radius:0;padding:14px 8px;background:none;font-size:18px}
+#scenes [aria-pressed=true]{background:var(--mark);box-shadow:inset 3px 0 var(--fix)}
+#scenes span:first-child{color:var(--sub);font-size:14px;padding-top:3px}
+footer{border-top:1px solid var(--line);background:var(--panel);padding:12px 24px;display:grid;gap:10px}
+.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+#pass[aria-pressed=true]{background:var(--pass);color:var(--on);border-color:var(--pass)}#fix[aria-pressed=true]{background:var(--fix);color:var(--on);border-color:var(--fix)}
+#pass,#fix{font-weight:700;min-width:120px}
+#reasons button{font-size:14px;padding:4px 10px}#reasons [aria-pressed=true]{border-color:var(--fix);background:var(--mark);font-weight:700}
+textarea{flex:1;min-width:240px;height:46px;resize:vertical;padding:9px 12px;border:1px solid var(--line);border-radius:8px;background:var(--bg)}
+#save{background:var(--ink);color:var(--bg);font-weight:700}
+#hint,#msg{font-size:14px;color:var(--sub);margin:0}#msg.bad{color:var(--fix);font-weight:700}
+label{display:flex;gap:6px;align-items:center;min-height:44px;font-size:15px}input{width:18px;height:18px}
+#judge{margin-top:22px;border:2px solid var(--fix);border-radius:8px;padding:16px 18px;max-width:38em}#judge.same{border-color:var(--line)}#judge h3{margin:0 0 4px;font-size:16px}#judge p{margin:4px 0;font-size:15px}#judge .q{color:var(--sub);font-size:14px}#judge li{border-top:1px solid var(--line);padding:10px 0;list-style:none}#judge ul{margin:8px 0 0;padding:0}#source mark{background:var(--mark);color:inherit}
+[hidden]{display:none!important}
+@media(max-width:760px){body{height:auto;min-height:100dvh}main{grid-template-columns:1fr}section{overflow:visible;padding:18px 16px}section+section{border-left:0;border-top:1px solid var(--line)}header,footer{padding:10px 16px}header{flex-wrap:wrap}footer{position:sticky;bottom:0;max-height:55dvh;overflow:auto}}
+</style>
+</head>
+<body>
+<header><h1 id="count">대본 라벨</h1><nav id="dots" aria-label="대본 고르기"></nav></header>
+<main>
+<section aria-labelledby="h-src"><h2 id="h-src">원문</h2><p class="meta" id="kind"></p><p id="source"></p></section>
+<section aria-labelledby="h-scr"><h2 id="h-scr">대본</h2><p class="meta" id="format"></p><ol id="scenes"></ol><div id="judge" hidden></div></section>
+</main>
+<footer>
+<div class="row"><button id="pass" aria-pressed="false">통과</button><button id="fix" aria-pressed="false">수정 필요</button><p id="hint"></p></div>
+<div class="row" id="reasons" role="group" aria-label="문제 종류" hidden></div>
+<div class="row"><textarea id="note" maxlength="1000" aria-label="이유"></textarea><label><input type="checkbox" id="unsure">애매함</label><button id="save">저장하고 다음</button></div>
+<p id="msg" role="status"></p>
+</footer>
+<script>
+const KIND={news:"뉴스",product:"제품",community:"경험담",blog:"블로그",knowledge:"지식"};
+const FORMAT={auto:"형식: 자동",countdown:"형식: 카운트다운. 목록을 약한 것부터 센다",lead_first:"형식: 핵심 먼저. 궁금증 다음에 핵심 사실이 온다",number_hook:"형식: 숫자 훅. 숫자로 열고 뜻을 푼다",problem_solution:"형식: 문제-해결. 불편한 장면 다음에 해결이 온다",qa_explainer:"형식: 질문-정답. 궁금증에 답한다",quote_react:"형식: 발언-반응. 발언과 반응을 잇는다"};
+const REASON={F6:"말투나 화자가 장르에 안 맞음",F8:"정보가 부족함",F4:"중요한 조건이 빠짐",F1:"원문에 없는 사실",F2:"지어낸 체험",F3:"단정 · 과장",F5:"첫 문장의 약속을 안 지킴",F7:"형식의 핵심 장면이 없음",fun:"재미없음",order:"순서가 이상함",etc:"기타"};
+const NEED={news:"무슨 일 · 누구의 일 · 왜나 영향 중 하나. 안내 글이면 무엇을 하면 되는지",knowledge:"무엇인가 · 왜 또는 어떻게 · 왜 중요한가",product:"어떤 불편을 푸나 · 무엇이 되나 · 가격이나 조건 · 못 쓰는 경우",community:"상황 · 있었던 일 · 결말 · 느낀 점",blog:"방법 글은 무엇 · 왜 · 어떻게, 후기 글은 상황 · 있었던 일 · 결말"};
+const $=id=>document.getElementById(id);
+let items=[],labels={},at=0,draft,started,saving=false;
+const drafts={};
+
+/** 저장된 라벨이나 빈 값으로 입력 상태를 만든다. */
+const blank=id=>{const l=labels[id]||items.find(x=>x.id===id)?.first;return l?{verdict:l.verdict,reasons:[...l.reasons],scenes:[...l.scenes],note:l.note,unsure:l.unsure}:{verdict:null,reasons:[],scenes:[],note:"",unsure:false}};
+/** 배열에 있으면 빼고 없으면 넣는다. */
+const toggle=(list,value)=>{const i=list.indexOf(value);i<0?list.push(value):list.splice(i,1)};
+/** 누름 상태를 가진 버튼을 만든다. 글은 textContent 로만 넣는다. */
+function button(parts,pressed,onclick){const b=document.createElement("button");b.type="button";for(const p of parts){const s=document.createElement("span");s.textContent=p;b.append(s)}b.setAttribute("aria-pressed",pressed);b.onclick=onclick;return b}
+
+/** 판정 칸만 다시 그린다. 이유를 쓰는 도중에 커서가 움직이지 않게 입력 칸은 건드리지 않는다. */
+function drawLabel(){
+  const fix=draft.verdict==="fix";
+  const old=document.activeElement,box=old?.closest?.("#reasons,#scenes"),spot=box?[...box.querySelectorAll("button")].indexOf(old):-1;
+  $("pass").setAttribute("aria-pressed",draft.verdict==="pass");$("fix").setAttribute("aria-pressed",fix);
+  $("reasons").hidden=!fix;
+  $("reasons").replaceChildren(...Object.entries(REASON).filter(([k])=>k!=="F7"||items[at].format!=="auto").map(([k,v])=>button([v],draft.reasons.includes(k),()=>{toggle(draft.reasons,k);drawLabel()})));
+  $("hint").textContent=fix?"문제 종류를 고르고, 문제가 있는 장면을 눌러 표시한다.":"이대로 영상을 만들어도 되면 통과다. 단축키 1 · 2";
+  $("note").placeholder=fix?"무엇을 왜 고쳐야 하나 (꼭 적는다)":"아쉬운 점이 있으면 적는다 (비워도 된다)";
+  $("scenes").replaceChildren(...items[at].scenes.map((t,i)=>{const li=document.createElement("li");li.append(button([i+1,t],draft.scenes.includes(i),()=>{toggle(draft.scenes,i);drawLabel()}));return li}));
+  if(spot>=0)box.querySelectorAll("button")[spot]?.focus();
+}
+/** 대본 하나를 연다. 쓰던 내용은 drafts 에 남아 돌아오면 그대로다. */
+function open(i){
+  at=i;const it=items[at];draft=drafts[it.id]??=blank(it.id);started=Date.now();
+  $("kind").textContent=`${KIND[it.kind]}. 대본에 있어야 할 것: ${NEED[it.kind]}`;$("format").textContent=FORMAT[it.format]??it.format;
+  $("source").textContent=it.source;drawJudge(it);$("note").value=draft.note;$("unsure").checked=draft.unsure;
+  $("msg").textContent=labels[it.id]?"저장된 라벨이다. 고치면 다시 저장한다.":"";$("msg").className="";
+  drawNav();drawLabel();document.querySelectorAll("section").forEach(s=>s.scrollTop=0);
+}
+/** 검토 단계에서 판정기의 의견을 그린다. 처음 판단과 다르면 테두리를 빨갛게 한다. 원문의 근거 문장도 표시한다. */
+function drawJudge(it){
+  const box=$("judge");box.hidden=!it.judge;if(!it.judge)return;
+  const V={pass:"통과",fix:"수정 필요"},j=it.judge,same=!it.first||j.verdict===it.first.verdict,p=(t,c)=>{const e=document.createElement("p");e.textContent=t;if(c)e.className=c;return e};
+  box.className=same?"same":"";const h=document.createElement("h3");h.textContent=it.first?`판정기: ${V[j.verdict]} · 처음 내 판단: ${V[it.first.verdict]}${same?"":" (다름)"}`:`판정기의 판정: ${V[j.verdict]}`;
+  const ul=document.createElement("ul");
+  for(const[list,tag]of[[j.issues,""],[j.unsure," (답이 갈려 막지 않음)"]])for(const i of list){const li=document.createElement("li");li.append(p(`${i.name}${i.scene?` · 장면 ${i.scene}`:""}${tag}`),p(i.reason));if(i.script_quote)li.append(p("대본: "+i.script_quote,"q"));if(i.source_quote)li.append(p("원문: "+i.source_quote,"q"));ul.append(li)}
+  const b=document.createElement("button");b.type="button";b.textContent=`판정에 동의하고 저장 (${V[j.verdict]})`;b.style.cssText="background:var(--ink);color:var(--bg);font-weight:700;margin-top:10px";
+  b.onclick=()=>{draft.verdict=j.verdict;draft.reasons=[...new Set(j.issues.map(i=>i.id))].filter(k=>REASON[k]);draft.scenes=[...new Set(j.issues.filter(i=>i.scene).map(i=>i.scene-1))];drawLabel();save()};
+  box.replaceChildren(h,p(j.issues.length?"아래 지적을 원문과 견줘 본다. 동의하면 아래 버튼을, 아니면 화면 아래에서 직접 고른다.":"판정기는 막을 문제를 찾지 못했다."),ul,b);
+  const src=$("source"),text=it.source;let cuts=[];for(const i of j.issues){const q=i.source_quote,k=q?text.indexOf(q):-1;if(k>=0&&!cuts.some(c=>k<c[1]&&k+q.length>c[0]))cuts.push([k,k+q.length])}
+  cuts.sort((a,b)=>a[0]-b[0]);let at=0;src.replaceChildren();for(const[a,b]of cuts){const m=document.createElement("mark");m.textContent=text.slice(a,b);src.append(text.slice(at,a),m);at=b}src.append(text.slice(at));
+}
+/** 진행 수와 번호 줄을 그린다. */
+function drawNav(){
+  const done=items.filter(x=>labels[x.id]).length;$("count").textContent=`대본 라벨 ${done} / ${items.length}`;
+  $("dots").replaceChildren(...items.map((x,i)=>{const b=button([i+1],false,()=>open(i));b.removeAttribute("aria-pressed");b.className=labels[x.id]?"done":"";b.setAttribute("aria-current",i===at);b.setAttribute("aria-label",`${i+1}번 대본${labels[x.id]?", 저장됨":""}`);return b}));
+}
+/** 저장하고 아직 안 한 다음 대본으로 간다. 실패하면 입력을 그대로 두고 이유를 보인다. */
+async function save(){
+  if(saving)return;saving=true;
+  const id=items[at].id,body={...draft,id,seconds:Math.round((Date.now()-started)/1000)};
+  if(body.verdict==="pass")body.reasons=[];
+  try{
+    const r=await fetch("/api/labels",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(body)});
+    const out=await r.json();if(!r.ok)throw new Error(out.error);
+    labels=out.labels;delete drafts[id];
+    const order=[...items.keys()].map(k=>(at+1+k)%items.length),next=order.find(k=>!labels[items[k].id]);
+    if(next===undefined){open(at);$("msg").textContent="모두 저장했다. 대화창에 「라벨 끝」이라고 알려 주면 된다."}else open(next);
+  }catch(e){$("msg").className="bad";$("msg").textContent=e instanceof TypeError?"저장하지 못했다. 서버가 꺼졌는지 확인한다.":e.message}
+  finally{saving=false}
+}
+$("pass").onclick=()=>{draft.verdict="pass";drawLabel()};$("fix").onclick=()=>{draft.verdict="fix";drawLabel()};
+$("note").oninput=e=>draft.note=e.target.value;$("unsure").onchange=e=>draft.unsure=e.target.checked;$("save").onclick=save;
+document.addEventListener("keydown",e=>{
+  if(e.isComposing)return;
+  if((e.metaKey||e.ctrlKey)&&e.key==="Enter"){e.preventDefault();return save()}
+  if(e.target.tagName==="TEXTAREA"||e.metaKey||e.ctrlKey||e.altKey)return;
+  if(e.key==="1")$("pass").click();if(e.key==="2")$("fix").click();
+});
+fetch("/api/items").then(r=>r.json()).then(d=>{items=d.items;labels=d.labels;const n=items.findIndex(x=>!labels[x.id]);open(n<0?0:n)}).catch(()=>{$("msg").className="bad";$("msg").textContent="대본을 불러오지 못했다. 서버를 확인한다."});
+</script>
+</body>
+</html>

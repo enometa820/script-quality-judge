@@ -1,0 +1,57 @@
+{
+ "model": "claude-sonnet-5-5",
+ "run": 1,
+ "answer": {
+  "answers": [
+   {
+    "id": "C4",
+    "covered": true,
+    "quote": "의자와 책상은 3,000원부터, 침대 매트리스는 8,000원입니다.",
+    "misleads": false,
+    "reason": "품목별로 수수료가 다르다는 것과 금액이 대본에 나온다."
+   },
+   {
+    "id": "C3",
+    "covered": false,
+    "quote": "",
+    "misleads": false,
+    "reason": "대본은 수거 번호가 나온다고만 하고 그 번호를 종이에 적어 물건에 붙여야 한다는 말은 없으며, 이 주제를 다루지 않아 오도하지는 않는다."
+   },
+   {
+    "id": "C2",
+    "covered": true,
+    "quote": "종이 스티커는 6월 30일까지만 쓸 수 있고 남은 건 환불해 줍니다.",
+    "misleads": false,
+    "reason": "사용 기한과 환불이 나오며 환불 장소(주민센터)만 빠졌지만 핵심은 있다."
+   },
+   {
+    "id": "C1",
+    "covered": true,
+    "quote": "앱 사용이 어려운 주민은 주민센터에 전화로 신청할 수 있습니다.",
+    "misleads": false,
+    "reason": "원문의 조건이 그대로 담겨 있다."
+   },
+   {
+    "id": "N4",
+    "covered": false,
+    "quote": "",
+    "misleads": false,
+    "reason": "대본에 번호를 붙여 내놓는 일이나 신청 다음 날 오전 수거한다는 내용이 없다."
+   },
+   {
+    "id": "N2",
+    "covered": true,
+    "quote": "한빛시가 대형 폐기물을 버릴 때 필요한 종이 스티커 방식을 바꿉니다.",
+    "misleads": false,
+    "reason": "한빛시와 주민의 일이라는 점을 알 수 있다."
+   },
+   {
+    "id": "N1",
+    "covered": true,
+    "quote": "3월 1일부터 한빛 수거 앱에서 품목을 고르고 수수료를 내면 수거 번호가 나옵니다.",
+    "misleads": false,
+    "reason": "대형 폐기물 배출이 스티커에서 앱 신청·결제 방식으로 바뀐다는 핵심이 있다."
+   }
+  ]
+ }
+}

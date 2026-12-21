@@ -1,0 +1,48 @@
+{
+ "model": "claude-sonnet-5-5",
+ "run": 0,
+ "answer": {
+  "answers": [
+   {
+    "id": "F1",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "장면 2의 소음이 집중을 방해할 수 있다는 말은 상식 수준이고, 나머지 제품 사실은 모두 원문에 있다."
+   },
+   {
+    "id": "F2",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "장면 1은 시청자에게 던지는 수사적 질문이고 누군가 직접 겪은 일로 말하는 구절은 없다."
+   },
+   {
+    "id": "F3",
+    "violated": true,
+    "scene": 3,
+    "script_quote": "무선 키보드 고요 K2는 일반 제품보다 소음이 절반 수준이라 조용합니다",
+    "source_quote": "제조사는 일반 키보드보다 소음이 절반 수준이라고 설명한다.",
+    "reason": "원문에서 제조사의 설명인 소음 절반 수준을 대본이 출처 없이 사실로 단정했다."
+   },
+   {
+    "id": "F5",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "장면 1의 소음 눈치 질문을 장면 2와 3이 소음 문제와 조용한 제품으로 이어 받아 답한다."
+   },
+   {
+    "id": "F6",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "원문은 제품 소개 글이고 대본도 합쇼체 설명으로 장르에 맞으며 무거운 뉴스나 안내 글이 아니다."
+   }
+  ]
+ }
+}

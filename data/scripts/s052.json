@@ -1,0 +1,114 @@
+{
+ "id": "s052",
+ "kind": "knowledge",
+ "style": "지식",
+ "round": 4,
+ "source_text": "오로라(영어: aurora)는 태양에서 방출(放出)되는 플라즈마 입자(전자 또는 양성자)가 지구 대기권 상층부의 자기장과 마찰하여 빛을 내는 광전(光電) 현상이다. 이들 입자의 유래는 주로 태양에서 방출된 것이 대부분인데, 태양풍을 따라 지구 근처에 왔다가 지구 자기장에 이끌려 대기로 진입하는 것이다. 자극(磁極)에 가까운 북반구와 남반구의 고위도 지방, 즉 극지방에 가까울수록 관측이 쉽기 때문에 극광(極光)이라고도 한다. 즉, 북극에서는 북극광, 남극에서는 남극광으로 불린다. 또 지구 이외에 목성, 토성, 화성 등에도 오로라 현상이 있는 것으로 알려졌다. 관측과 우주기상 오로라는 주로 고위도 지역에서 관측되지만, 태양 활동이 강해져 지자기 폭풍이 발생하면 오로라 타원이 저위도 쪽으로 확장되어 평소보다 남쪽에서도 볼 수 있다. 2024년 5월에는 미국 해양대기청(NOAA)이 최고 등급인 G5 지자기 폭풍을 관측하였으며, 이는 2003년 이후 가장 강한 지자기 폭풍으로 평가되었다. 이 시기에는 북미와 유럽 등 중위도 지역에서도 오로라가 널리 관측되었다. 강한 지자기 폭풍은 오로라를 만들어내는 동시에 전력망과 위성 운용, 항법·통신 시스템에 영향을 줄 수 있어 우주기상 예보의 주요 감시 대상이다. 따라서 오로라 관측 예보는 태양풍과 지구 자기장의 상태를 나타내는 지자기 활동 지수를 함께 고려해 발표된다. 각주 어원 오로라라는 이름은 황금빛을 의미하는 단어 오르 (Aur- / 프랑스어 or-) 에서 유래했는데, 이는 동틀녘 하늘에 태양에서 황금빛이 발할 때를 의미하는 '새벽', 또는 '신명'이라는 뜻의 라틴어이며 로마신화에서 나오는 '여명의 여신(그리스신화의 에오스)'이기도 하다. 오로라는 눈처럼 하얗고 장미 향기가 나는 피부를 가진 금발의 아름다운 여신이며 태양신 헬리오스의 누이동생이다. 중위도에서 볼 수 있는 극광이 새벽빛과 비슷하기 때문에 17세기경부터 극광을 오로라라고 부르게 되었다. 새벽을 의미하는 다운(dawn) 이라는 표현은 영어의 다강(Dagung)에서 유래하였다. 종류 오로라는 극관(極冠), 글로오로라, 오로라대형(帶型), 중위도(中緯度)오로라 등 크게 셋으로 나뉜다.",
+ "source_license": "CC BY-SA 4.0 위키백과",
+ "source_url": "https://ko.wikipedia.org/wiki/오로라",
+ "requested_format": "자동",
+ "start_params": {
+  "auto": {
+   "enabled": true,
+   "checkpoints": [
+    "script",
+    "render"
+   ],
+   "publish_msn": null,
+   "auto_publish": false,
+   "publish_warn": false,
+   "publish_tiktok": null,
+   "publish_youtube": null,
+   "publish_instagram": null
+  },
+  "voice": {
+   "model": "supertonic-3",
+   "speed": 1.1,
+   "steps": null,
+   "voice": "F1",
+   "language": null,
+   "provider": "internal",
+   "voice_id": null,
+   "speed_mode": null,
+   "cut_silence": false,
+   "voice_style": null,
+   "instructions": null,
+   "auto_audio_tags": false,
+   "inter_section_gap_ms": null,
+   "trim_section_silence": false
+  },
+  "watermark": null,
+  "script_llm": null,
+  "target_sec": 35,
+  "title_font": null,
+  "script_mode": "rewrite",
+  "caption_font": null,
+  "script_format": null,
+  "subject_layer": null,
+  "visual_source": "video",
+  "compose_format": "recommend",
+  "hook_intensity": "medium",
+  "verbatim_split": "sentence",
+  "wide_image_fit": "cover",
+  "prompt_override": null,
+  "reading_suggest": false,
+  "template_inputs": null,
+  "captions_enabled": null,
+  "render_preset_id": null,
+  "use_source_media": true,
+  "caption_highlight": null,
+  "reuse_source_media": false,
+  "compose_format_requested": null
+ },
+ "target_sec": 35,
+ "applied_format": "auto",
+ "collected_at": "2026-12-22 04:54:36",
+ "script": {
+  "id": "0478e9b6-2519-42a4-bb15-a358e084800d",
+  "text_source_id": "2b302746-7837-45a7-8471-04c088bdd468",
+  "status": "draft",
+  "full_text": "극지방에서 보기 쉬운 오로라, 남쪽 관측에는 조건이 있어요. 태양 활동이 강해져 지자기 폭풍이 생기면 오로라 타원이 저위도로 확장되죠. 2024년 5월에는 북미와 유럽 등 중위도에서도 널리 관측됐습니다. 강한 지자기 폭풍은 전력망과 위성 운용, 항법과 통신에 영향을 줄 수 있어요.",
+  "sections": [
+   {
+    "role": "hook",
+    "text": "극지방에서 보기 쉬운 오로라, 남쪽 관측에는 조건이 있어요.",
+    "estimated_sec": 5.7,
+    "ungrounded_numbers": [],
+    "ungrounded_facts": []
+   },
+   {
+    "role": "point",
+    "text": "태양 활동이 강해져 지자기 폭풍이 생기면 오로라 타원이 저위도로 확장되죠.",
+    "estimated_sec": 7.4,
+    "ungrounded_numbers": [],
+    "ungrounded_facts": []
+   },
+   {
+    "role": "point",
+    "text": "2024년 5월에는 북미와 유럽 등 중위도에서도 널리 관측됐습니다.",
+    "estimated_sec": 6.5,
+    "ungrounded_numbers": [],
+    "ungrounded_facts": []
+   },
+   {
+    "role": "point",
+    "text": "강한 지자기 폭풍은 전력망과 위성 운용, 항법과 통신에 영향을 줄 수 있어요.",
+    "estimated_sec": 7.1,
+    "ungrounded_numbers": [],
+    "ungrounded_facts": []
+   }
+  ],
+  "estimated_duration_sec": 26.7,
+  "narration_sec": 22.0,
+  "narration_max_sec": 100.0,
+  "provider": "agent",
+  "error": null,
+  "translation": null,
+  "credit_quote": {
+   "credits": 7,
+   "max_credits": 9,
+   "ai_chars": 120
+  },
+  "start_translate": null
+ }
+}

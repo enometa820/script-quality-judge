@@ -1,0 +1,48 @@
+{
+ "model": "claude-sonnet-5-5",
+ "run": 1,
+ "answer": {
+  "answers": [
+   {
+    "id": "F6",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "원문은 정책 뉴스이고 무거운 사건이 아니라서 해요체가 문제 되지 않으며, 대본은 기존 이용 가구는 따로 신청하지 않아도 된다는 점을 말해 이용자가 할 일을 담았다."
+   },
+   {
+    "id": "F5",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "첫 장면의 '생선은 살 수 없었다'는 말을 2장면의 국산 수산물 구매 가능이 바로 받아 답한다."
+   },
+   {
+    "id": "F3",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "평균 25% 인상, 12만 5000원, 자동 지급 모두 원문 내용 그대로이며 추정이나 주장을 사실로 바꾼 곳이 없다."
+   },
+   {
+    "id": "F2",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "대본에 누군가 직접 겪은 일처럼 쓴 대목이 없다."
+   },
+   {
+    "id": "F1",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "고기(육류), 생선(수산물), 금액, 자동 지급은 모두 원문에 있거나 뜻이 같은 표현이다."
+   }
+  ]
+ }
+}

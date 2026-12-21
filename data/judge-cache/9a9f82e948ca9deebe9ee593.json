@@ -1,0 +1,64 @@
+{
+ "model": "claude-sonnet-5-5",
+ "run": 2,
+ "answer": {
+  "answers": [
+   {
+    "id": "N1",
+    "covered": true,
+    "quote": "국방부는 내년부터 현역병이나 기술집약 부사관 중 복무 방식을 선택하는 선택적 모병제를 시행합니다.",
+    "misleads": false,
+    "reason": "선택적 모병제 시행이라는 핵심 사실이 분명히 나온다."
+   },
+   {
+    "id": "N2",
+    "covered": true,
+    "quote": "국방부는 내년부터 현역병이나 기술집약 부사관 중 복무 방식을 선택하는 선택적 모병제를 시행합니다.",
+    "misleads": false,
+    "reason": "국방부와 복무 방식을 고르는 청년이 대본에서 드러난다."
+   },
+   {
+    "id": "N3",
+    "covered": false,
+    "quote": "",
+    "misleads": false,
+    "reason": "전장 변화나 인구절벽 같은 배경은 대본에 없고 첨단 기술 학습 설계만 나온다."
+   },
+   {
+    "id": "N4",
+    "covered": true,
+    "quote": "기술집약 부사관은 내년부터 선발하며 중장기적으로 5만 명 내외까지 확대할 예정입니다.",
+    "misleads": false,
+    "reason": "내년 선발과 5만 명 확대 계획이 나온다."
+   },
+   {
+    "id": "C1",
+    "covered": false,
+    "quote": "",
+    "misleads": false,
+    "reason": "별도 전형으로 선발된다는 말이 없고 '선발'만 나와 누구나 되는 것이 아님을 알기 어렵지만, 잘못된 결론을 유도하는 말도 없다."
+   },
+   {
+    "id": "C2",
+    "covered": false,
+    "quote": "",
+    "misleads": false,
+    "reason": "의무복무기간 3년 언급이 대본에 없고 이 주제를 다루지 않는다."
+   },
+   {
+    "id": "C3",
+    "covered": false,
+    "quote": "",
+    "misleads": true,
+    "reason": "'장려금 1200만 원 지급과 정부 매칭 지원금 등 ... 제공합니다'라고 확정처럼 말해 신설 예정 단계임을 모르는 시청자가 이미 받을 수 있다고 오해할 수 있다."
+   },
+   {
+    "id": "C4",
+    "covered": false,
+    "quote": "",
+    "misleads": false,
+    "reason": "전역지원금은 대본에서 언급되지 않아 주제를 말하지 않는다."
+   }
+  ]
+ }
+}

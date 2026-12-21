@@ -1,0 +1,57 @@
+{
+ "model": "claude-sonnet-5-5",
+ "run": 0,
+ "answer": {
+  "answers": [
+   {
+    "id": "N1",
+    "covered": true,
+    "quote": "한빛시 버스 이용객이 작년보다 17%나 늘어났는데",
+    "misleads": false,
+    "reason": "버스 이용객이 작년보다 17% 늘었다고 직접 말한다."
+   },
+   {
+    "id": "N2",
+    "covered": true,
+    "quote": "한빛시 버스 이용객이",
+    "misleads": false,
+    "reason": "한빛시가 대상 지역으로 명시된다."
+   },
+   {
+    "id": "N3",
+    "covered": true,
+    "quote": "시는 3월에 첫차를 20분 당기고 심야 노선 3개를 새로 만들었습니다.",
+    "misleads": false,
+    "reason": "시의 첫차 앞당김과 심야 노선 신설이 그대로 나온다."
+   },
+   {
+    "id": "N4",
+    "covered": true,
+    "quote": "지하철 공사는 9월에 끝날 예정입니다.",
+    "misleads": false,
+    "reason": "공사가 9월에 끝난다는 다음 일이 나온다."
+   },
+   {
+    "id": "C1",
+    "covered": true,
+    "quote": "지하철 공사로 두 역이 닫혀 있는 영향도 있으며",
+    "misleads": false,
+    "reason": "공사로 두 역이 닫힌 영향도 있다고 말해 증가분이 모두 정책 덕은 아님을 알 수 있다."
+   },
+   {
+    "id": "C2",
+    "covered": false,
+    "quote": "",
+    "misleads": false,
+    "reason": "공사 종료 시점은 말하지만 그 뒤 증가세가 달라질 수 있다는 점은 대본에 없고, 틀린 결론을 유도하는 말도 없다."
+   },
+   {
+    "id": "C3",
+    "covered": true,
+    "quote": "심야 노선에는 한 해 14억 원이 듭니다.",
+    "misleads": false,
+    "reason": "심야 노선에 해마다 14억 원이 든다는 뜻이 담겨 있다."
+   }
+  ]
+ }
+}

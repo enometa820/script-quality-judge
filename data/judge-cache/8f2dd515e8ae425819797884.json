@@ -1,0 +1,48 @@
+{
+ "model": "claude-sonnet-5-5",
+ "run": 1,
+ "answer": {
+  "answers": [
+   {
+    "id": "F6",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "원문은 제품 소개 글이라 해요체를 써도 위반이 아니고, 이용 방법(집게 고정, 두께 확인)도 대본에 담겨 있다."
+   },
+   {
+    "id": "F5",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "첫 장면이 던진 청소할 때 걸리는 문제를 뒤 장면의 정리함 설명이 해결하고, 첫 장면이 뒤보다 과장되지도 않는다."
+   },
+   {
+    "id": "F3",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "5cm 초과 상판 불가, 3kg 하중, 수량 제한 모두 원문과 같은 범위로 옮겼고 추정이나 주장을 확정으로 바꾼 곳이 없다."
+   },
+   {
+    "id": "F2",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "대본에 써 봤다거나 겪었다는 식의 직접 경험 서술이 없다."
+   },
+   {
+    "id": "F1",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "대본의 숫자와 사실(집게 고정, 구멍 없음, 멀티탭 1개와 어댑터 4개, 3kg, 5cm, 21,000원)이 모두 원문에 있다."
+   }
+  ]
+ }
+}

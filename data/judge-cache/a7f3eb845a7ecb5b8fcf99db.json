@@ -1,0 +1,48 @@
+{
+ "model": "claude-sonnet-5-5",
+ "run": 0,
+ "answer": {
+  "answers": [
+   {
+    "id": "F1",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "대본의 내용은 모두 원문에 있는 사실이며, '아주 기묘한' 같은 표현은 구체적 사실을 새로 더한 것이 아니다."
+   },
+   {
+    "id": "F2",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "누군가 직접 겪은 경험으로 바꾼 문장이 없다."
+   },
+   {
+    "id": "F3",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "파멸적 영향과 관찰자에게 보이는 모습은 원문과 같은 취지이고, 추정을 확정으로 바꿨다고 할 만큼 뚜렷한 근거가 없다."
+   },
+   {
+    "id": "F5",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "첫 장면이 던진 기묘한 현상은 장면 2와 3에서 지평선 너머의 영향과 관찰자에게 보이는 모습으로 답해진다."
+   },
+   {
+    "id": "F6",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "원문은 지식 설명문이고, 대본도 설명 어조를 유지했으며 무거운 뉴스나 안내 글이 아니다."
+   }
+  ]
+ }
+}

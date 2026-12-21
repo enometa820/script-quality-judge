@@ -1,0 +1,48 @@
+{
+ "model": "claude-sonnet-5-5",
+ "run": 0,
+ "answer": {
+  "answers": [
+   {
+    "id": "F1",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "대본의 날짜, 17곳, 명동·광안리, 맨홀, 구급차 근접 배치는 모두 원문에 있는 내용이다."
+   },
+   {
+    "id": "F2",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "누군가 직접 겪은 경험으로 바꾼 표현이 없다."
+   },
+   {
+    "id": "F3",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "계획을 계획으로 전달했고 주체도 바뀌지 않았으며, 명동·광안리를 17곳 중 예로 든 것도 원문과 맞는다."
+   },
+   {
+    "id": "F5",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "첫 장면은 질문이나 과장된 주장이 아니라 원문에 있는 점검 항목 하나를 짚은 것이고, 뒤 장면들이 대책 내용을 이어서 설명한다."
+   },
+   {
+    "id": "F6",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "원문은 사고 자체가 아니라 사전 안전대책을 알리는 일반 뉴스이고 대본에 농담이나 감탄이 없어서 해요체를 써도 위반이 아니다."
+   }
+  ]
+ }
+}

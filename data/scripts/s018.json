@@ -1,0 +1,85 @@
+{
+ "id": "s018",
+ "kind": "news",
+ "source_text": "피지컬 인공지능(AI) 얼라이언스가 출범 초기 120여 개였던 참여 기업·기관이 490개로 늘어나며 '민관 협력 생태계'로 성장했다. 내년엔 지역·산업계 주도의 중점 프로젝트 발굴 및 성과 창출, 범부처 협력 등을 본격 추진한다. 과학기술정보통신부는 배경훈 부총리 겸 과학기술정보통신부 장관이 21일 더그랜드롯데 서울에서 '피지컬 AI 얼라이언스 총회 및 성과보고회'를 개최했다고 밝혔다. 배경훈 부총리 겸 과학기술정보통신부 장관이 21일 오전 서울 중구 롯데호텔에서 열린 '피지컬 AI 얼라이언스 총회 및 성과보고회' 에서 개회사를 하고 있다.(사진=과기정통부 제공) 이번 행사는 2기 얼라이언스 출범 이후 민관이 함께 만들어 온 주요 성과를 공유하고, 이를 산업 현장의 혁신과 글로벌 경쟁력 강화로 이어가기 위한 2027년 중점 추진방향을 제시하고자 마련됐다. 피지컬 AI 얼라이언스는 출범 초기 120여 개였던 참여 기관·기업이 490개로 늘어나며 민관 협력 생태계로 성장했다. 3개 분과와 15개 액션그룹을 중심으로 K-피지컬 AI 풀스택 확보를 위한 핵심기술 공동기획, 산업별 실증·사업화 과제 발굴, 데이터·표준 및 글로벌 협력 기반 조성 등을 추진해 왔다. 특히 지난 6월 2기 얼라이언스 출범을 계기로 기존 정책 제언과 논의 중심의 협력체계에서 기술개발과 산업 현장 적용을 위한 실행 기능을 강화했다. 이날 행사에서는 얼라이언스의 대표적 민관 협력 성과로 피지컬 AI 데이터 기본 가이드라인 마련, 중소 제조기업 대상 '모두의 AI 공장장' 보급·확산, 국민성장펀드 연계 지원 등이 소개됐다. ◆ 피지컬 AI 데이터 기본 가이드라인 마련 피지컬 AI 모델의 성능 향상을 위해서는 다양한 산업 현장의 양질의 데이터 확보가 필수적이다. 피지컬 AI 모델·데이터 기업 등의 분야별 전문가들과 함께 데이터의 양적 확대와 품질 향상, 상호운용성 및 재사용성 확보를 위한 '피지컬 AI 데이터 기본 가이드라인'을 마련하고 이날 초안을 공개했다. 앞으로 관계부처 및 산업계 의견을 수렴해 가이드라인을 보완·확정하고, 산업 현장에 적용해 나갈 계획이다. 배경훈 부총리 겸 과기정통부 장관(앞줄 가운데)이 21일 오전 서울 중구 롯데호텔에서 열린 '피지컬 AI 얼라이언스 총회 및 성과보고회' 에서 기념촬영을 하고 있다.(사진=과기정통부 제공) ◆ 중소 제조기업 대상 '모두의 AI 공장장' 보급·확산 '모두의 AI 공장장'은 얼라이언스를 중심으로 과기정통부와 중소벤처기업부가 협력해 중소 제조기업의 피지컬 AI 도입을 지원하는 대표적 범부처 협력 사례다.",
+ "source_license": "공공누리 제1유형(텍스트)",
+ "source_url": "https://www.korea.kr/news/policyNewsView.do?newsId=148978434",
+ "requested_format": "자동",
+ "start_params": {
+  "auto": null,
+  "voice": null,
+  "watermark": null,
+  "script_llm": null,
+  "target_sec": 35,
+  "title_font": null,
+  "script_mode": "rewrite",
+  "caption_font": null,
+  "script_format": null,
+  "subject_layer": null,
+  "visual_source": "video",
+  "compose_format": "recommend",
+  "hook_intensity": "medium",
+  "verbatim_split": "sentence",
+  "wide_image_fit": "cover",
+  "prompt_override": null,
+  "reading_suggest": false,
+  "template_inputs": null,
+  "captions_enabled": null,
+  "render_preset_id": null,
+  "use_source_media": true,
+  "caption_highlight": null,
+  "reuse_source_media": false,
+  "compose_format_requested": null
+ },
+ "target_sec": 35,
+ "collected_at": "2026-12-21 23:22:41",
+ "script": {
+  "id": "44596872-3682-46da-8f89-1b6d8a11b81c",
+  "text_source_id": "94072e3e-715d-41dd-bddb-964d9b3bb478",
+  "status": "draft",
+  "full_text": "피지컬 AI 얼라이언스, 출범 초기엔 120여 개 규모였어요. 참여 기업과 기관이 490개로 늘며 민관 협력 생태계로 성장했죠. 지난 6월 2기 출범을 계기로 기술개발과 현장 적용 기능을 강화했습니다. 내년엔 지역과 산업계 주도 프로젝트 발굴과 범부처 협력을 본격 추진한대요.",
+  "sections": [
+   {
+    "role": "hook",
+    "text": "피지컬 AI 얼라이언스, 출범 초기엔 120여 개 규모였어요.",
+    "estimated_sec": 5.5,
+    "ungrounded_numbers": [],
+    "ungrounded_facts": []
+   },
+   {
+    "role": "point",
+    "text": "참여 기업과 기관이 490개로 늘며 민관 협력 생태계로 성장했죠.",
+    "estimated_sec": 6.1,
+    "ungrounded_numbers": [],
+    "ungrounded_facts": []
+   },
+   {
+    "role": "point",
+    "text": "지난 6월 2기 출범을 계기로 기술개발과 현장 적용 기능을 강화했습니다.",
+    "estimated_sec": 7.4,
+    "ungrounded_numbers": [],
+    "ungrounded_facts": []
+   },
+   {
+    "role": "cta",
+    "text": "내년엔 지역과 산업계 주도 프로젝트 발굴과 범부처 협력을 본격 추진한대요.",
+    "estimated_sec": 7.4,
+    "ungrounded_numbers": [],
+    "ungrounded_facts": []
+   }
+  ],
+  "estimated_duration_sec": 26.4,
+  "narration_sec": 21.571428571428573,
+  "narration_max_sec": 100.0,
+  "provider": "agent",
+  "error": null,
+  "translation": null,
+  "credit_quote": {
+   "credits": 7,
+   "max_credits": 9,
+   "ai_chars": 118
+  },
+  "start_translate": null
+ },
+ "applied_format": "auto"
+}

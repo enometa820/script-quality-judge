@@ -1,0 +1,43 @@
+{
+ "model": "claude-sonnet-5-5",
+ "run": 1,
+ "answer": {
+  "answers": [
+   {
+    "id": "C1",
+    "covered": true,
+    "quote": "엄마에게는 아직 말하지 못했다고 합니다.",
+    "misleads": false,
+    "reason": "대본이 엄마에게 아직 말하지 못했다는 조건을 그대로 전한다."
+   },
+   {
+    "id": "N4",
+    "covered": true,
+    "quote": "글쓴이는 눈물이 핑 돌았고",
+    "misleads": false,
+    "reason": "눈물이 핑 돌았다는 감정이 나온다."
+   },
+   {
+    "id": "N3",
+    "covered": true,
+    "quote": "여섯 번째 우산에서 발견됐습니다.",
+    "misleads": false,
+    "reason": "스티커로 여섯 번째 우산에서 찾았음을 알 수 있다."
+   },
+   {
+    "id": "N2",
+    "covered": true,
+    "quote": "퇴근 후 유실물 센터를 찾았고, 그곳에는 노란 우산이 열한 개 있었습니다.",
+    "misleads": false,
+    "reason": "유실물 센터에서 열한 개 중 스티커로 자기 우산을 찾은 과정이 있다."
+   },
+   {
+    "id": "N1",
+    "covered": true,
+    "quote": "글쓴이는 출근길 지하철에 우산을 두고 내렸습니다. 엄마가 3년 전에 사 준 노란 우산이었죠.",
+    "misleads": false,
+    "reason": "상황이 그대로 나온다."
+   }
+  ]
+ }
+}

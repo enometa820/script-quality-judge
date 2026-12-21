@@ -1,0 +1,57 @@
+{
+ "model": "claude-sonnet-5-5",
+ "run": 0,
+ "answer": {
+  "answers": [
+   {
+    "id": "N1",
+    "covered": true,
+    "quote": "맞벌이에 퇴근도 비슷한데, 원래 자기 일이라는 뜻 같았죠.",
+    "misleads": false,
+    "reason": "남편이 설거지를 도와준다고 하는 맞벌이 부부 상황이 [1]과 [2]에 나온다."
+   },
+   {
+    "id": "N2",
+    "covered": true,
+    "quote": "하지만 남편은 글쓴이에게 말꼬리를 잡는다고 반응했습니다.",
+    "misleads": false,
+    "reason": "불편함을 말하자 남편이 말꼬리를 잡는다고 반응했다는 것이 들어 있다."
+   },
+   {
+    "id": "N3",
+    "covered": true,
+    "quote": "요일을 나눠 맡기로 했지만, 아직 2주째라 잘될지는 모른대요.",
+    "misleads": false,
+    "reason": "요일 분담으로 정했고 결과는 아직 모른다는 결말이 있다."
+   },
+   {
+    "id": "N4",
+    "covered": true,
+    "quote": "남편은 설거지를 도와준다는데, 글쓴이는 그 말이 불편했어요.",
+    "misleads": false,
+    "reason": "그 말이 불편했고 원래 자기 일이라는 뜻 같았다는 느낌이 전달된다."
+   },
+   {
+    "id": "C1",
+    "covered": true,
+    "quote": "친구 둘은 동의했지만 하나는 실제로 하는지가 중요하다고 했죠.",
+    "misleads": false,
+    "reason": "친구 의견이 둘과 하나로 갈린 점이 전달된다."
+   },
+   {
+    "id": "C2",
+    "covered": true,
+    "quote": "요일을 나눠 맡기로 했지만, 아직 2주째라 잘될지는 모른대요.",
+    "misleads": false,
+    "reason": "2주째라 결과가 불확실하다는 점이 그대로 나온다."
+   },
+   {
+    "id": "C3",
+    "covered": true,
+    "quote": "하지만 남편은 글쓴이에게 말꼬리를 잡는다고 반응했습니다.",
+    "misleads": false,
+    "reason": "남편이 그렇게 반응했다고 글쓴이 전달 형태로 말해 남편 입장이 글쓴이 쪽 이야기임을 알 수 있다."
+   }
+  ]
+ }
+}

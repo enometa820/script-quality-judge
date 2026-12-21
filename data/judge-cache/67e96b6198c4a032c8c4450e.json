@@ -1,0 +1,48 @@
+{
+ "model": "claude-sonnet-5-5",
+ "run": 0,
+ "answer": {
+  "answers": [
+   {
+    "id": "F1",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "대본의 모든 사실(집게 고정, 구멍 없음, 멀티탭 1개·어댑터 4개, 3kg, 5cm, 21,000원)이 원문에 있다."
+   },
+   {
+    "id": "F2",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "대본에 누군가 직접 겪은 경험을 새로 만들어 넣은 구절이 없다."
+   },
+   {
+    "id": "F3",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "'최대 하중 3kg'을 '3kg까지 버텨요'로 옮긴 것은 뜻이 같고, 추정이나 주장을 확정으로 바꾼 곳이 없다."
+   },
+   {
+    "id": "F5",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "첫 장면의 문제(전선이 걸림)에 대해 뒤 장면이 정리함의 고정 방식과 수납 용량으로 답하고 있고, 첫 장면이 과장되지도 않는다."
+   },
+   {
+    "id": "F6",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "원문은 제품 소개 글이라 해요체가 위반이 아니고, 뉴스나 경험담이나 신청 안내 글에도 해당하지 않는다."
+   }
+  ]
+ }
+}

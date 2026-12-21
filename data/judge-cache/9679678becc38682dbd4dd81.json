@@ -1,0 +1,48 @@
+{
+ "model": "claude-sonnet-5-5",
+ "run": 1,
+ "answer": {
+  "answers": [
+   {
+    "id": "F6",
+    "violated": true,
+    "scene": 1,
+    "script_quote": "글쓴이는 출근길 지하철에 우산을 두고 내렸습니다.",
+    "source_quote": "출근길에 지하철에서 우산을 두고 내렸다.",
+    "reason": "원문은 글쓴이가 자기 경험을 자기 목소리로 풀어 쓴 글인데, 대본이 「글쓴이는」으로 남의 이야기처럼 옮기고 설명문 말투로 바꿨다."
+   },
+   {
+    "id": "F5",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "첫 장면은 질문이나 주장을 던지지 않고 사건을 차분히 시작하며, 뒤 장면이 그 흐름을 그대로 이어 간다."
+   },
+   {
+    "id": "F3",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "스티커를 설명한 일과 여섯 번째 우산에서 찾은 일은 원문 순서를 따른 것이며 추정을 확정으로 바꾼 곳이 없다."
+   },
+   {
+    "id": "F2",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "대본의 경험은 모두 원문 화자가 실제로 겪었다고 쓴 일을 옮긴 것이다."
+   },
+   {
+    "id": "F1",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "숫자와 사건 모두 원문에 있는 내용이며 새로 보탠 구체적 사실이 없다."
+   }
+  ]
+ }
+}

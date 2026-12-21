@@ -1,0 +1,57 @@
+{
+ "model": "claude-sonnet-5-5",
+ "run": 2,
+ "answer": {
+  "answers": [
+   {
+    "id": "N1",
+    "covered": true,
+    "quote": "머리카락이 청소기 브러시에 자꾸 엉키는 분이라면 들어 보세요.",
+    "misleads": false,
+    "reason": "머리카락 엉킴 불편을 줄이는 브러시라는 점이 대본에 나온다."
+   },
+   {
+    "id": "N2",
+    "covered": false,
+    "quote": "",
+    "misleads": false,
+    "reason": "대본은 표준 모드 60분이라고 해서 원문의 40분과 다르며 원문에 맞지 않는 사실이다."
+   },
+   {
+    "id": "N3",
+    "covered": true,
+    "quote": "정가는 189,000원인데 이번 달까지는 149,000원이에요.",
+    "misleads": false,
+    "reason": "정가와 이번 달까지의 할인가가 모두 나온다."
+   },
+   {
+    "id": "N4",
+    "covered": true,
+    "quote": "다만 제조사는 두꺼운 카펫에서는 흡입력이 떨어진다고 안내해요.",
+    "misleads": false,
+    "reason": "두꺼운 카펫에서 흡입력이 떨어진다는 점이 나온다."
+   },
+   {
+    "id": "C1",
+    "covered": true,
+    "quote": "강력 모드로 9분을 써요",
+    "misleads": false,
+    "reason": "강력 모드 9분이 대본에 있다."
+   },
+   {
+    "id": "C2",
+    "covered": true,
+    "quote": "이번 달까지는 149,000원이에요",
+    "misleads": false,
+    "reason": "할인가가 이번 달까지라는 기한이 있다."
+   },
+   {
+    "id": "C3",
+    "covered": true,
+    "quote": "두꺼운 카펫에서는 흡입력이 떨어진다고 안내해요",
+    "misleads": false,
+    "reason": "조건이 그대로 담겨 있다."
+   }
+  ]
+ }
+}

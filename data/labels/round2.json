@@ -1,0 +1,103 @@
+{
+ "s030": {
+  "verdict": "fix",
+  "reasons": [
+   "F6"
+  ],
+  "scenes": [],
+  "note": "했어요 합니다 가 혼용되어 말투가 왔다 갔다 하는느낌",
+  "unsure": false,
+  "seconds": 48,
+  "labeled_at": "2026-12-22T03:24:27+09:00"
+ },
+ "s032": {
+  "verdict": "fix",
+  "reasons": [
+   "F4"
+  ],
+  "scenes": [],
+  "note": "과학 관련 대본인데 흥미로운 내용들이 너무 제거된 느낌",
+  "unsure": false,
+  "seconds": 2,
+  "labeled_at": "2026-12-22T03:24:32+09:00"
+ },
+ "s027": {
+  "verdict": "fix",
+  "reasons": [
+   "F8",
+   "F4"
+  ],
+  "scenes": [],
+  "note": "안내 가 부족함",
+  "unsure": false,
+  "seconds": 2,
+  "labeled_at": "2026-12-22T03:24:34+09:00"
+ },
+ "s028": {
+  "verdict": "fix",
+  "reasons": [
+   "F6"
+  ],
+  "scenes": [],
+  "note": "말투가 무거운 내용과 맞지 않음",
+  "unsure": false,
+  "seconds": 1,
+  "labeled_at": "2026-12-22T03:24:36+09:00"
+ },
+ "s031": {
+  "verdict": "fix",
+  "reasons": [
+   "F6"
+  ],
+  "scenes": [],
+  "note": "글쓴이가 계속나옴",
+  "unsure": false,
+  "seconds": 2,
+  "labeled_at": "2026-12-22T03:24:37+09:00"
+ },
+ "s025": {
+  "verdict": "pass",
+  "reasons": [],
+  "scenes": [],
+  "note": "",
+  "unsure": false,
+  "seconds": 5,
+  "labeled_at": "2026-12-22T03:24:42+09:00"
+ },
+ "s029": {
+  "verdict": "pass",
+  "reasons": [],
+  "scenes": [],
+  "note": "",
+  "unsure": false,
+  "seconds": 24,
+  "labeled_at": "2026-12-22T03:25:07+09:00"
+ },
+ "s026": {
+  "verdict": "pass",
+  "reasons": [],
+  "scenes": [],
+  "note": "",
+  "unsure": false,
+  "seconds": 24,
+  "labeled_at": "2026-12-22T03:25:31+09:00"
+ },
+ "s034": {
+  "verdict": "pass",
+  "reasons": [],
+  "scenes": [],
+  "note": "",
+  "unsure": false,
+  "seconds": 14,
+  "labeled_at": "2026-12-22T03:25:45+09:00"
+ },
+ "s033": {
+  "verdict": "pass",
+  "reasons": [],
+  "scenes": [],
+  "note": "",
+  "unsure": false,
+  "seconds": 14,
+  "labeled_at": "2026-12-22T03:25:59+09:00"
+ }
+}

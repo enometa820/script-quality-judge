@@ -1,0 +1,126 @@
+{
+ "issues": [
+  {
+   "script": "s048",
+   "n": 1,
+   "id": "F8",
+   "quote_ok": true,
+   "fact_ok": false,
+   "blocks": "no",
+   "why": "대본에 「새솔시」가 있고 기준은 넓게 말한 주체도 「누구」로 보므로 칸은 비지 않았다. 다만 거주 1년·만 19세 이상·1인 1대 조건은 실제로 빠졌다."
+  },
+  {
+   "script": "s048",
+   "n": 2,
+   "id": "F8",
+   "quote_ok": true,
+   "fact_ok": true,
+   "blocks": "no",
+   "why": "자동차 이용을 줄이려는 목적은 대본에 없지만, 뉴스는 「왜」와 「영향이나 다음 일」이 둘 다 비어야 막고 대본에 구매 기한·환수 같은 다음 일이 있다."
+  },
+  {
+   "script": "s048",
+   "n": 3,
+   "id": "F8",
+   "quote_ok": true,
+   "fact_ok": false,
+   "blocks": "borderline",
+   "why": "두 달 안 구매·영수증 제출·2년 안 판매 시 환수가 있어 「다음 일」 칸은 비지 않았다. 다만 신청 기간·방법·추첨은 실제로 빠져 F6 의 「신청 안내 글에서 방법을 뺌」으로는 걸릴 수 있다."
+  },
+  {
+   "script": "s049",
+   "n": 1,
+   "id": "F4",
+   "quote_ok": true,
+   "fact_ok": true,
+   "blocks": "borderline",
+   "why": "원문의 「원인일 가능성을 조사」가 「원인으로 보고 조사 중」으로 세졌지만 「조사 중」이 남아 완전한 단정은 아니다. 누락(F4)보다 F3 에 맞는 지적이다."
+  },
+  {
+   "script": "s049",
+   "n": 2,
+   "id": "F6",
+   "quote_ok": true,
+   "fact_ok": true,
+   "blocks": "borderline",
+   "why": "사망 화재 뉴스의 1·5번 장면이 해요체인 것은 맞지만, 기준이 든 예는 농담조나 「~대요·~죠」이고 이 대본은 그 말투가 아니다."
+  },
+  {
+   "script": "s050",
+   "n": 1,
+   "id": "F6",
+   "quote_ok": true,
+   "fact_ok": true,
+   "blocks": "yes",
+   "why": "1인칭 경험담을 「글쓴이는 …했대요」로 옮겨 F6 의 걸리는 예와 같다."
+  },
+  {
+   "script": "s051",
+   "n": 1,
+   "id": "F6",
+   "quote_ok": true,
+   "fact_ok": true,
+   "blocks": "yes",
+   "why": "1인칭 경험담을 「글쓴이는」「글쓴이의」로 옮겨 F6 의 걸리는 예와 같다."
+  },
+  {
+   "script": "s052",
+   "n": 1,
+   "id": "F8",
+   "quote_ok": true,
+   "fact_ok": true,
+   "blocks": "yes",
+   "why": "대본 어디에도 오로라가 무엇인지 설명이 없어 지식 글의 필수 칸이 비었다."
+  },
+  {
+   "script": "s052",
+   "n": 2,
+   "id": "F8",
+   "quote_ok": true,
+   "fact_ok": true,
+   "blocks": "borderline",
+   "why": "입자가 대기로 들어와 빛을 내는 원리는 없지만, 저위도에서 보이는 이유(지자기 폭풍으로 타원 확장)는 설명해 「왜」 칸을 일부 채운다."
+  },
+  {
+   "script": "s053",
+   "n": 1,
+   "id": "F8",
+   "quote_ok": true,
+   "fact_ok": false,
+   "blocks": "no",
+   "why": "2번 장면이 병원균을 죽이거나 무력화해 감염과 질병에 대항한다고 말하고 4번 장면이 오작동하면 질병이라고 말해, 중요성의 답이 있다."
+  },
+  {
+   "script": "s054",
+   "n": 1,
+   "id": "F3",
+   "quote_ok": true,
+   "fact_ok": true,
+   "blocks": "yes",
+   "why": "제조사의 설명을 출처 없이 사실로 말해 F3 의 「의견을 사실로, 말한 사람을 바꿈」에 걸린다."
+  },
+  {
+   "script": "s054",
+   "n": 2,
+   "id": "F4",
+   "quote_ok": true,
+   "fact_ok": true,
+   "blocks": "borderline",
+   "why": "출처가 빠진 것은 맞지만 1번 지적과 같은 문제의 중복이고, 누락(F4)이 아니라 F3 에 맞는다."
+  }
+ ],
+ "passed": [
+  {
+   "script": "s045",
+   "missed": []
+  },
+  {
+   "script": "s046",
+   "missed": []
+  },
+  {
+   "script": "s047",
+   "missed": []
+  }
+ ]
+}

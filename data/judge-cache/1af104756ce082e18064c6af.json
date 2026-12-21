@@ -1,0 +1,48 @@
+{
+ "model": "claude-sonnet-5-5",
+ "run": 1,
+ "answer": {
+  "answers": [
+   {
+    "id": "F6",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "대본이 지원 금액, 사고 나서 영수증을 올리는 일, 2년 안에 팔지 않는 일처럼 해야 할 일을 말하므로 제도 설명만 한 것이 아니다."
+   },
+   {
+    "id": "F5",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "첫 장면의 '산 뒤에도 지킬 조건'을 3, 4장면의 환불 조건과 영수증 제출 조건이 뒷받침하고, 첫 장면이 과장되지도 않았다."
+   },
+   {
+    "id": "F3",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "금액 한도, 두 달 안의 구매, 2년 안의 판매 시 환불 모두 원문과 같고 추정이나 주장을 확정으로 바꾼 곳이 없다."
+   },
+   {
+    "id": "F2",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "누군가 직접 겪은 일로 바꾼 표현이 없다."
+   },
+   {
+    "id": "F1",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "대본의 숫자와 조건은 모두 원문에 있고 새로 보탠 사실이 없다."
+   }
+  ]
+ }
+}

@@ -1,0 +1,48 @@
+{
+ "model": "claude-sonnet-5-5",
+ "run": 1,
+ "answer": {
+  "answers": [
+   {
+    "id": "F6",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "원문은 제품 소개 글이라 해요체를 써도 위반이 아니고, 경험담·재난 뉴스·안내 글에도 해당하지 않는다."
+   },
+   {
+    "id": "F5",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "첫 장면의 비교 집단 없음 주장은 뒤 장면의 조사 내용과 회사 설명으로 이어지고 뒷받침되며, 뒤 내용보다 과장되지도 않는다."
+   },
+   {
+    "id": "F3",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "11분 감소는 '회사는 ... 줄었다고 해요'로 회사 주장임을 밝혔고, 원문의 한계와 회사 설명도 그대로 옮겼다."
+   },
+   {
+    "id": "F2",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "누군가 직접 써 보거나 듣거나 받았다는 경험 표현이 대본에 없다."
+   },
+   {
+    "id": "F1",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "312명, 4주, 11분, 기록 기능, 회사 설명 모두 원문에 있고 새로 더한 사실이 없다."
+   }
+  ]
+ }
+}

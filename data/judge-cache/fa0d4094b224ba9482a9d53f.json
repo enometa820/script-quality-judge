@@ -1,0 +1,48 @@
+{
+ "model": "claude-sonnet-5-5",
+ "run": 1,
+ "answer": {
+  "answers": [
+   {
+    "id": "F6",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "원문은 재난·범죄 뉴스가 아닌 공지성 뉴스이고, 대본도 중단 기간과 국외여행 허가를 미리 받아야 한다는 행동을 말하므로 위반이 아니다."
+   },
+   {
+    "id": "F5",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "첫 장면의 서비스 공백 예고를 뒤 장면들이 중단 기간, 이유, 제한 내용으로 뒷받침한다."
+   },
+   {
+    "id": "F3",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "확실한 근거가 될 만한 추정의 확정이나 주장의 사실화는 없고, 중단 일정과 제한 내용은 원문과 일치한다."
+   },
+   {
+    "id": "F2",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "누군가 직접 겪은 경험으로 바꾼 표현이 없다."
+   },
+   {
+    "id": "F1",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "대본의 날짜, 10년 만의 개편, 정부24 병적증명서 제한 등은 모두 원문에 있고 새로 만든 사실이 없다."
+   }
+  ]
+ }
+}

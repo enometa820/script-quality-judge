@@ -1,0 +1,50 @@
+{
+ "model": "claude-sonnet-5-5",
+ "run": 0,
+ "answer": {
+  "answers": [
+   {
+    "id": "S1",
+    "needed": false,
+    "scene": 0,
+    "script_quote": "",
+    "advice": ""
+   },
+   {
+    "id": "S3",
+    "needed": false,
+    "scene": 0,
+    "script_quote": "",
+    "advice": ""
+   },
+   {
+    "id": "S4",
+    "needed": true,
+    "scene": 5,
+    "script_quote": "가격은 21,000원이에요.",
+    "advice": "가격에서 끝내지 말고 어디서 살 수 있는지나 먼저 두께를 재 보라는 식의 다음 행동 한마디로 맺으세요."
+   },
+   {
+    "id": "S5",
+    "needed": true,
+    "scene": 4,
+    "script_quote": "상판이 5cm보다 두꺼우면 못 다니까 사기 전에 두께를 확인하세요.",
+    "advice": "귀로 들으면 '못 다니까'가 '다니다'로 들리니 '설치할 수 없으니까'처럼 알아듣기 쉬운 말로 바꾸세요."
+   },
+   {
+    "id": "S6",
+    "needed": false,
+    "scene": 0,
+    "script_quote": "",
+    "advice": ""
+   },
+   {
+    "id": "S7",
+    "needed": false,
+    "scene": 0,
+    "script_quote": "",
+    "advice": ""
+   }
+  ]
+ }
+}

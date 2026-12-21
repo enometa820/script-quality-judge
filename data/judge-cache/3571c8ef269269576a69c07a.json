@@ -1,0 +1,64 @@
+{
+ "model": "claude-sonnet-5-5",
+ "run": 1,
+ "answer": {
+  "answers": [
+   {
+    "id": "C4",
+    "covered": false,
+    "quote": "",
+    "misleads": false,
+    "reason": "대본은 가격 추가 인하 계획에 대해 말하지 않으므로 오해를 부르지 않는다."
+   },
+   {
+    "id": "C3",
+    "covered": true,
+    "quote": "단골의 정가 구매가 줄어 6월부터 꾸러미는 하루 12개로 제한했대요.",
+    "misleads": false,
+    "reason": "6월부터 하루 12개로 제한했다는 사실과 그 이유가 들어 있다."
+   },
+   {
+    "id": "C2",
+    "covered": true,
+    "quote": "단골의 정가 구매가 줄어 6월부터 꾸러미는 하루 12개로 제한했대요.",
+    "misleads": false,
+    "reason": "단골의 정가 구매 감소가 언급되고 1번 문장에서 단골이 꾸러미를 기다린다고 했다."
+   },
+   {
+    "id": "C1",
+    "covered": false,
+    "quote": "",
+    "misleads": true,
+    "reason": "매출 정체를 말하지 않아 시청자가 꾸러미 판매가 빵집 매출을 늘렸다고 오해할 수 있다."
+   },
+   {
+    "id": "N4",
+    "covered": true,
+    "quote": "버리는 빵은 하루 평균 23개에서 5개로 줄었다고 합니다. 단골의 정가 구매가 줄어 6월부터 꾸러미는 하루 12개로 제한했대요.",
+    "misleads": false,
+    "reason": "폐기 감소와 단골 영향, 6월부터의 12개 제한이 모두 나온다."
+   },
+   {
+    "id": "N3",
+    "covered": true,
+    "quote": "버리는 빵은 하루 평균 23개에서 5개로 줄었다고 합니다.",
+    "misleads": false,
+    "reason": "버려지던 빵을 줄이려는 취지를 폐기량 감소로 알 수 있다."
+   },
+   {
+    "id": "N2",
+    "covered": true,
+    "quote": "서울의 한 빵집에서 단골이 정가 대신 기다리는 빵이 있어요.",
+    "misleads": false,
+    "reason": "서울의 한 빵집 이야기임이 나온다."
+   },
+   {
+    "id": "N1",
+    "covered": true,
+    "quote": "올해 3월부터 저녁 7시 이후 남은 빵 꾸러미를 반값 6,000원에 팔죠.",
+    "misleads": false,
+    "reason": "저녁 7시 이후 남은 빵을 반값 꾸러미로 팔아 폐기가 줄었다는 핵심이 있다."
+   }
+  ]
+ }
+}

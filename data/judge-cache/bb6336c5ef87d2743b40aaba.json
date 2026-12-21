@@ -1,0 +1,56 @@
+{
+ "model": "claude-sonnet-5-5",
+ "run": 0,
+ "answer": {
+  "answers": [
+   {
+    "id": "F1",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "대본의 금액과 설정값, 인버터형 언급은 모두 원문에 있고 새 사실을 더하지 않았다."
+   },
+   {
+    "id": "F2",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "원문 화자가 한 일을 그대로 옮겼을 뿐 겪지 않은 경험을 만들어 넣지 않았다."
+   },
+   {
+    "id": "F3",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "원문의 단서(인버터형이라 정속형이면 다를 수 있음)를 그대로 유지했고 추정을 확정으로 바꾸지 않았다."
+   },
+   {
+    "id": "F5",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "첫 장면의 질문에 대해 3장면에서 월 9,000원으로 가장 큰 에어컨 효과가 나와 뒷받침된다."
+   },
+   {
+    "id": "F6",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "본인 경험을 '줄였습니다'로 이어 말해 경험담의 틀을 유지했고, 글쓴이를 남으로 옮길 만큼 바꾸지는 않았다."
+   },
+   {
+    "id": "F7",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "첫 장면이 묻는 방법들이 2~3장면에서 실제로 제시된다."
+   }
+  ]
+ }
+}

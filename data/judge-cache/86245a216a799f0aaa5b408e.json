@@ -1,0 +1,48 @@
+{
+ "model": "claude-sonnet-5-5",
+ "run": 0,
+ "answer": {
+  "answers": [
+   {
+    "id": "F1",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "대본의 사실은 모두 원문에 있고 '아주 기묘한'은 수식일 뿐 새 사실이 아니다."
+   },
+   {
+    "id": "F2",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "reason": "누군가 직접 겪은 경험을 새로 만들어 말한 장면이 없다.",
+    "source_quote": ""
+   },
+   {
+    "id": "F3",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "'성장하기도 합니다'와 '파멸적인 영향을 받습니다'는 원문의 '성장할 수 있다'와 '파멸적 영향이 가해지겠지만'과 뜻이 같아 추정을 확정으로 바꾼 확실한 근거가 없다."
+   },
+   {
+    "id": "F5",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "첫 장면이 말한 기묘한 현상을 3장면이 '경계에 영원히 닿지 않는 것처럼 보입니다'로 답한다."
+   },
+   {
+    "id": "F6",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "원문은 지식 설명문이고 경험담, 재난 뉴스, 이용 안내 글이 아니어서 해당하지 않는다."
+   }
+  ]
+ }
+}

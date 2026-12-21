@@ -1,0 +1,43 @@
+{
+ "model": "claude-sonnet-5-5",
+ "run": 0,
+ "answer": {
+  "answers": [
+   {
+    "id": "N1",
+    "covered": true,
+    "quote": "택배 상자를 열었더니 주문한 이어폰 대신 아기 양말 열 켤레가 들어 있었어요.",
+    "misleads": false,
+    "reason": "이어폰 대신 아기 양말 열 켤레가 온 상황이 그대로 나온다."
+   },
+   {
+    "id": "N2",
+    "covered": true,
+    "quote": "관리실에 맡길까 고민하다 직접 들고 찾아갔는데, 문을 연 분도 마침 글쓴이의 이어폰을 들고 나오던 참이었답니다.",
+    "misleads": false,
+    "reason": "직접 찾아갔더니 상대도 내 이어폰을 들고 나오던 참이었다는 핵심 사건이 있다."
+   },
+   {
+    "id": "N3",
+    "covered": true,
+    "quote": "며칠 뒤 문 앞에는 양말을 잘 받았다는 쪽지와 귤 한 봉지가 걸려 있었어요.",
+    "misleads": false,
+    "reason": "며칠 뒤 문 앞에 쪽지와 귤이 걸려 있었다는 결말이 나온다."
+   },
+   {
+    "id": "C1",
+    "covered": true,
+    "quote": "옆 동 같은 호수에서 온 택배라는 사실을 발견했죠.",
+    "misleads": false,
+    "reason": "옆 동의 같은 호수라고 말해 같은 집이 아님을 알 수 있다."
+   },
+   {
+    "id": "C2",
+    "covered": true,
+    "quote": "그 집은 다음 달에 아기가 태어날 예정이라",
+    "misleads": false,
+    "reason": "아기가 아직 태어나지 않았고 다음 달 출산 예정임을 분명히 말한다."
+   }
+  ]
+ }
+}

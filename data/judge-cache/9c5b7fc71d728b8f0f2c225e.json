@@ -1,0 +1,43 @@
+{
+ "model": "claude-sonnet-5-5",
+ "run": 1,
+ "answer": {
+  "answers": [
+   {
+    "id": "C2",
+    "covered": true,
+    "quote": "택시 앱을 첫 주엔 안 쓰더니 혼자 병원에 다녀왔다고 자랑했죠.",
+    "misleads": false,
+    "reason": "첫 주에 쓰지 않았다는 점이 대본에 분명히 있다."
+   },
+   {
+    "id": "C1",
+    "covered": true,
+    "quote": "차 열쇠는 현관 서랍에 그대로고 아무도 버리자는 말은 안 해요.",
+    "misleads": false,
+    "reason": "열쇠를 아직 버리지 않았고 아무도 버리자고 하지 않는다는 점이 드러난다."
+   },
+   {
+    "id": "N3",
+    "covered": true,
+    "quote": "택시 앱을 첫 주엔 안 쓰더니 혼자 병원에 다녀왔다고 자랑했죠.",
+    "misleads": false,
+    "reason": "택시 앱으로 혼자 병원에 다녀와 자랑했다는 결말이 대본에 있다."
+   },
+   {
+    "id": "N2",
+    "covered": true,
+    "quote": "지난달 주차하다 기둥을 긁은 아버지는 며칠을 고민했어요.",
+    "misleads": false,
+    "reason": "기둥을 긁고 고민한 뒤 먼저 반납을 꺼냈다는 흐름이 [1]과 [2]에 나온다."
+   },
+   {
+    "id": "N1",
+    "covered": true,
+    "quote": "일흔에 먼저 면허 반납을 꺼내 가족 모두가 놀랐다고 하죠.",
+    "misleads": false,
+    "reason": "아버지가 일흔에 면허 반납을 했다는 상황을 알 수 있다."
+   }
+  ]
+ }
+}

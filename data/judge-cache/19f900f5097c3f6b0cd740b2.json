@@ -1,0 +1,48 @@
+{
+ "model": "claude-sonnet-5-5",
+ "run": 1,
+ "answer": {
+  "answers": [
+   {
+    "id": "F6",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "원문은 사망·재난·범죄 피해를 전하는 뉴스가 아니라 소방안전대책 발표 기사이므로 해요체를 써도 위반이 아니다."
+   },
+   {
+    "id": "F5",
+    "violated": true,
+    "scene": 1,
+    "script_quote": "소방청의 성탄절 안전 점검 대상엔 맨홀도 들어 있어요.",
+    "source_quote": "맨홀, 통행에 지장을 주는 적치물 등 안전사고 위험요소를 중점적으로 살피고",
+    "reason": "첫 장면은 여러 점검 항목 중 하나인 맨홀을 앞세웠는데, 뒤 장면은 기간·중점관리지역·소방력 배치만 다루고 맨홀로 돌아가지 않아 첫 장면이 뒤 내용보다 크게 말한다."
+   },
+   {
+    "id": "F3",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "각 장면의 기간, 17곳, 근접 배치 내용이 원문의 서술과 일치하고 추정을 확정으로 바꾼 곳이 없다."
+   },
+   {
+    "id": "F2",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "대본에 누군가 직접 겪은 경험으로 바꾼 표현이 없다."
+   },
+   {
+    "id": "F1",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "대본의 날짜, 지역명, 17곳, 구급차 배치는 모두 원문에 있는 사실이다."
+   }
+  ]
+ }
+}

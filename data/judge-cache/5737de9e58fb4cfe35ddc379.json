@@ -1,0 +1,29 @@
+{
+ "model": "claude-sonnet-5-5",
+ "run": 1,
+ "answer": {
+  "answers": [
+   {
+    "id": "C1",
+    "covered": true,
+    "quote": "이 집은 인버터형이라 정속형이면 결과가 다를 수 있습니다.",
+    "misleads": false,
+    "reason": "대본 [4]가 인버터형 기준이며 정속형이면 결과가 다를 수 있다고 말한다."
+   },
+   {
+    "id": "N3",
+    "covered": true,
+    "quote": "찬물 세탁으로 월 2,500원을 줄였고 에어컨을 26도로 계속 켜 월 9,000원을 줄였습니다.",
+    "misleads": false,
+    "reason": "에어컨을 26도로 계속 켜 월 9,000원을 줄였다고 하고 나열된 금액 중 가장 커서 효과가 가장 큼을 알 수 있다."
+   },
+   {
+    "id": "N1",
+    "covered": false,
+    "quote": "",
+    "misleads": false,
+    "reason": "대본은 방법 다섯 가지라고 말하지 않고, 충전기 뽑기도 빠져 네 가지만 나온다."
+   }
+  ]
+ }
+}

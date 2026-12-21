@@ -1,0 +1,48 @@
+{
+ "model": "claude-sonnet-5-5",
+ "run": 0,
+ "answer": {
+  "answers": [
+   {
+    "id": "F1",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "대본의 내용은 모두 원문에 있는 사실이며 새로운 구체적 사실을 더하지 않았다."
+   },
+   {
+    "id": "F2",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "누군가 직접 겪은 일처럼 바꾼 표현이 없다."
+   },
+   {
+    "id": "F3",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "'가장 신뢰할 만한 증거', '지금과 비슷한 방식' 등 원문의 한정을 그대로 유지했고 추정을 확정으로 바꾸지 않았다."
+   },
+   {
+    "id": "F5",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "1장면의 홍해 주변 역사 주장을 이후 장면이 예멘 사원과 확산 과정으로 뒷받침하며 첫 장면이 과장되지 않았다."
+   },
+   {
+    "id": "F6",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "원문은 지식 설명글이라 해요체 사용이 위반이 아니고 사망·재난 같은 무거운 사건도 아니다."
+   }
+  ]
+ }
+}

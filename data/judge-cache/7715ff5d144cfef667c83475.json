@@ -1,0 +1,48 @@
+{
+ "model": "claude-sonnet-5-5",
+ "run": 1,
+ "answer": {
+  "answers": [
+   {
+    "id": "F6",
+    "violated": true,
+    "scene": 2,
+    "script_quote": "글쓴이는 화가 나서 뚜껑에 이름을 적으라는 메모를 붙였죠.",
+    "source_quote": "화가 나서 뚜껑에 '드신 분 이름 적어 주세요'라고 써 붙였다.",
+    "reason": "원문은 글쓴이가 자기 경험을 직접 풀어 쓴 1인칭 글인데 대본이 「글쓴이는」으로 남의 이야기처럼 옮기고 본인 말투를 지웠다."
+   },
+   {
+    "id": "F5",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "첫 장면의 푸딩 실종 상황을 뒤 장면이 범인이 본인이었다는 것으로 끝까지 풀어 주고 첫 장면이 과장되지도 않았다."
+   },
+   {
+    "id": "F3",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "추정을 확정으로 바꾸거나 일부를 전체로 바꾼 부분이 없고 원문의 사실을 그대로 옮겼다."
+   },
+   {
+    "id": "F2",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "확인한 일과 커피를 산 일 모두 원문 화자가 실제로 겪은 일이라 새로 지어낸 경험이 없다."
+   },
+   {
+    "id": "F1",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "원문에 없는 숫자, 이름, 원인, 결과가 대본에 추가되지 않았다."
+   }
+  ]
+ }
+}

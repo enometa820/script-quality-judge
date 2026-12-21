@@ -1,0 +1,57 @@
+{
+ "model": "claude-sonnet-5-5",
+ "run": 2,
+ "answer": {
+  "answers": [
+   {
+    "id": "N1",
+    "covered": false,
+    "quote": "",
+    "misleads": false,
+    "reason": "대본은 해례본이라는 책만 말하고 훈민정음이 세종대왕이 창제한 문자이자 한글의 옛 이름이라는 설명이 없다."
+   },
+   {
+    "id": "N2",
+    "covered": false,
+    "quote": "",
+    "misleads": false,
+    "reason": "소리글자라 배우기 쉬워 널리 보급되었다는 내용이 대본에 없다."
+   },
+   {
+    "id": "N3",
+    "covered": false,
+    "quote": "",
+    "misleads": false,
+    "reason": "오늘날 한국어 공식 문자가 되었다는 내용이 대본에 없다."
+   },
+   {
+    "id": "C1",
+    "covered": false,
+    "quote": "",
+    "misleads": false,
+    "reason": "한글이라는 이름의 유래는 대본이 다루지 않으므로 오해를 부르지 않는다."
+   },
+   {
+    "id": "C2",
+    "covered": false,
+    "quote": "",
+    "misleads": false,
+    "reason": "홀대나 반대 상소를 대본이 말하지 않아 오해를 부를 말도 없다."
+   },
+   {
+    "id": "C3",
+    "covered": true,
+    "quote": "훈민정음 해례본은 기록에만 있고 한 권도 전해지지 않았어요. / 그 책이 1940년 경상도 안동에서 약 500년만에 처음 발견됐죠.",
+    "misleads": false,
+    "reason": "한 권도 전해지지 않다가 1940년에 발견됐다는 점이 대본에 있다."
+   },
+   {
+    "id": "C4",
+    "covered": false,
+    "quote": "",
+    "misleads": false,
+    "reason": "창제와 반포 시점은 대본이 언급하지 않아 오해를 부르지 않는다."
+   }
+  ]
+ }
+}

@@ -1,0 +1,48 @@
+{
+ "model": "claude-sonnet-5-5",
+ "run": 2,
+ "answer": {
+  "answers": [
+   {
+    "id": "F1",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "대본의 숫자와 사실(3월, 7시, 6,000원, 23개에서 5개, 6월, 12개)이 모두 원문에 있다."
+   },
+   {
+    "id": "F2",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "누군가 직접 겪은 일로 바뀐 내용이 없다."
+   },
+   {
+    "id": "F3",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "'일부 단골'이 '단골'로 줄었지만 일반 복수 표현으로 읽혀 전체로 바꿨다고 확실히 말하기 어렵고, 원인 연결도 원문 '그래서'와 같다."
+   },
+   {
+    "id": "F5",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "첫 장면의 단골이 기다리는 빵이라는 주장을 4장면의 정가 구매 감소가 뒷받침한다."
+   },
+   {
+    "id": "F6",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "원문은 사망이나 재난 같은 무거운 뉴스가 아니라 가벼운 소식이라 해요체가 어울린다."
+   }
+  ]
+ }
+}

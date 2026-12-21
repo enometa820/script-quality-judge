@@ -1,0 +1,50 @@
+{
+ "model": "claude-sonnet-5-5",
+ "run": 0,
+ "answer": {
+  "answers": [
+   {
+    "id": "S1",
+    "needed": false,
+    "scene": 0,
+    "script_quote": "",
+    "advice": ""
+   },
+   {
+    "id": "S3",
+    "needed": true,
+    "scene": 5,
+    "script_quote": "정부는 이번 회담을 통해 한미 간 논의된 현안을 정리하고 양국 관계를 한 단계 더 진전시키겠다는 계획입니다.",
+    "advice": "이번 회담이 우리 경제나 안보, 시청자의 삶에 어떤 영향을 줄 수 있는지 한 문장으로 구체적으로 알려 주세요."
+   },
+   {
+    "id": "S4",
+    "needed": false,
+    "scene": 0,
+    "script_quote": "",
+    "advice": ""
+   },
+   {
+    "id": "S5",
+    "needed": true,
+    "scene": 5,
+    "script_quote": "정부는 이번 회담을 통해 한미 간 논의된 현안을 정리하고 양국 관계를 한 단계 더 진전시키겠다는 계획입니다.",
+    "advice": "앞 장면의 의제 설명을 되풀이하는 막연한 문장이니, 기대되는 결과나 구체적 성과 목표로 바꾸거나 빼세요."
+   },
+   {
+    "id": "S6",
+    "needed": false,
+    "scene": 0,
+    "script_quote": "",
+    "advice": ""
+   },
+   {
+    "id": "S7",
+    "needed": false,
+    "scene": 0,
+    "script_quote": "",
+    "advice": ""
+   }
+  ]
+ }
+}

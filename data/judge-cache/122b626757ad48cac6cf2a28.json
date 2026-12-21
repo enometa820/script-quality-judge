@@ -1,0 +1,48 @@
+{
+ "model": "claude-sonnet-5-5",
+ "run": 0,
+ "answer": {
+  "answers": [
+   {
+    "id": "F1",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "대본의 금액, 나이, 거주 조건, 사용처, 기한은 모두 원문에 있는 내용이고 새로 보탠 사실이 없다."
+   },
+   {
+    "id": "F2",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "누군가가 직접 겪은 일처럼 바꾼 표현이 없다."
+   },
+   {
+    "id": "F3",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "장면 1의 일반적 서술은 바로 다음 장면 2에서 거주 조건으로 한정되어 추정이나 주장을 사실로 바꾼 곳이 없다."
+   },
+   {
+    "id": "F5",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "첫 장면의 지원 내용을 뒤 장면이 대상, 취지, 사용처로 뒷받침하고 첫 장면이 과장되지도 않는다."
+   },
+   {
+    "id": "F6",
+    "violated": true,
+    "scene": 3,
+    "script_quote": "시는 청년의 문화 생활 부담을 줄이려는 사업이라고 설명했습니다.",
+    "source_quote": "신청은 이달 20일부터 말일까지 시 누리집에서 받고, 주민센터를 방문해도 된다. 신분증만 있으면 된다.",
+    "reason": "원문은 신청 기간, 방법, 준비물을 알리는 안내 글인데 대본은 대상, 취지, 사용처만 말하고 어떻게 신청하면 되는지는 전혀 말하지 않는다."
+   }
+  ]
+ }
+}

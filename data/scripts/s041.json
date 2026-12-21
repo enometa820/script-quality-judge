@@ -1,0 +1,121 @@
+{
+ "id": "s041",
+ "kind": "community",
+ "style": "경험담",
+ "round": 3,
+ "source_text": "이사 온 지 석 달 만에 윗집 층간 소음 때문에 쪽지를 썼다. 밤 11시마다 쿵쿵거리는 소리가 났다. 쪽지를 붙이러 올라가는데 문이 열렸다. 할머니 한 분이 재활 운동을 하고 계셨다. 무릎 수술을 받고 의사가 시킨 운동인데 낮에는 손주를 봐서 밤에만 할 수 있다고 했다. 나는 쪽지를 주머니에 넣고 내려왔다. 다음 날 두꺼운 운동 매트를 사서 올려 드렸다. 소리는 절반쯤 줄었다. 요즘은 그 소리가 나면 오늘도 운동하시는구나 한다.",
+ "source_license": "직접 지은 가상 사례",
+ "source_url": null,
+ "requested_format": "자동",
+ "start_params": {
+  "auto": {
+   "enabled": true,
+   "checkpoints": [
+    "script",
+    "render"
+   ],
+   "publish_msn": null,
+   "auto_publish": false,
+   "publish_warn": false,
+   "publish_tiktok": null,
+   "publish_youtube": null,
+   "publish_instagram": null
+  },
+  "voice": {
+   "model": "supertonic-3",
+   "speed": 1.1,
+   "steps": null,
+   "voice": "F1",
+   "language": null,
+   "provider": "internal",
+   "voice_id": null,
+   "speed_mode": null,
+   "cut_silence": false,
+   "voice_style": null,
+   "instructions": null,
+   "auto_audio_tags": false,
+   "inter_section_gap_ms": null,
+   "trim_section_silence": false
+  },
+  "watermark": null,
+  "script_llm": null,
+  "target_sec": 60,
+  "title_font": null,
+  "script_mode": "rewrite",
+  "caption_font": null,
+  "script_format": null,
+  "subject_layer": null,
+  "visual_source": "video",
+  "compose_format": "recommend",
+  "hook_intensity": "medium",
+  "verbatim_split": "sentence",
+  "wide_image_fit": "cover",
+  "prompt_override": null,
+  "reading_suggest": false,
+  "template_inputs": null,
+  "captions_enabled": null,
+  "render_preset_id": null,
+  "use_source_media": true,
+  "caption_highlight": null,
+  "reuse_source_media": false,
+  "compose_format_requested": null
+ },
+ "target_sec": 60,
+ "applied_format": "auto",
+ "collected_at": "2026-12-22 04:22:32",
+ "script": {
+  "id": "a68d8dab-2fd2-4dfc-8635-68e0dd1b9bb9",
+  "text_source_id": "c3eca5db-c423-4b05-bf37-2d5234e33089",
+  "status": "draft",
+  "full_text": "밤 11시마다 윗집에서 쿵쿵 소리가 나자 쪽지를 썼어요. 이사 온 지 석 달 된 글쓴이가 쪽지를 붙이러 올라가자 문이 열렸고, 할머니 한 분이 재활 운동 중이었죠. 무릎 수술을 받고 의사가 시킨 운동인데, 낮에는 손주를 봐서 밤에만 할 수 있다고 했습니다. 글쓴이는 쪽지를 주머니에 넣고 내려왔고, 다음 날 두꺼운 운동 매트를 사서 올려 드렸대요. 소리는 절반쯤 줄었고, 요즘 글쓴이는 그 소리가 나면 오늘도 운동하시는구나 하고 생각하죠.",
+  "sections": [
+   {
+    "role": "hook",
+    "text": "밤 11시마다 윗집에서 쿵쿵 소리가 나자 쪽지를 썼어요.",
+    "estimated_sec": 5.4,
+    "ungrounded_numbers": [],
+    "ungrounded_facts": []
+   },
+   {
+    "role": "point",
+    "text": "이사 온 지 석 달 된 글쓴이가 쪽지를 붙이러 올라가자 문이 열렸고, 할머니 한 분이 재활 운동 중이었죠.",
+    "estimated_sec": 9.5,
+    "ungrounded_numbers": [],
+    "ungrounded_facts": []
+   },
+   {
+    "role": "point",
+    "text": "무릎 수술을 받고 의사가 시킨 운동인데, 낮에는 손주를 봐서 밤에만 할 수 있다고 했습니다.",
+    "estimated_sec": 8.6,
+    "ungrounded_numbers": [],
+    "ungrounded_facts": []
+   },
+   {
+    "role": "point",
+    "text": "글쓴이는 쪽지를 주머니에 넣고 내려왔고, 다음 날 두꺼운 운동 매트를 사서 올려 드렸대요.",
+    "estimated_sec": 8.6,
+    "ungrounded_numbers": [],
+    "ungrounded_facts": []
+   },
+   {
+    "role": "cta",
+    "text": "소리는 절반쯤 줄었고, 요즘 글쓴이는 그 소리가 나면 오늘도 운동하시는구나 하고 생각하죠.",
+    "estimated_sec": 8.8,
+    "ungrounded_numbers": [],
+    "ungrounded_facts": []
+   }
+  ],
+  "estimated_duration_sec": 40.8,
+  "narration_sec": 34.42857142857143,
+  "narration_max_sec": 100.0,
+  "provider": "agent",
+  "error": null,
+  "translation": null,
+  "credit_quote": {
+   "credits": 12,
+   "max_credits": 14,
+   "ai_chars": 181
+  },
+  "start_translate": null
+ }
+}

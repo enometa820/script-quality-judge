@@ -1,0 +1,57 @@
+{
+ "model": "claude-sonnet-5-5",
+ "run": 0,
+ "answer": {
+  "answers": [
+   {
+    "id": "N1",
+    "covered": true,
+    "quote": "14일 새벽 새솔시의 화학 공장에서 폭발이 일어나 작업자 2명이 숨지고 5명이 다쳤습니다.",
+    "misleads": false,
+    "reason": "폭발과 사망·부상자 수가 대본 1문장에 있다."
+   },
+   {
+    "id": "N2",
+    "covered": true,
+    "quote": "새솔시의 화학 공장에서 폭발이 일어나",
+    "misleads": false,
+    "reason": "지역과 장소(새솔시 화학 공장)가 명시되어 있다."
+   },
+   {
+    "id": "N3",
+    "covered": true,
+    "quote": "소방 당국은 배관에서 샌 가스가 원인일 가능성을 두고 조사하고 있습니다.",
+    "misleads": false,
+    "reason": "배관 가스 누출 가능성과 소방 당국의 조사가 언급된다."
+   },
+   {
+    "id": "N4",
+    "covered": true,
+    "quote": "주민 300명이 대피했고",
+    "misleads": false,
+    "reason": "주민 300명 대피라는 영향이 있고 1km 범위 같은 세부만 빠졌다."
+   },
+   {
+    "id": "C1",
+    "covered": true,
+    "quote": "원인일 가능성을 두고 조사하고 있습니다",
+    "misleads": false,
+    "reason": "원인이 확정되지 않고 조사 중임이 '가능성'이라는 표현으로 전달된다."
+   },
+   {
+    "id": "C2",
+    "covered": true,
+    "quote": "회사는 석 달 전 배관 점검을 요구했다고 주장하고, 노조는 점검을 마쳤다고 반박했습니다.",
+    "misleads": false,
+    "reason": "상반된 주장이 있다는 점은 전달되지만 주장 주체가 원문과 뒤바뀌어 있어 대본 오류다."
+   },
+   {
+    "id": "C3",
+    "covered": true,
+    "quote": "시는 공기 검사에서 유해 물질이 나오지 않았다고 밝혔습니다.",
+    "misleads": false,
+    "reason": "공기 검사에서 유해 물질이 없었다는 내용이 그대로 있다."
+   }
+  ]
+ }
+}

@@ -1,0 +1,48 @@
+{
+ "model": "claude-sonnet-5-5",
+ "run": 1,
+ "answer": {
+  "answers": [
+   {
+    "id": "F6",
+    "violated": true,
+    "scene": 1,
+    "script_quote": "가로챈 돈은 극히 일부뿐이었어요.",
+    "source_quote": "경찰은 은행 창구 직원의 신고로 수사를 시작했다.",
+    "reason": "원문은 사기 범죄 수사를 전하는 무거운 뉴스인데 대본 1장면이 가벼운 해요체 「~었어요」로 끝난다."
+   },
+   {
+    "id": "F5",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "첫 장면의 신고 시작과 피해 규모 문제는 뒤 장면의 검거, 피해액, 압수액으로 뒷받침되고 첫 장면이 과장되지도 않는다."
+   },
+   {
+    "id": "F3",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "검거 인원, 기간, 피해자 수, 피해액이 원문과 맞고 추정을 확정으로 바꾼 곳이 없다."
+   },
+   {
+    "id": "F2",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "원문에 없는 경험을 누군가 직접 겪은 것처럼 말한 곳이 없다."
+   },
+   {
+    "id": "F1",
+    "violated": true,
+    "scene": 1,
+    "script_quote": "가로챈 돈은 극히 일부뿐이었어요.",
+    "source_quote": "압수한 돈은 2억 원뿐이라 피해 회복은 어려울 것으로 보인다.",
+    "reason": "원문에서 적은 것은 압수액(2억 원)인데 대본은 가로챈 돈이 극히 일부라고 해, 원문에 없고 14억 원 피해와도 어긋나는 사실을 말한다."
+   }
+  ]
+ }
+}

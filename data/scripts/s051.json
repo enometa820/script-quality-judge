@@ -1,0 +1,121 @@
+{
+ "id": "s051",
+ "kind": "community",
+ "style": "경험담",
+ "round": 4,
+ "source_text": "택배 상자를 열었더니 내가 시킨 이어폰 대신 아기 양말 열 켤레가 들어 있었다. 송장을 보니 옆 동 같은 호수였다. 관리실에 맡길까 하다가 직접 들고 갔다. 문을 연 분도 마침 내 이어폰 상자를 들고 나오던 참이었다. 둘이 한참 웃었다. 그 집은 다음 달에 아기가 태어난다고 했다. 며칠 뒤 문 앞에 귤 한 봉지와 쪽지가 걸려 있었다. 양말을 잘 받았고 아기가 태어나면 인사하겠다는 내용이었다. 이사 온 지 2년 만에 처음으로 이웃 이름을 알았다.",
+ "source_license": "직접 지은 가상 사례",
+ "source_url": null,
+ "requested_format": "자동",
+ "start_params": {
+  "auto": {
+   "enabled": true,
+   "checkpoints": [
+    "script",
+    "render"
+   ],
+   "publish_msn": null,
+   "auto_publish": false,
+   "publish_warn": false,
+   "publish_tiktok": null,
+   "publish_youtube": null,
+   "publish_instagram": null
+  },
+  "voice": {
+   "model": "supertonic-3",
+   "speed": 1.1,
+   "steps": null,
+   "voice": "F1",
+   "language": null,
+   "provider": "internal",
+   "voice_id": null,
+   "speed_mode": null,
+   "cut_silence": false,
+   "voice_style": null,
+   "instructions": null,
+   "auto_audio_tags": false,
+   "inter_section_gap_ms": null,
+   "trim_section_silence": false
+  },
+  "watermark": null,
+  "script_llm": null,
+  "target_sec": 60,
+  "title_font": null,
+  "script_mode": "rewrite",
+  "caption_font": null,
+  "script_format": null,
+  "subject_layer": null,
+  "visual_source": "video",
+  "compose_format": "recommend",
+  "hook_intensity": "medium",
+  "verbatim_split": "sentence",
+  "wide_image_fit": "cover",
+  "prompt_override": null,
+  "reading_suggest": false,
+  "template_inputs": null,
+  "captions_enabled": null,
+  "render_preset_id": null,
+  "use_source_media": true,
+  "caption_highlight": null,
+  "reuse_source_media": false,
+  "compose_format_requested": null
+ },
+ "target_sec": 60,
+ "applied_format": "auto",
+ "collected_at": "2026-12-22 04:53:49",
+ "script": {
+  "id": "deed56a9-52b9-47b3-957e-6e4c3c4a5a78",
+  "text_source_id": "9e218f80-dd73-40f2-88a5-a39c59d13247",
+  "status": "draft",
+  "full_text": "택배 상자를 열었더니 주문한 이어폰 대신 아기 양말 열 켤레가 들어 있었어요. 글쓴이는 송장을 확인해 보니 옆 동 같은 호수에서 온 택배라는 사실을 발견했죠. 관리실에 맡길까 고민하다 직접 들고 찾아갔는데, 문을 연 분도 마침 글쓴이의 이어폰을 들고 나오던 참이었답니다. 알고 보니 그 집은 다음 달에 아기가 태어날 예정이라 양말을 주문한 것이었죠. 며칠 뒤 문 앞에는 양말을 잘 받았다는 쪽지와 귤 한 봉지가 걸려 있었어요.",
+  "sections": [
+   {
+    "role": "hook",
+    "text": "택배 상자를 열었더니 주문한 이어폰 대신 아기 양말 열 켤레가 들어 있었어요.",
+    "estimated_sec": 7.4,
+    "ungrounded_numbers": [],
+    "ungrounded_facts": []
+   },
+   {
+    "role": "point",
+    "text": "글쓴이는 송장을 확인해 보니 옆 동 같은 호수에서 온 택배라는 사실을 발견했죠.",
+    "estimated_sec": 7.6,
+    "ungrounded_numbers": [],
+    "ungrounded_facts": []
+   },
+   {
+    "role": "point",
+    "text": "관리실에 맡길까 고민하다 직접 들고 찾아갔는데, 문을 연 분도 마침 글쓴이의 이어폰을 들고 나오던 참이었답니다.",
+    "estimated_sec": 11.0,
+    "ungrounded_numbers": [],
+    "ungrounded_facts": []
+   },
+   {
+    "role": "point",
+    "text": "알고 보니 그 집은 다음 달에 아기가 태어날 예정이라 양말을 주문한 것이었죠.",
+    "estimated_sec": 7.4,
+    "ungrounded_numbers": [],
+    "ungrounded_facts": []
+   },
+   {
+    "role": "cta",
+    "text": "며칠 뒤 문 앞에는 양말을 잘 받았다는 쪽지와 귤 한 봉지가 걸려 있었어요.",
+    "estimated_sec": 6.9,
+    "ungrounded_numbers": [],
+    "ungrounded_facts": []
+   }
+  ],
+  "estimated_duration_sec": 40.2,
+  "narration_sec": 33.42857142857143,
+  "narration_max_sec": 100.0,
+  "provider": "agent",
+  "error": null,
+  "translation": null,
+  "credit_quote": {
+   "credits": 12,
+   "max_credits": 14,
+   "ai_chars": 175
+  },
+  "start_translate": null
+ }
+}

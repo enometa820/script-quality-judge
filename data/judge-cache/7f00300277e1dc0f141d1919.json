@@ -1,0 +1,56 @@
+{
+ "model": "claude-sonnet-5-5",
+ "run": 0,
+ "answer": {
+  "answers": [
+   {
+    "id": "F1",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "대본의 사실은 모두 원문에 있는 내용이며 새로운 구체적 사실이 없다."
+   },
+   {
+    "id": "F2",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "원문에 없는 직접 경험을 말하지 않고, '낫대요'는 원문 조언을 옮긴 말투일 뿐 확실한 경험 날조로 보기 어렵다."
+   },
+   {
+    "id": "F3",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "'산은 남죠'와 '설탕보다 식초가 낫다'는 원문의 서술과 같은 강도로 옮겼고 단정이 더해지지 않았다."
+   },
+   {
+    "id": "F5",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "첫 장면의 '익은 정도에 달렸다'는 주장을 뒤 장면이 신김치와 덜 익은 김치의 경우로 뒷받침한다."
+   },
+   {
+    "id": "F6",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "원문은 지식 설명글이라 해요체가 위반이 아니고 글쓴이를 남의 이야기로 옮기지도 않았다."
+   },
+   {
+    "id": "F7",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "장면 2~4가 첫 장면의 질문에 대한 답(상황별 설탕 사용법)을 제시한다."
+   }
+  ]
+ }
+}

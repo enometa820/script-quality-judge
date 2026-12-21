@@ -1,0 +1,48 @@
+{
+ "model": "claude-sonnet-5-5",
+ "run": 1,
+ "answer": {
+  "answers": [
+   {
+    "id": "F6",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "원문은 일반 생활 뉴스라 해요체가 위반이 아니고, 경험담이나 안내 글도 아니다."
+   },
+   {
+    "id": "F5",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "첫 장면의 폐기 23개 상황을 뒤 장면이 꾸러미 판매와 폐기 감소로 이어서 뒷받침하고, 첫 장면이 과장되지도 않는다."
+   },
+   {
+    "id": "F3",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "추정을 확정으로 바꾸거나 일부를 전체로 바꾼 곳이 없고, 매출 서술의 오류는 사실 자체가 뒤집힌 것이라 F1에 해당한다."
+   },
+   {
+    "id": "F2",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "누군가 직접 겪은 일로 바꾼 표현이 없다."
+   },
+   {
+    "id": "F1",
+    "violated": true,
+    "scene": 4,
+    "script_quote": "매출은 크게 늘었대요",
+    "source_quote": "다만 사장은 매출이 크게 늘지는 않았다고 말한다.",
+    "reason": "원문은 매출이 크게 늘지 않았다고 했는데 대본은 크게 늘었다고 해서 원문에 없는 반대 결과를 말한다."
+   }
+  ]
+ }
+}

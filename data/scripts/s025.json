@@ -1,0 +1,121 @@
+{
+ "id": "s025",
+ "kind": "news",
+ "style": "정책",
+ "round": 2,
+ "source_text": "교육부가 경미한 학교폭력 갈등은 교육적으로 회복하고, 중대한 사안에 대해서는 더 엄정하게 대응하기로 했다. 이를 위해 교원의 갈등 조정 권한을 보장하고, 관계회복 프로그램을 활성화하는 한편, 고교 졸업 시까지 발생하는 학교폭력 사안에 대해서는 대입에 반영하고 졸업 이후 조치를 할 수 있는 근거도 마련한다. 교육부는 이같은 내용의 '학교폭력 사안처리 제도 개선 방안'을 21일 발표했다. 이번 개선 방안은 학교폭력대책위원회 심의를 거쳐 마련됐으며, 학교가 학생의 성장과 회복을 돕는 한편 가해 학생이 조치상의 불이익을 회피할 수 없도록 하는 데 초점을 뒀다. 세종시의 한 중학교에 학생들의 안전한 하굣길을 위해 경찰관들이 배치돼 있다. 2026.12.7. (ⓒ연합, 무단 전재-재배포 금지) ◆ 경미한 사안에 대한 교육적 해결 강화 학교장과 교원이 학생 간 일상적 갈등에 조기 개입할 수 있도록 교원의 갈등 조정 권한을 보장한다. 교원의 성실한 조정 행위는 정당한 학생 생활지도로 보아 민·형사상 책임을 면책한다. 학교폭력을 신고하지 않은 행위에 고의나 중대한 과실이 없으면 학교폭력의 축소 또는 은폐로 보지 않도록 명문화한다. 관계회복 프로그램은 기존의 경미한 사안(치료에 2주 미만이 필요하고 재산상 피해가 없으며, 학교폭력이 지속적이지 않고 신고 등에 대한 보복행위가 아닌 경우)에 더해 학교장이 필요하다고 판단한 사안에도 적용한다. 학교폭력대책심의위원회가 경미한 사안에서 관련 학생 간 반성과 화해가 이루어졌다고 판단하면 가해 학생에게 별도의 조치를 하지 않을 수 있도록 근거를 마련한다. 피해 학생에 대한 후속 보호 조치는 강화한다. 치료 및 요양 조치를 받은 피해 학생에 대해서는 교육장이 조치 종료 후에도 학교생활 적응 여부 등을 확인하고, 필요시 심리상담과 치료 등 추가 지원을 제공할 수 있도록 한다. 가해 학생이 학급교체·전학·퇴학 등 분리 조치를 받은 경우 교육감이 해당 학생의 정보를 수집해 상급학교 배정과 대학수학능력시험 운영 시 피해 학생과 가해 학생을 분리할 수 있도록 한다. ◆ 가해 학생 선도 엄정성 강화 및 불이익 회피 차단 야차룰, 딥페이크 등 타인을 놀이 대상으로 도구화하는 학교폭력이나 재발 사안은 심각성·고의성 등을 고려해 더욱 엄정하게 조치하도록 '학교폭력 가해학생 조치별 적용 세부 기준 고시' 개정을 추진한다. 불합리한 맞신고에 대해서는 엄정 대응한다. 맞신고가 있으면 학교폭력대책심의위원회가 최초 신고와 맞신고 사안을 병합 심의한다. 맞신고가 허위나 보복성으로 확인되면 가해 학생에 대한 조치를 가중할 수 있도록 해 피해 학생에 대한 2차 가해를 막는다.",
+ "source_license": "공공누리 제1유형(텍스트)",
+ "source_url": "https://www.korea.kr/news/policyNewsView.do?newsId=148978422",
+ "requested_format": "자동",
+ "start_params": {
+  "auto": {
+   "enabled": true,
+   "checkpoints": [
+    "script",
+    "render"
+   ],
+   "publish_msn": null,
+   "auto_publish": false,
+   "publish_warn": false,
+   "publish_tiktok": null,
+   "publish_youtube": null,
+   "publish_instagram": null
+  },
+  "voice": {
+   "model": "supertonic-3",
+   "speed": 1.1,
+   "steps": null,
+   "voice": "F1",
+   "language": null,
+   "provider": "internal",
+   "voice_id": null,
+   "speed_mode": null,
+   "cut_silence": false,
+   "voice_style": null,
+   "instructions": null,
+   "auto_audio_tags": false,
+   "inter_section_gap_ms": null,
+   "trim_section_silence": false
+  },
+  "watermark": null,
+  "script_llm": null,
+  "target_sec": 35,
+  "title_font": null,
+  "script_mode": "rewrite",
+  "caption_font": null,
+  "script_format": null,
+  "subject_layer": null,
+  "visual_source": "video",
+  "compose_format": "recommend",
+  "hook_intensity": "medium",
+  "verbatim_split": "sentence",
+  "wide_image_fit": "cover",
+  "prompt_override": null,
+  "reading_suggest": false,
+  "template_inputs": null,
+  "captions_enabled": null,
+  "render_preset_id": null,
+  "use_source_media": true,
+  "caption_highlight": null,
+  "reuse_source_media": false,
+  "compose_format_requested": null
+ },
+ "target_sec": 35,
+ "applied_format": "auto",
+ "collected_at": "2026-12-22 02:59:02",
+ "script": {
+  "id": "7471fef1-8a53-463c-8198-e27d379cb266",
+  "text_source_id": "a05f9b44-bd1a-4abe-b886-d501c3c7860a",
+  "status": "draft",
+  "full_text": "학교폭력 신고를 하지 않았다고 해서 이를 은폐한 것으로 볼 수 있을까요? 교육부는 21일 학교폭력 사안처리 제도 개선 방안을 발표했습니다. 고의나 중대한 과실이 없다면 신고하지 않은 행위를 폭력 축소나 은폐로 보지 않도록 명문화합니다. 교원의 갈등 조정 권한을 보장하고 성실한 조정 행위에 대해서는 민형사상 책임을 면책합니다. 가해 학생이 불이익을 회피할 수 없도록 엄정하게 대응하고 교육적으로 회복하는 데 초점을 뒀습니다.",
+  "sections": [
+   {
+    "role": "hook",
+    "text": "학교폭력 신고를 하지 않았다고 해서 이를 은폐한 것으로 볼 수 있을까요?",
+    "estimated_sec": 6.9,
+    "ungrounded_numbers": [],
+    "ungrounded_facts": []
+   },
+   {
+    "role": "point",
+    "text": "교육부는 21일 학교폭력 사안처리 제도 개선 방안을 발표했습니다.",
+    "estimated_sec": 6.6,
+    "ungrounded_numbers": [],
+    "ungrounded_facts": []
+   },
+   {
+    "role": "point",
+    "text": "고의나 중대한 과실이 없다면 신고하지 않은 행위를 폭력 축소나 은폐로 보지 않도록 명문화합니다.",
+    "estimated_sec": 9.5,
+    "ungrounded_numbers": [],
+    "ungrounded_facts": []
+   },
+   {
+    "role": "point",
+    "text": "교원의 갈등 조정 권한을 보장하고 성실한 조정 행위에 대해서는 민형사상 책임을 면책합니다.",
+    "estimated_sec": 9.0,
+    "ungrounded_numbers": [],
+    "ungrounded_facts": []
+   },
+   {
+    "role": "cta",
+    "text": "가해 학생이 불이익을 회피할 수 없도록 엄정하게 대응하고 교육적으로 회복하는 데 초점을 뒀습니다.",
+    "estimated_sec": 9.8,
+    "ungrounded_numbers": [],
+    "ungrounded_facts": []
+   }
+  ],
+  "estimated_duration_sec": 41.8,
+  "narration_sec": 33.285714285714285,
+  "narration_max_sec": 100.0,
+  "provider": "agent",
+  "error": null,
+  "translation": null,
+  "credit_quote": {
+   "credits": 7,
+   "max_credits": 9,
+   "ai_chars": 181
+  },
+  "start_translate": null
+ }
+}

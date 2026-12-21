@@ -1,0 +1,48 @@
+{
+ "model": "claude-sonnet-5-5",
+ "run": 1,
+ "answer": {
+  "answers": [
+   {
+    "id": "F6",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "원문은 재난 뉴스가 아니라 번개를 설명하는 지식 글이라 해요체를 써도 위반이 아니다."
+   },
+   {
+    "id": "F5",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "첫 장면이 던진 의문(공기는 부도체인데 번개가 지표면으로 향함)을 3장면의 방전 설명이 답한다."
+   },
+   {
+    "id": "F3",
+    "violated": true,
+    "scene": 1,
+    "script_quote": "번개는 지표면으로 향해요",
+    "source_quote": "한 구름의 내부에서 발생하는 것, 구름과 다른 구름 사이에서 발생하는 것, 그리고 마지막으로 구름과 지표면 사이에서 발생하는 것으로 나뉜다.",
+    "reason": "원문은 번개 중 구름-지표면 번개만 지표면으로 향한다고 하는데, 대본은 번개 전체가 지표면으로 향한다고 일부를 전체로 바꿨다."
+   },
+   {
+    "id": "F2",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "대본에 누군가 직접 겪은 경험으로 바뀐 내용이 없다."
+   },
+   {
+    "id": "F1",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "대본의 내용은 모두 원문에 있고 새로운 숫자, 이름, 원인, 결과를 더하지 않았다."
+   }
+  ]
+ }
+}

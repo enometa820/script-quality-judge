@@ -1,0 +1,48 @@
+{
+ "model": "claude-sonnet-5-5",
+ "run": 1,
+ "answer": {
+  "answers": [
+   {
+    "id": "F6",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "신청 안내 글이고 대본이 대상, 기간, 방법, 준비물을 모두 말하며 문체도 평서 합니다체라 장르에 맞다."
+   },
+   {
+    "id": "F5",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "첫 장면의 10만 원 수령 주장을 뒤 장면의 조건, 신청 방법, 사용처가 뒷받침하고 첫 장면이 과장되지도 않았다."
+   },
+   {
+    "id": "F3",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "추정, 의견, 발화자를 바꾼 곳이 없고 1장면에서 빠진 거주 조건은 2장면에서 바로 밝힌다."
+   },
+   {
+    "id": "F2",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "누군가 직접 겪은 일처럼 말한 곳이 없다."
+   },
+   {
+    "id": "F1",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "숫자와 조건이 모두 원문에 있고 '서두르는 게 좋습니다'는 새 사실이 아니라 선착순에서 나온 권고다."
+   }
+  ]
+ }
+}

@@ -1,0 +1,48 @@
+{
+ "model": "claude-sonnet-5-5",
+ "run": 1,
+ "answer": {
+  "answers": [
+   {
+    "id": "F6",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "원문은 사망·재난·범죄가 아닌 일반 뉴스라서 해요체를 써도 위반이 아니다."
+   },
+   {
+    "id": "F5",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "첫 장면은 폐기량이라는 사실을 말하고, 뒤 장면들이 그 변화와 결과를 이어서 설명한다."
+   },
+   {
+    "id": "F3",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "추정을 확정으로 바꾸거나 일부를 전체로 바꾼 곳이 확실하게 드러나지 않는다."
+   },
+   {
+    "id": "F2",
+    "violated": true,
+    "scene": 2,
+    "script_quote": "제가 직접 사 먹어 보니 갓 구운 맛이었어요",
+    "source_quote": "사장은 올해 3월부터 저녁 7시가 넘으면 남은 빵을 무작위로 담아 정가의 절반인 6,000원에 파는 꾸러미를 내놓았다.",
+    "reason": "원문에 없는 화자의 직접 구매·시식 경험을 지어냈다."
+   },
+   {
+    "id": "F1",
+    "violated": true,
+    "scene": 2,
+    "script_quote": "갓 구운 맛이었어요",
+    "source_quote": "남은 빵을 무작위로 담아 정가의 절반인 6,000원에 파는 꾸러미",
+    "reason": "원문에 없는 꾸러미 빵의 맛과 품질이라는 구체적 사실을 덧붙였다."
+   }
+  ]
+ }
+}

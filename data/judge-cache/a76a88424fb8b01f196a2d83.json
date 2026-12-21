@@ -1,0 +1,48 @@
+{
+ "model": "claude-sonnet-5-5",
+ "run": 1,
+ "answer": {
+  "answers": [
+   {
+    "id": "F6",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "원문은 제품 설명 글이며 대본도 설명문 문체를 유지했고 해요체 문제나 안내 방법 누락 해당이 없다."
+   },
+   {
+    "id": "F5",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "첫 장면은 질문이나 큰 주장을 던지지 않고 원문의 카펫 안내를 전할 뿐이며 뒤 장면과 어긋나지 않는다."
+   },
+   {
+    "id": "F3",
+    "violated": true,
+    "scene": 3,
+    "script_quote": "무게가 1.4kg이라 가볍게 사용할 수 있습니다",
+    "source_quote": "무게가 1.4kg 이다.",
+    "reason": "원문은 무게 수치만 말했는데 대본은 이를 근거로 가볍게 쓸 수 있다는 인과·평가를 새로 단정했다."
+   },
+   {
+    "id": "F2",
+    "violated": true,
+    "scene": 1,
+    "script_quote": "안내를 받았습니다",
+    "source_quote": "제조사가 안내한다",
+    "reason": "제조사가 안내한다는 서술을 말하는 사람이 안내를 받은 경험으로 바꿨다."
+   },
+   {
+    "id": "F1",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "대본의 숫자와 사실은 모두 원문에 있고 새로 지어낸 구체적 사실이 없다."
+   }
+  ]
+ }
+}

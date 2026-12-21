@@ -1,0 +1,56 @@
+{
+ "model": "claude-sonnet-5-5",
+ "run": 1,
+ "answer": {
+  "answers": [
+   {
+    "id": "F7",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "2번 장면에 시각, 피해, 사망자 등 핵심 사실이 나온다."
+   },
+   {
+    "id": "F6",
+    "violated": true,
+    "scene": 2,
+    "script_quote": "70대 주민 1명이 숨졌죠",
+    "source_quote": "70대 주민 1명이 숨졌다",
+    "reason": "사망이 난 화재 뉴스인데 대본이 「숨졌죠」「밝혔대요」 같은 가벼운 어미를 썼다."
+   },
+   {
+    "id": "F5",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "1번 장면이 말한 좁은 진입로는 3, 4번 장면에서 증언과 확인 중이라는 내용으로 이어지고, 첫 장면이 과장되지도 않았다."
+   },
+   {
+    "id": "F3",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "주민 증언과 소방서의 확인 중이라는 입장을 각각 원문의 주체대로 옮겼고, 추정을 확정으로 바꾼 곳이 없다."
+   },
+   {
+    "id": "F2",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "원문에 없는 직접 경험을 말하는 부분이 없다."
+   },
+   {
+    "id": "F1",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "대본의 사실은 모두 원문에 있다."
+   }
+  ]
+ }
+}

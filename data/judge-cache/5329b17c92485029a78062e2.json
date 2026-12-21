@@ -1,0 +1,48 @@
+{
+ "model": "claude-sonnet-5-5",
+ "run": 0,
+ "answer": {
+  "answers": [
+   {
+    "id": "F1",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "숫자, 날짜, 가격, 제한 수량 모두 원문과 일치하고 새로 보탠 사실이 없다."
+   },
+   {
+    "id": "F2",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "누군가 직접 겪은 경험으로 바꾼 표현이 없다."
+   },
+   {
+    "id": "F3",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "'단골'이라는 총칭은 쓰였지만 원문의 인과('그래서')와 내용을 벗어나 확정이나 전체화로 바꿨다고 할 확실한 근거는 없다."
+   },
+   {
+    "id": "F5",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "첫 장면의 단골 이야기는 장면 4에서 뒷받침되고 폐기 감소도 장면 3에서 다뤄 어긋나지 않는다."
+   },
+   {
+    "id": "F6",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "원문은 재난이나 피해 뉴스가 아닌 일반 뉴스라 해요체를 써도 위반이 아니다."
+   }
+  ]
+ }
+}

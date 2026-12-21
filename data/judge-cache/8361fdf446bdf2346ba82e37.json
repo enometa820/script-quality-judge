@@ -1,0 +1,48 @@
+{
+ "model": "claude-sonnet-5-5",
+ "run": 0,
+ "answer": {
+  "answers": [
+   {
+    "id": "F1",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "대본의 숫자, 시기, 가격, 제한 조치가 모두 원문에 있는 내용이다."
+   },
+   {
+    "id": "F2",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "누군가 직접 겪은 일로 바꾼 표현이 없다."
+   },
+   {
+    "id": "F3",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "'일부 단골'을 '단골'로 줄였으나 일반적 표현의 범위이고, 꾸러미 제한의 이유는 원문 '그래서'와 같은 인과라 확실한 위반 근거가 없다."
+   },
+   {
+    "id": "F5",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "첫 장면의 '단골이 기다리는 빵'은 뒤 장면의 정가 구매 감소와 꾸러미 제한으로 뒷받침되고 과장도 없다."
+   },
+   {
+    "id": "F6",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "원문은 피해 뉴스나 안내 글이 아닌 일반 동네 소식이라 해요체를 써도 위반이 아니다."
+   }
+  ]
+ }
+}

@@ -1,0 +1,57 @@
+{
+ "model": "claude-sonnet-5-5",
+ "run": 1,
+ "answer": {
+  "answers": [
+   {
+    "id": "C3",
+    "covered": true,
+    "quote": "시는 공기 검사에서 유해 물질이 나오지 않았다고 밝혔습니다",
+    "misleads": false,
+    "reason": "대본이 공기 검사에서 유해 물질이 나오지 않았다고 직접 말한다."
+   },
+   {
+    "id": "C2",
+    "covered": true,
+    "quote": "노조는 석 달 전 배관 점검을 요구했다고 주장하고, 회사는 점검을 마쳤다고 반박했습니다",
+    "misleads": false,
+    "reason": "노조와 회사의 상반된 주장이 대본에 담겨 있다."
+   },
+   {
+    "id": "C1",
+    "covered": true,
+    "quote": "배관에서 샌 가스가 원인일 가능성을 두고 조사하고 있습니다",
+    "misleads": false,
+    "reason": "원인이 가능성 단계이고 조사 중이라는 점이 대본에 있다."
+   },
+   {
+    "id": "N4",
+    "covered": true,
+    "quote": "주민 300명이 대피했고",
+    "misleads": false,
+    "reason": "주민 300명 대피가 나오며, 1km 범위가 빠졌어도 핵심은 있다."
+   },
+   {
+    "id": "N3",
+    "covered": true,
+    "quote": "소방 당국은 배관에서 샌 가스가 원인일 가능성을 두고 조사하고 있습니다",
+    "misleads": false,
+    "reason": "가스 누출 가능성과 조사 중임이 대본에 있다."
+   },
+   {
+    "id": "N2",
+    "covered": true,
+    "quote": "14일 새솔시 화학 공장에서",
+    "misleads": false,
+    "reason": "새솔시의 화학 공장이라고 밝힌다."
+   },
+   {
+    "id": "N1",
+    "covered": true,
+    "quote": "14일 새솔시 화학 공장에서 작업자 2명이 숨지고 5명이 다쳤어요",
+    "misleads": false,
+    "reason": "공장 폭발과 사상자 수가 대본에 있다. 도입부 '펑!'과 폭발 언급으로 무슨 일인지 알 수 있다."
+   }
+  ]
+ }
+}

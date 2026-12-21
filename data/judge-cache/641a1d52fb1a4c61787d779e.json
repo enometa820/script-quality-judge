@@ -1,0 +1,36 @@
+{
+ "model": "claude-sonnet-5-5",
+ "run": 0,
+ "answer": {
+  "answers": [
+   {
+    "id": "S1",
+    "needed": false,
+    "scene": 0,
+    "script_quote": "",
+    "advice": ""
+   },
+   {
+    "id": "S3",
+    "needed": false,
+    "scene": 0,
+    "script_quote": "",
+    "advice": ""
+   },
+   {
+    "id": "S4",
+    "needed": true,
+    "scene": 4,
+    "script_quote": "지하철 공사는 9월에 끝날 예정입니다.",
+    "advice": "공사 일정만 던지고 끝내지 말고, 공사가 끝난 뒤에도 이용객 증가가 이어질지 같은 이야기의 결론으로 마무리한다."
+   },
+   {
+    "id": "S5",
+    "needed": true,
+    "scene": 3,
+    "script_quote": "지하철 공사로 두 역이 닫혀 있는 영향도 있으며 심야 노선에는 한 해 14억 원이 듭니다.",
+    "advice": "서로 다른 두 내용을 '~며'로 이어 붙인 문장을 '지하철 공사로 두 역이 닫힌 영향도 있습니다.'와 '심야 노선에는 한 해 14억 원이 듭니다.'로 나눈다."
+   }
+  ]
+ }
+}

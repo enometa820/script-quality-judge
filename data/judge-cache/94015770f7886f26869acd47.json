@@ -1,0 +1,43 @@
+{
+ "model": "claude-sonnet-5-5",
+ "run": 0,
+ "answer": {
+  "answers": [
+   {
+    "id": "N1",
+    "covered": true,
+    "quote": "한빛시가 아이의 예방접종 시기를 놓치지 않도록 문자 알림을 보내기로 했어요.",
+    "misleads": false,
+    "reason": "한빛시가 예방접종 문자 알림 서비스를 5월부터 시작한다는 내용이 대본에 있다."
+   },
+   {
+    "id": "N2",
+    "covered": true,
+    "quote": "5월부터 만 12세 이하 자녀를 둔 주민이라면 누구나 알림 서비스를 신청할 수 있습니다.",
+    "misleads": false,
+    "reason": "한빛시와 만 12세 이하 자녀를 둔 주민이 대상임을 알 수 있다."
+   },
+   {
+    "id": "N4",
+    "covered": true,
+    "quote": "접종 일주일 전과 하루 전에 문자가 발송됩니다.",
+    "misleads": false,
+    "reason": "가입 후 접종 일주일 전과 하루 전에 문자가 온다는 것을 알 수 있다."
+   },
+   {
+    "id": "C1",
+    "covered": true,
+    "quote": "단 독감 같은 매년 맞는 접종은 10월에만 알림이 제공됩니다.",
+    "misleads": false,
+    "reason": "해마다 맞는 접종은 10월에만 알림이 간다는 조건이 대본에 있다."
+   },
+   {
+    "id": "C2",
+    "covered": false,
+    "quote": "",
+    "misleads": false,
+    "reason": "번호가 바뀌면 직접 고쳐야 한다는 말이 없고, 번호 변경에 대해 잘못 알릴 만한 말도 없다."
+   }
+  ]
+ }
+}

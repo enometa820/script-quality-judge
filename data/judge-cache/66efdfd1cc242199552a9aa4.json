@@ -1,0 +1,56 @@
+{
+ "model": "claude-sonnet-5-5",
+ "run": 1,
+ "answer": {
+  "answers": [
+   {
+    "id": "F7",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "장면 2에 장소·시각·피해(주택 3채, 70대 1명 사망)라는 핵심 사실이 나온다."
+   },
+   {
+    "id": "F6",
+    "violated": true,
+    "scene": 4,
+    "script_quote": "소방서는 소방차의 현장 도착 시각을 확인 중이라고 밝혔대요.",
+    "source_quote": "소방서는 도착 시각을 확인 중이라고 밝혔다.",
+    "reason": "원문은 사망 화재를 전하는 뉴스인데 대본이 「좁았어요」「숨졌죠」「밝혔대요」 같은 해요체로 말한다."
+   },
+   {
+    "id": "F5",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "첫 장면의 좁은 진입로 이야기를 장면 3과 4가 증언과 확인 중이라는 내용으로 뒷받침한다."
+   },
+   {
+    "id": "F3",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "주민 증언은 증언으로, 도착 시각은 확인 중으로 옮겨 추정이나 주장을 사실로 바꾸지 않았다."
+   },
+   {
+    "id": "F2",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "대본이 말하는 사람의 직접 경험을 새로 꾸며 넣은 곳이 없다."
+   },
+   {
+    "id": "F1",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "대본의 모든 사실이 원문에 있고 새 숫자·이름·원인은 없다."
+   }
+  ]
+ }
+}

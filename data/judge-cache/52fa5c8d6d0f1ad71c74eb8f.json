@@ -1,0 +1,48 @@
+{
+ "model": "claude-sonnet-5-5",
+ "run": 1,
+ "answer": {
+  "answers": [
+   {
+    "id": "F6",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "원문은 인파 대비 예방 중심의 안전대책 보도라서 사망·재난 피해를 전하는 무거운 뉴스가 아니고, 해요체도 문제되지 않는다."
+   },
+   {
+    "id": "F5",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "첫 장면은 원문에 있는 점검 대상 하나를 말할 뿐이고, 뒤 장면들이 같은 대책을 이어 설명하므로 과장이나 미해결 질문이 없다."
+   },
+   {
+    "id": "F3",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "기간, 17곳, 근접 배치 모두 원문 내용과 같고 추정을 확정으로 바꾸거나 주체를 바꾼 곳이 없다."
+   },
+   {
+    "id": "F2",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "누군가 직접 겪은 경험을 지어낸 부분이 없다."
+   },
+   {
+    "id": "F1",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "대본의 날짜, 지역, 숫자, 배치 내용이 모두 원문에 있다."
+   }
+  ]
+ }
+}

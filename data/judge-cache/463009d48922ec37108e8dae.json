@@ -1,0 +1,48 @@
+{
+ "model": "claude-sonnet-5-5",
+ "run": 1,
+ "answer": {
+  "answers": [
+   {
+    "id": "F6",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "원문은 정책 발표 뉴스이고 사망·재난·범죄 피해 보도나 이용 안내 글이 아니므로 어느 경우에도 해당하지 않는다."
+   },
+   {
+    "id": "F5",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "장면 1의 질문에 장면 3이 고의나 중대한 과실이 없으면 은폐로 보지 않는다고 답하며 뒷받침한다."
+   },
+   {
+    "id": "F3",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "조건(고의·중대한 과실 없음, 성실한 조정)과 초점이 원문대로 옮겨졌고 추정이나 주장을 사실로 바꾼 곳이 없다."
+   },
+   {
+    "id": "F2",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "대본에 누군가 직접 겪었다는 경험 서술이 없다."
+   },
+   {
+    "id": "F1",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "21일 발표, 면책, 명문화 등 모든 사실이 원문에 있고 새로 덧붙인 구체적 사실이 없다."
+   }
+  ]
+ }
+}

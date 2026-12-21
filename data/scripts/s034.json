@@ -1,0 +1,114 @@
+{
+ "id": "s034",
+ "kind": "product",
+ "style": "제품",
+ "round": 2,
+ "source_text": "보온 텀블러 '온기 500'은 용량이 500ml 다. 뜨거운 음료는 6시간, 차가운 음료는 12시간 온도를 지킨다고 제조사는 설명한다. 뚜껑을 한 손으로 여닫을 수 있고 차량 컵홀더에 들어간다. 무게는 310g 이다. 식기세척기에는 넣을 수 없고 탄산음료를 담으면 뚜껑이 튈 수 있다. 색은 세 가지이고 가격은 32,000원이다. 뚜껑의 고무 패킹은 6개월마다 바꾸기를 권하며 패킹 값은 3,000원이다.",
+ "source_license": "직접 지은 가상 사례",
+ "source_url": null,
+ "requested_format": "자동",
+ "start_params": {
+  "auto": {
+   "enabled": true,
+   "checkpoints": [
+    "script",
+    "render"
+   ],
+   "publish_msn": null,
+   "auto_publish": false,
+   "publish_warn": false,
+   "publish_tiktok": null,
+   "publish_youtube": null,
+   "publish_instagram": null
+  },
+  "voice": {
+   "model": "supertonic-3",
+   "speed": 1.1,
+   "steps": null,
+   "voice": "F1",
+   "language": null,
+   "provider": "internal",
+   "voice_id": null,
+   "speed_mode": null,
+   "cut_silence": false,
+   "voice_style": null,
+   "instructions": null,
+   "auto_audio_tags": false,
+   "inter_section_gap_ms": null,
+   "trim_section_silence": false
+  },
+  "watermark": null,
+  "script_llm": null,
+  "target_sec": 60,
+  "title_font": null,
+  "script_mode": "rewrite",
+  "caption_font": null,
+  "script_format": null,
+  "subject_layer": null,
+  "visual_source": "video",
+  "compose_format": "recommend",
+  "hook_intensity": "medium",
+  "verbatim_split": "sentence",
+  "wide_image_fit": "cover",
+  "prompt_override": null,
+  "reading_suggest": false,
+  "template_inputs": null,
+  "captions_enabled": null,
+  "render_preset_id": null,
+  "use_source_media": true,
+  "caption_highlight": null,
+  "reuse_source_media": false,
+  "compose_format_requested": null
+ },
+ "target_sec": 60,
+ "applied_format": "auto",
+ "collected_at": "2026-12-22 03:11:43",
+ "script": {
+  "id": "6b1d0a60-e839-456c-b379-9140f4e237a5",
+  "text_source_id": "f1374e44-ca68-462e-9ee1-4dc40f7fe7e7",
+  "status": "draft",
+  "full_text": "온기 500에 탄산음료를 담을 때는 주의가 필요해요. 탄산음료를 담으면 온기 500의 뚜껑이 튈 수 있기 때문이죠. 제조사는 뜨거운 음료는 6시간, 차가운 음료는 12시간 지킨다고 설명합니다. 뚜껑의 고무 패킹은 6개월마다 바꾸기를 권하며 값은 3,000원이에요.",
+  "sections": [
+   {
+    "role": "hook",
+    "text": "온기 500에 탄산음료를 담을 때는 주의가 필요해요.",
+    "estimated_sec": 4.9,
+    "ungrounded_numbers": [],
+    "ungrounded_facts": []
+   },
+   {
+    "role": "point",
+    "text": "탄산음료를 담으면 온기 500의 뚜껑이 튈 수 있기 때문이죠.",
+    "estimated_sec": 5.6,
+    "ungrounded_numbers": [],
+    "ungrounded_facts": []
+   },
+   {
+    "role": "point",
+    "text": "제조사는 뜨거운 음료는 6시간, 차가운 음료는 12시간 지킨다고 설명합니다.",
+    "estimated_sec": 7.6,
+    "ungrounded_numbers": [],
+    "ungrounded_facts": []
+   },
+   {
+    "role": "cta",
+    "text": "뚜껑의 고무 패킹은 6개월마다 바꾸기를 권하며 값은 3,000원이에요.",
+    "estimated_sec": 6.7,
+    "ungrounded_numbers": [],
+    "ungrounded_facts": []
+   }
+  ],
+  "estimated_duration_sec": 24.8,
+  "narration_sec": 20.571428571428573,
+  "narration_max_sec": 100.0,
+  "provider": "agent",
+  "error": null,
+  "translation": null,
+  "credit_quote": {
+   "credits": 12,
+   "max_credits": 14,
+   "ai_chars": 115
+  },
+  "start_translate": null
+ }
+}

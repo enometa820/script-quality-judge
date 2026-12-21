@@ -1,0 +1,85 @@
+{
+ "id": "s003",
+ "kind": "product",
+ "source_text": "책상 밑 전선 정리함 이야기다. 멀티탭과 어댑터가 바닥에 뒤엉켜 청소할 때마다 걸린다. 이 정리함은 책상 상판 아래에 집게로 고정한다. 구멍을 뚫지 않는다. 멀티탭 하나와 어댑터 네 개까지 들어간다. 최대 하중은 3kg 이다. 두께 5cm 가 넘는 상판에는 달 수 없다. 가격은 21,000원이고 색은 흰색과 검은색이다.",
+ "source_license": "직접 지은 가상 사례",
+ "source_url": null,
+ "requested_format": "문제-해결",
+ "start_params": {
+  "auto": null,
+  "voice": null,
+  "watermark": null,
+  "script_llm": null,
+  "target_sec": 35,
+  "title_font": null,
+  "script_mode": "rewrite",
+  "caption_font": null,
+  "script_format": "problem_solution",
+  "subject_layer": null,
+  "visual_source": "video",
+  "compose_format": "recommend",
+  "hook_intensity": "medium",
+  "verbatim_split": "sentence",
+  "wide_image_fit": "cover",
+  "prompt_override": null,
+  "reading_suggest": false,
+  "template_inputs": null,
+  "captions_enabled": null,
+  "render_preset_id": null,
+  "use_source_media": true,
+  "caption_highlight": null,
+  "reuse_source_media": false,
+  "compose_format_requested": null
+ },
+ "target_sec": 35,
+ "collected_at": "2026-12-21 23:06:42",
+ "script": {
+  "id": "89e3af66-a66b-4be7-b9b8-81269eadd3a7",
+  "text_source_id": "771cc4e6-e42b-41f4-94bd-d05cb11dacfb",
+  "status": "draft",
+  "full_text": "바닥에 뒤엉킨 멀티탭과 어댑터가 청소할 때마다 자꾸 발에 걸렸습니다. 바닥에 흩어진 전선들은 먼지가 쌓이기 쉽고 이동할 때마다 불편을 줬죠. 이 정리함은 책상 상판 아래에 집게로 고정해서 깔끔하게 수납합니다. 멀티탭 하나와 어댑터 네 개까지 들어가는 이 제품의 가격은 21,000원입니다.",
+  "sections": [
+   {
+    "role": "hook",
+    "text": "바닥에 뒤엉킨 멀티탭과 어댑터가 청소할 때마다 자꾸 발에 걸렸습니다.",
+    "estimated_sec": 6.9,
+    "ungrounded_numbers": [],
+    "ungrounded_facts": []
+   },
+   {
+    "role": "point",
+    "text": "바닥에 흩어진 전선들은 먼지가 쌓이기 쉽고 이동할 때마다 불편을 줬죠.",
+    "estimated_sec": 6.9,
+    "ungrounded_numbers": [],
+    "ungrounded_facts": []
+   },
+   {
+    "role": "point",
+    "text": "이 정리함은 책상 상판 아래에 집게로 고정해서 깔끔하게 수납합니다.",
+    "estimated_sec": 6.7,
+    "ungrounded_numbers": [],
+    "ungrounded_facts": []
+   },
+   {
+    "role": "stat",
+    "text": "멀티탭 하나와 어댑터 네 개까지 들어가는 이 제품의 가격은 21,000원입니다.",
+    "estimated_sec": 7.0,
+    "ungrounded_numbers": [],
+    "ungrounded_facts": []
+   }
+  ],
+  "estimated_duration_sec": 27.5,
+  "narration_sec": 22.571428571428573,
+  "narration_max_sec": 100.0,
+  "provider": "agent",
+  "error": null,
+  "translation": null,
+  "credit_quote": {
+   "credits": 7,
+   "max_credits": 9,
+   "ai_chars": 124
+  },
+  "start_translate": null
+ },
+ "applied_format": "problem_solution"
+}

@@ -1,0 +1,92 @@
+{
+ "id": "s005",
+ "kind": "community",
+ "source_text": "회사 냉장고에 넣어 둔 내 푸딩이 사흘 연속 사라졌다. 화가 나서 뚜껑에 '드신 분 이름 적어 주세요'라고 써 붙였다. 다음 날 푸딩은 그대로 있었고 메모에 이름이 하나 적혀 있었다. 내 이름이었다. 알고 보니 야근한 날마다 내가 새벽에 먹고 잊어버린 것이었다. CCTV 를 보자고 했던 팀장님께 커피를 샀다.",
+ "source_license": "직접 지은 가상 사례",
+ "source_url": null,
+ "requested_format": "반전 썰",
+ "start_params": {
+  "auto": null,
+  "voice": null,
+  "watermark": null,
+  "script_llm": null,
+  "target_sec": 35,
+  "title_font": null,
+  "script_mode": "rewrite",
+  "caption_font": null,
+  "script_format": null,
+  "subject_layer": null,
+  "visual_source": "video",
+  "compose_format": "recommend",
+  "hook_intensity": "medium",
+  "verbatim_split": "sentence",
+  "wide_image_fit": "cover",
+  "prompt_override": null,
+  "reading_suggest": false,
+  "template_inputs": null,
+  "captions_enabled": null,
+  "render_preset_id": null,
+  "use_source_media": true,
+  "caption_highlight": null,
+  "reuse_source_media": false,
+  "compose_format_requested": null
+ },
+ "target_sec": 35,
+ "collected_at": "2026-12-21 23:08:12",
+ "script": {
+  "id": "2f1a30b6-d9a5-4c73-bbf9-e3a10f2806c9",
+  "text_source_id": "32e99509-5ae8-419d-8f54-bdecdfc9c101",
+  "status": "draft",
+  "full_text": "회사 냉장고에 넣어 둔 푸딩이 사흘 연속 사라졌어요. 글쓴이는 화가 나서 뚜껑에 이름을 적으라는 메모를 붙였죠. 다음 날 확인해보니 메모에 적힌 이름은 바로 글쓴이 본인이었답니다. 알고 보니 야근한 날마다 본인이 새벽에 먹고 잊어버린 것이었죠. CCTV를 보자고 했던 팀장님께 커피를 샀습니다.",
+  "sections": [
+   {
+    "role": "hook",
+    "text": "회사 냉장고에 넣어 둔 푸딩이 사흘 연속 사라졌어요.",
+    "estimated_sec": 5.0,
+    "ungrounded_numbers": [],
+    "ungrounded_facts": []
+   },
+   {
+    "role": "point",
+    "text": "글쓴이는 화가 나서 뚜껑에 이름을 적으라는 메모를 붙였죠.",
+    "estimated_sec": 5.7,
+    "ungrounded_numbers": [],
+    "ungrounded_facts": []
+   },
+   {
+    "role": "point",
+    "text": "다음 날 확인해보니 메모에 적힌 이름은 바로 글쓴이 본인이었답니다.",
+    "estimated_sec": 6.7,
+    "ungrounded_numbers": [],
+    "ungrounded_facts": []
+   },
+   {
+    "role": "point",
+    "text": "알고 보니 야근한 날마다 본인이 새벽에 먹고 잊어버린 것이었죠.",
+    "estimated_sec": 6.2,
+    "ungrounded_numbers": [],
+    "ungrounded_facts": []
+   },
+   {
+    "role": "cta",
+    "text": "CCTV를 보자고 했던 팀장님께 커피를 샀습니다.",
+    "estimated_sec": 4.4,
+    "ungrounded_numbers": [],
+    "ungrounded_facts": []
+   }
+  ],
+  "estimated_duration_sec": 28.0,
+  "narration_sec": 22.857142857142858,
+  "narration_max_sec": 100.0,
+  "provider": "agent",
+  "error": null,
+  "translation": null,
+  "credit_quote": {
+   "credits": 7,
+   "max_credits": 9,
+   "ai_chars": 125
+  },
+  "start_translate": null
+ },
+ "applied_format": "auto"
+}

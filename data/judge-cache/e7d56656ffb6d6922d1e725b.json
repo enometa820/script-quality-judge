@@ -1,0 +1,50 @@
+{
+ "model": "claude-sonnet-5-5",
+ "run": 0,
+ "answer": {
+  "answers": [
+   {
+    "id": "N1",
+    "covered": false,
+    "quote": "",
+    "misleads": false,
+    "reason": "대본은 커피가 무엇인지(볶아 간 콩을 우려낸 쓴 갈색 음료) 정의하지 않고 역사만 말한다."
+   },
+   {
+    "id": "N2",
+    "covered": false,
+    "quote": "",
+    "misleads": false,
+    "reason": "카페인 때문에 자극 효과가 있다는 내용이 대본에 없다."
+   },
+   {
+    "id": "N3",
+    "covered": false,
+    "quote": "",
+    "misleads": false,
+    "reason": "뜨거운 음료 시장 판매량 1위라는 중요성이 대본에 없다."
+   },
+   {
+    "id": "C1",
+    "covered": false,
+    "quote": "",
+    "misleads": false,
+    "reason": "농부의 빈곤이나 판매 규모를 대본이 전혀 언급하지 않아 오도하지 않는다."
+   },
+   {
+    "id": "C2",
+    "covered": true,
+    "quote": "현대식 커피의 가장 신뢰할 만한 증거는 15세기 중반 예멘 수피 사원에 있죠.",
+    "misleads": false,
+    "reason": "가장 신뢰할 만한 증거가 15세기 중반 예멘 수피 사원이라고 대본이 직접 말한다."
+   },
+   {
+    "id": "C3",
+    "covered": false,
+    "quote": "",
+    "misleads": false,
+    "reason": "첨가물과 약산성에 대한 말이 대본에 없고 그와 충돌하는 말도 없다."
+   }
+  ]
+ }
+}

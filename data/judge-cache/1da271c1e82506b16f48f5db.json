@@ -1,0 +1,48 @@
+{
+ "model": "claude-sonnet-5-5",
+ "run": 0,
+ "answer": {
+  "answers": [
+   {
+    "id": "F1",
+    "violated": true,
+    "scene": 2,
+    "script_quote": "갓 구운 맛이었어요",
+    "source_quote": "남은 빵을 무작위로 담아 정가의 절반인 6,000원에 파는 꾸러미를 내놓았다",
+    "reason": "꾸러미 빵이 갓 구운 맛이라는 맛·품질 사실은 원문에 없는 내용이다."
+   },
+   {
+    "id": "F2",
+    "violated": true,
+    "scene": 2,
+    "script_quote": "제가 직접 사 먹어 보니 갓 구운 맛이었어요",
+    "source_quote": "사장은 올해 3월부터 저녁 7시가 넘으면 남은 빵을 무작위로 담아 정가의 절반인 6,000원에 파는 꾸러미를 내놓았다",
+    "reason": "원문에 없는 화자의 직접 구매·시식 경험을 지어냈다."
+   },
+   {
+    "id": "F3",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "일부 단골이 정가 구매를 줄이고 꾸러미를 기다려 매출이 크게 늘지 않았다는 연결은 원문이 사장의 설명으로 제시한 것과 같다."
+   },
+   {
+    "id": "F5",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "첫 장면의 폐기 문제는 뒤 장면에서 폐기 감소와 제한 조치로 답해진다."
+   },
+   {
+    "id": "F6",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "원문은 무거운 사건이 아닌 지식·뉴스성 글이고 안내 글도 아니어서 해요체 사용이 위반이 아니다."
+   }
+  ]
+ }
+}

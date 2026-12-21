@@ -1,0 +1,48 @@
+{
+ "model": "claude-sonnet-5-5",
+ "run": 0,
+ "answer": {
+  "answers": [
+   {
+    "id": "F1",
+    "violated": true,
+    "scene": 5,
+    "script_quote": "작년 판매 1위였던 이 제품은",
+    "source_quote": "",
+    "reason": "원문에 작년 판매 1위라는 사실이 없는데 대본이 구체적 사실로 덧붙였다."
+   },
+   {
+    "id": "F2",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "대본에 누군가 직접 겪은 경험으로 바뀐 표현이 없고 제조사 안내도 그대로 옮겼다."
+   },
+   {
+    "id": "F3",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "제조사 안내를 안내로 밝혔고 추정이나 일부를 확정·전체로 바꾼 곳이 없다."
+   },
+   {
+    "id": "F5",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "첫 장면의 엉킴 문제를 장면 2의 브러시가 받아 답하며 첫 장면이 과장되지 않았다."
+   },
+   {
+    "id": "F6",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "원문은 제품 소개글이라 해요체가 위반이 아니고 가격 등 정보를 제품 소개 방식으로 전했다."
+   }
+  ]
+ }
+}

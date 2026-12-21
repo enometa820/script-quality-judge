@@ -1,0 +1,50 @@
+{
+ "model": "claude-sonnet-5-5",
+ "run": 0,
+ "answer": {
+  "answers": [
+   {
+    "id": "S1",
+    "needed": false,
+    "scene": 0,
+    "script_quote": "",
+    "advice": ""
+   },
+   {
+    "id": "S3",
+    "needed": true,
+    "scene": 3,
+    "script_quote": "회사는 312명을 4주 조사해 잠드는 시간이 평균 11분 줄었다고 해요.",
+    "advice": "11분 줄었다는 결과가 잠들기 어려운 사람에게 어떤 의미인지 한 문장으로 덧붙이세요."
+   },
+   {
+    "id": "S4",
+    "needed": true,
+    "scene": 4,
+    "script_quote": "회사는 치료 효과가 아니라 생활 기록 도구라고 설명합니다.",
+    "advice": "마지막에 이 앱을 어떤 사람이 어떻게 써 볼 만한지, 또는 결과를 어떻게 받아들일지 알려 주며 맺으세요."
+   },
+   {
+    "id": "S5",
+    "needed": false,
+    "scene": 0,
+    "script_quote": "",
+    "advice": ""
+   },
+   {
+    "id": "S6",
+    "needed": true,
+    "scene": 1,
+    "script_quote": "수면 앱 잠결의 조사에는 비교 집단 없이 사용자 답변만 있어요.",
+    "advice": "조사가 무엇인지 나오기 전에 한계부터 말하니, 앱 소개와 조사 결과를 먼저 말한 뒤 비교 집단이 없다는 한계를 뒤로 보내세요."
+   },
+   {
+    "id": "S7",
+    "needed": true,
+    "scene": 2,
+    "script_quote": "잠결은 사용자가 잠들기 전 스마트폰을 본 시간을 기록하죠.",
+    "advice": "이 기능이 누구에게 왜 도움이 되는지, 예를 들어 잠들기 전 폰 때문에 늦게 자는 사람에게 어떻게 좋은지 덧붙이세요."
+   }
+  ]
+ }
+}

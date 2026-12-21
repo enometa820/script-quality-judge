@@ -1,0 +1,48 @@
+{
+ "model": "claude-sonnet-5-5",
+ "run": 0,
+ "answer": {
+  "answers": [
+   {
+    "id": "F1",
+    "violated": true,
+    "scene": 4,
+    "script_quote": "어떤 바닥이든 이 청소기 하나면 돼요.",
+    "source_quote": "다만 두꺼운 카펫에서는 흡입력이 떨어진다고 제조사가 안내한다.",
+    "reason": "원문에 없는 '모든 바닥에 쓸 수 있다'는 성능 주장을 만들어 냈고 원문과도 어긋난다."
+   },
+   {
+    "id": "F2",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "대본에 누군가 직접 겪은 경험으로 바꾼 표현이 없다."
+   },
+   {
+    "id": "F3",
+    "violated": true,
+    "scene": 4,
+    "script_quote": "어떤 바닥이든 이 청소기 하나면 돼요.",
+    "source_quote": "다만 두꺼운 카펫에서는 흡입력이 떨어진다고 제조사가 안내한다.",
+    "reason": "두꺼운 카펫에서 흡입력이 떨어진다는 한계를 지우고 일부 조건의 성능을 모든 바닥으로 일반화했다."
+   },
+   {
+    "id": "F5",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "첫 장면의 머리카락 엉킴 문제는 장면 2의 엉킴 줄이는 브러시로 뒷받침되고 과장도 아니다."
+   },
+   {
+    "id": "F6",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "원문은 제품 설명 글이라 해요체가 위반이 아니고 사망·재난 뉴스도 아니다."
+   }
+  ]
+ }
+}

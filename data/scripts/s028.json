@@ -1,0 +1,114 @@
+{
+ "id": "s028",
+ "kind": "news",
+ "style": "안내",
+ "round": 2,
+ "source_text": "판매자 동의 없이 상습적으로 또는 영업을 목적으로 공연·스포츠 입장권에 웃돈을 붙여 되팔면 매크로를 사용하지 않더라도 처벌받는다. 부정판매자에게는 판매금액의 최대 50배에 이르는 과징금도 부과할 수 있다. 경찰청 국가수사본부는 올해 1월 1일부터 11월 30일까지 온라인 암표 매매를 단속한 결과, 307건에 377명을 검거해 이 중 4명을 구속하고 349명을 송치했다고 17일 밝혔다. 분야별로는 스포츠 입장권 관련 검거 인원이 144명(38.2%)으로 가장 많았다. 이어 공연·스포츠 입장권을 함께 예매한 경우 90명(23.9%), 공연 87명(23.1%), 기타 36명(9.5%), 승차권 20명(5.3%) 순이었다. 연령대별로는 30대가 179명(47.5%)으로 가장 많았고 20대 118명(31.3%), 40대 67명(17.8%)이 뒤를 이었다. 공연법·국민체육진흥법 개정에 따라 내일부터 매크로 이용 여부와 관계 없이 재판매 목적으로 부정하게 표를 구매하거나, 상습·영업 목적으로 구입가보다 비싸게 표를 파는 행위가 전면 금지된다. 사진은 27일 서울 잠실야구장 매표소. 2026.8.27 (사진=저작권자(c) 연합뉴스, 무단 전재-재배포 금지) 경찰은 매크로 이용자 처벌만으로는 범행이 되풀이되는 것을 막기 어렵다고 보고 개발·유포자까지 수사 범위를 넓혀 매크로 개발자 7명을 검거했다. 이 과정에서 매크로를 이용하던 예매자가 기존 프로그램을 개량해 다른 예매자들에게 판매한 사실도 확인했다. 광주경찰청은 기존 매크로 개발자와 이를 개량한 개발자 등 64명을 검거했으며, 전북경찰청은 예매처의 보안 강화 조치를 무력화하는 매크로를 개발·유포한 사람과 이용자 등 64명을 검거했다. 경찰은 매크로를 이용한 고액 암표 판매 사건 등을 중심으로 범죄수익에 대한 기소 전 추징보전을 신청해 법원으로부터 약 57억 원의 인용 결정을 받았다. 경기북부경찰청은 매크로와 다른 사람의 계정 등을 이용하거나 대리 예매 업자에게 수수료를 주고 확보한 공연 등 입장권 3378장을 약 10억 원에 판매한 피의자를 구속하고 부동산 등 4억 6000만 원을 기소 전 추징보전했다. 인천경찰청도 콘서트 입장권을 대량 확보한 뒤 중개플랫폼과 사회관계망서비스(SNS) 등에서 되판 피의자들의 토지 등 약 21억 원을 기소 전 추징보전했다. 한편 지난 8월 28일 개정 공연법과 국민체육진흥법 시행으로 매크로 이용 여부와 관계없이 공연·운동경기 입장권의 부정구매와 부정판매가 금지됐다. 부정구매는 재판매를 목적으로 최초 판매자가 정한 공정한 구입 과정을 우회하거나 방해해 입장권을 구매하는 행위다.",
+ "source_license": "공공누리 제1유형(텍스트)",
+ "source_url": "https://www.korea.kr/news/policyNewsView.do?newsId=148978302",
+ "requested_format": "자동",
+ "start_params": {
+  "auto": {
+   "enabled": true,
+   "checkpoints": [
+    "script",
+    "render"
+   ],
+   "publish_msn": null,
+   "auto_publish": false,
+   "publish_warn": false,
+   "publish_tiktok": null,
+   "publish_youtube": null,
+   "publish_instagram": null
+  },
+  "voice": {
+   "model": "supertonic-3",
+   "speed": 1.1,
+   "steps": null,
+   "voice": "F1",
+   "language": null,
+   "provider": "internal",
+   "voice_id": null,
+   "speed_mode": null,
+   "cut_silence": false,
+   "voice_style": null,
+   "instructions": null,
+   "auto_audio_tags": false,
+   "inter_section_gap_ms": null,
+   "trim_section_silence": false
+  },
+  "watermark": null,
+  "script_llm": null,
+  "target_sec": 60,
+  "title_font": null,
+  "script_mode": "rewrite",
+  "caption_font": null,
+  "script_format": null,
+  "subject_layer": null,
+  "visual_source": "video",
+  "compose_format": "recommend",
+  "hook_intensity": "medium",
+  "verbatim_split": "sentence",
+  "wide_image_fit": "cover",
+  "prompt_override": null,
+  "reading_suggest": false,
+  "template_inputs": null,
+  "captions_enabled": null,
+  "render_preset_id": null,
+  "use_source_media": true,
+  "caption_highlight": null,
+  "reuse_source_media": false,
+  "compose_format_requested": null
+ },
+ "target_sec": 60,
+ "applied_format": "auto",
+ "collected_at": "2026-12-22 03:03:52",
+ "script": {
+  "id": "281ead6e-bd9a-4e95-9208-d358f9793213",
+  "text_source_id": "ea521b38-0494-4b0e-8855-7d1f1fb4becc",
+  "status": "draft",
+  "full_text": "경찰은 매크로 이용자 처벌만으로는 재범을 막기 어렵다고 봤죠. 판매자 동의 없이 상습적으로 또는 영업을 목적으로 공연·스포츠 입장권에 웃돈을 붙여 되팔면 매크로 없이도 처벌받습니다. 경찰청 국가수사본부는 올해 1월 1일부터 11월 30일까지 온라인 암표 매매를 단속해 307건에 377명을 검거했다고 밝혔어요. 부정판매자에게는 판매금액의 최대 50배에 이르는 과징금도 부과할 수 있대요.",
+  "sections": [
+   {
+    "role": "hook",
+    "text": "경찰은 매크로 이용자 처벌만으로는 재범을 막기 어렵다고 봤죠.",
+    "estimated_sec": 6.2,
+    "ungrounded_numbers": [],
+    "ungrounded_facts": []
+   },
+   {
+    "role": "point",
+    "text": "판매자 동의 없이 상습적으로 또는 영업을 목적으로 공연·스포츠 입장권에 웃돈을 붙여 되팔면 매크로 없이도 처벌받습니다.",
+    "estimated_sec": 11.9,
+    "ungrounded_numbers": [],
+    "ungrounded_facts": []
+   },
+   {
+    "role": "stat",
+    "text": "경찰청 국가수사본부는 올해 1월 1일부터 11월 30일까지 온라인 암표 매매를 단속해 307건에 377명을 검거했다고 밝혔어요.",
+    "estimated_sec": 12.7,
+    "ungrounded_numbers": [],
+    "ungrounded_facts": []
+   },
+   {
+    "role": "cta",
+    "text": "부정판매자에게는 판매금액의 최대 50배에 이르는 과징금도 부과할 수 있대요.",
+    "estimated_sec": 7.8,
+    "ungrounded_numbers": [],
+    "ungrounded_facts": []
+   }
+  ],
+  "estimated_duration_sec": 38.5,
+  "narration_sec": 30.428571428571427,
+  "narration_max_sec": 100.0,
+  "provider": "agent",
+  "error": null,
+  "translation": null,
+  "credit_quote": {
+   "credits": 12,
+   "max_credits": 14,
+   "ai_chars": 170
+  },
+  "start_translate": null
+ }
+}

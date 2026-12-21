@@ -1,0 +1,48 @@
+{
+ "model": "claude-sonnet-5-5",
+ "run": 0,
+ "answer": {
+  "answers": [
+   {
+    "id": "F1",
+    "violated": true,
+    "scene": 2,
+    "script_quote": "글쓴이는 당시 탈락시킨 담당자가 퇴사했다는 소식을 듣게 됐습니다.",
+    "source_quote": "그때 뽑은 분이 퇴사했다고 했다.",
+    "reason": "원문은 그때 뽑은 분이 퇴사했다고만 했는데 대본은 탈락시킨 담당자가 퇴사했다고 바꿔 원문에 없는 사실을 만들었다."
+   },
+   {
+    "id": "F2",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "퇴사 소식을 들은 것은 원문의 '했다'를 옮긴 것이고 원문에 없는 직접 경험을 새로 만들지 않았다."
+   },
+   {
+    "id": "F3",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "탈락 이유를 회사가 말한 것으로 옮겼고 추정이나 주장을 사실로 바꾼 곳이 없다."
+   },
+   {
+    "id": "F5",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "첫 장면은 다시 연락이 왔다는 사실을 전하고 뒤 장면들이 그 경과를 이어서 설명하므로 답하지 않거나 과장한 곳이 없다."
+   },
+   {
+    "id": "F6",
+    "violated": true,
+    "scene": 3,
+    "script_quote": "자존심이 상했지만 글쓴이는 다시 면접을 보러 나갔습니다.",
+    "source_quote": "솔직히 자존심이 상했지만 다시 면접을 봤다.",
+    "reason": "원문은 글쓴이가 자기 경험을 1인칭으로 푼 글인데 대본이 '글쓴이는'으로 남의 이야기처럼 옮기고 설명투로 바꿨다."
+   }
+  ]
+ }
+}

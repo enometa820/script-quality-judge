@@ -1,0 +1,43 @@
+{
+ "model": "claude-sonnet-5-5",
+ "run": 1,
+ "answer": {
+  "answers": [
+   {
+    "id": "C1",
+    "covered": false,
+    "quote": "",
+    "misleads": true,
+    "reason": "대본은 24일~1월 3일 전체 기간만 말하고 집중관리기간(성탄절 전후, 새해맞이)을 빼서, 시청자가 11일 내내 똑같이 붐빌 것으로 오해할 수 있다."
+   },
+   {
+    "id": "N4",
+    "covered": false,
+    "quote": "",
+    "misleads": false,
+    "reason": "대본에는 사고 발생 시 초기 대응이나 긴급구조통제단, 전국 소방동원령 이야기가 없다."
+   },
+   {
+    "id": "N3",
+    "covered": false,
+    "quote": "",
+    "misleads": false,
+    "reason": "연말연시에 사람이 많이 모일 것으로 예상된다는 배경이 대본에 없다."
+   },
+   {
+    "id": "N2",
+    "covered": true,
+    "quote": "소방청은 24일부터 내년 1월 3일까지 소방안전대책을 추진합니다.",
+    "misleads": false,
+    "reason": "소방청이 주체로 나오고 17곳 중점관리지역도 언급되어 누구의 일인지 알 수 있다."
+   },
+   {
+    "id": "N1",
+    "covered": true,
+    "quote": "소방청은 24일부터 내년 1월 3일까지 소방안전대책을 추진합니다.",
+    "misleads": false,
+    "reason": "소방청이 성탄절 시기 소방안전대책을 추진한다는 핵심이 대본에 있다."
+   }
+  ]
+ }
+}

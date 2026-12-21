@@ -1,0 +1,36 @@
+{
+ "model": "claude-sonnet-5-5",
+ "run": 0,
+ "answer": {
+  "answers": [
+   {
+    "id": "S1",
+    "needed": false,
+    "scene": 0,
+    "script_quote": "",
+    "advice": ""
+   },
+   {
+    "id": "S3",
+    "needed": false,
+    "scene": 0,
+    "script_quote": "",
+    "advice": ""
+   },
+   {
+    "id": "S4",
+    "needed": true,
+    "scene": 5,
+    "script_quote": "가격은 21,000원이에요.",
+    "advice": "가격만 말하고 끝나니, 어디서 살 수 있는지나 두께를 재 보고 주문하라는 식의 다음 행동을 한 문장 덧붙이세요."
+   },
+   {
+    "id": "S5",
+    "needed": true,
+    "scene": 4,
+    "script_quote": "상판이 5cm보다 두꺼우면 못 다니까 사기 전에 두께를 확인하세요.",
+    "advice": "귀로 들으면 '못 다니까'가 '못 다닌다'로 들리니 '상판이 5cm보다 두꺼우면 달 수 없으니, 사기 전에 두께를 확인하세요'처럼 풀어 쓰세요."
+   }
+  ]
+ }
+}

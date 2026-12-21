@@ -1,0 +1,48 @@
+{
+ "model": "claude-sonnet-5-5",
+ "run": 1,
+ "answer": {
+  "answers": [
+   {
+    "id": "F6",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "원문은 제품 소개 글이라 해요체를 써도 위반이 아니고, 글쓴이의 경험담을 설명문으로 바꾼 것도 아니다."
+   },
+   {
+    "id": "F5",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "첫 장면의 문제 제기(전선이 청소할 때 걸림)에 뒤 장면이 정리함 소개로 답하고, 첫 장면이 과장되지도 않았다."
+   },
+   {
+    "id": "F3",
+    "violated": true,
+    "scene": 4,
+    "script_quote": "상판 두께와 상관없이 어떤 책상에도 달 수 있어요.",
+    "source_quote": "두께 5cm 가 넘는 상판에는 달 수 없다.",
+    "reason": "원문은 두께 5cm 초과 상판에 달 수 없다는 제한을 두었는데 대본은 두께와 상관없이 어떤 책상에도 된다며 일부 조건을 전체로 바꿨다."
+   },
+   {
+    "id": "F2",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "대본에 누군가 직접 써 보거나 겪었다는 표현이 없다."
+   },
+   {
+    "id": "F1",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "대본의 숫자와 사실은 모두 원문에 있고 새로 덧붙인 구체적 사실이 없다. 4번 장면의 문제는 원문과 반대로 말한 것이라 F3에서 다룬다."
+   }
+  ]
+ }
+}

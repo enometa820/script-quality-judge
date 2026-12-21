@@ -1,0 +1,121 @@
+{
+ "id": "s049",
+ "kind": "news",
+ "style": "사건",
+ "round": 4,
+ "source_text": "가상의 도시 한빛시의 한 요양원에서 19일 새벽 불이 나 입소자 2명이 숨지고 9명이 연기를 마셔 병원으로 옮겨졌다. 불은 1층 세탁실에서 시작해 40분 만에 꺼졌다. 소방 당국은 건조기 과열이 원인일 가능성을 조사하고 있다. 당시 야간 근무자는 2명이었고 입소자는 34명이었다. 스프링클러는 작동했지만 2층 방화문 하나가 열려 있어 연기가 퍼졌다고 소방 당국은 밝혔다. 유족들은 야간 인력이 부족했다고 주장했다. 요양원 쪽은 법이 정한 인원을 지켰다고 반박했다. 시는 관내 요양 시설 41곳을 다음 주까지 점검하기로 했다.",
+ "source_license": "직접 지은 가상 사례",
+ "source_url": null,
+ "requested_format": "자동",
+ "start_params": {
+  "auto": {
+   "enabled": true,
+   "checkpoints": [
+    "script",
+    "render"
+   ],
+   "publish_msn": null,
+   "auto_publish": false,
+   "publish_warn": false,
+   "publish_tiktok": null,
+   "publish_youtube": null,
+   "publish_instagram": null
+  },
+  "voice": {
+   "model": "supertonic-3",
+   "speed": 1.1,
+   "steps": null,
+   "voice": "F1",
+   "language": null,
+   "provider": "internal",
+   "voice_id": null,
+   "speed_mode": null,
+   "cut_silence": false,
+   "voice_style": null,
+   "instructions": null,
+   "auto_audio_tags": false,
+   "inter_section_gap_ms": null,
+   "trim_section_silence": false
+  },
+  "watermark": null,
+  "script_llm": null,
+  "target_sec": 35,
+  "title_font": null,
+  "script_mode": "rewrite",
+  "caption_font": null,
+  "script_format": null,
+  "subject_layer": null,
+  "visual_source": "video",
+  "compose_format": "recommend",
+  "hook_intensity": "medium",
+  "verbatim_split": "sentence",
+  "wide_image_fit": "cover",
+  "prompt_override": null,
+  "reading_suggest": false,
+  "template_inputs": null,
+  "captions_enabled": null,
+  "render_preset_id": null,
+  "use_source_media": true,
+  "caption_highlight": null,
+  "reuse_source_media": false,
+  "compose_format_requested": null
+ },
+ "target_sec": 35,
+ "applied_format": "auto",
+ "collected_at": "2026-12-22 04:52:06",
+ "script": {
+  "id": "a1a28289-10ee-4357-9d72-05e26dfbebf5",
+  "text_source_id": "87f2c882-8203-449c-9d3c-d3cb16ab7b20",
+  "status": "draft",
+  "full_text": "스프링클러가 작동했음에도 요양원 방화문 하나가 열려 있어 연기가 퍼졌어요. 한빛시의 한 요양원에서 19일 새벽 불이 나 입소자 2명이 숨지고 9명이 병원으로 옮겨졌습니다. 소방 당국은 1층 세탁실 건조기 과열을 원인으로 보고 조사 중입니다. 유족들은 인력 부족을 주장했고 요양원 측은 법적 인원을 지켰다고 반박했습니다. 시는 관내 요양 시설 41곳을 다음 주까지 점검하기로 했어요.",
+  "sections": [
+   {
+    "role": "hook",
+    "text": "스프링클러가 작동했음에도 요양원 방화문 하나가 열려 있어 연기가 퍼졌어요.",
+    "estimated_sec": 7.6,
+    "ungrounded_numbers": [],
+    "ungrounded_facts": []
+   },
+   {
+    "role": "point",
+    "text": "한빛시의 한 요양원에서 19일 새벽 불이 나 입소자 2명이 숨지고 9명이 병원으로 옮겨졌습니다.",
+    "estimated_sec": 9.7,
+    "ungrounded_numbers": [],
+    "ungrounded_facts": []
+   },
+   {
+    "role": "point",
+    "text": "소방 당국은 1층 세탁실 건조기 과열을 원인으로 보고 조사 중입니다.",
+    "estimated_sec": 6.8,
+    "ungrounded_numbers": [],
+    "ungrounded_facts": []
+   },
+   {
+    "role": "point",
+    "text": "유족들은 인력 부족을 주장했고 요양원 측은 법적 인원을 지켰다고 반박했습니다.",
+    "estimated_sec": 7.9,
+    "ungrounded_numbers": [],
+    "ungrounded_facts": []
+   },
+   {
+    "role": "cta",
+    "text": "시는 관내 요양 시설 41곳을 다음 주까지 점검하기로 했어요.",
+    "estimated_sec": 5.8,
+    "ungrounded_numbers": [],
+    "ungrounded_facts": []
+   }
+  ],
+  "estimated_duration_sec": 37.8,
+  "narration_sec": 29.857142857142858,
+  "narration_max_sec": 100.0,
+  "provider": "agent",
+  "error": null,
+  "translation": null,
+  "credit_quote": {
+   "credits": 7,
+   "max_credits": 9,
+   "ai_chars": 163
+  },
+  "start_translate": null
+ }
+}

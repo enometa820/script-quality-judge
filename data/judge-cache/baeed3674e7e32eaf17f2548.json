@@ -1,0 +1,48 @@
+{
+ "model": "claude-sonnet-5-5",
+ "run": 1,
+ "answer": {
+  "answers": [
+   {
+    "id": "F6",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "안내 글인 원문처럼 대상, 신청 기간, 신청 방법, 준비물을 모두 말해 누가 무엇을 하면 되는지 전하고 있다."
+   },
+   {
+    "id": "F5",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "첫 장면의 10만 원 문화 이용권 주장을 뒤 장면의 대상, 신청, 사용처가 뒷받침하며 첫 장면이 과장되지도 않았다."
+   },
+   {
+    "id": "F3",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "첫 장면은 거주 기간 조건을 생략했지만 바로 다음 장면에서 6개월 조건을 밝혀 일부를 전체로 바꾸었다고 보기 어렵다."
+   },
+   {
+    "id": "F2",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "누군가 직접 겪은 경험으로 바꾼 표현이 없다."
+   },
+   {
+    "id": "F1",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "숫자와 조건이 모두 원문에 있고 새로 보태진 사실은 없으며 '서두르는 게 좋습니다'는 선착순 안내에 따른 권유일 뿐이다."
+   }
+  ]
+ }
+}

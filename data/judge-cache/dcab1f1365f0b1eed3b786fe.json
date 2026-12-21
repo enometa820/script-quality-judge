@@ -1,0 +1,48 @@
+{
+ "model": "claude-sonnet-5-5",
+ "run": 1,
+ "answer": {
+  "answers": [
+   {
+    "id": "F6",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "원문은 사망·재난·범죄 뉴스가 아닌 일반 생활 뉴스라서 해요체를 써도 위반이 아니다."
+   },
+   {
+    "id": "F5",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "첫 장면의 하루 23개 폐기라는 문제를 뒤 장면이 꾸러미 판매와 폐기 감소로 이어 받으며, 첫 장면이 더 크게 말하지도 않는다."
+   },
+   {
+    "id": "F3",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "단골이 꾸러미를 기다려 매출이 크게 늘지 않았다는 말은 원문에서 사장이 말한 내용 그대로이고, 추정이나 의견을 사실로 바꾼 곳이 없다."
+   },
+   {
+    "id": "F2",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "대본에 누군가 직접 겪은 일로 바뀐 경험 표현이 없다."
+   },
+   {
+    "id": "F1",
+    "violated": true,
+    "scene": 3,
+    "script_quote": "석 달 뒤 버리는 빵은 하루 2개로 줄었어요.",
+    "source_quote": "폐기는 하루 평균 23개에서 5개로 줄었다.",
+    "reason": "원문의 폐기량은 하루 5개인데 대본은 2개라고 해서 원문에 없는 숫자를 말했다."
+   }
+  ]
+ }
+}

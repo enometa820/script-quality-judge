@@ -1,0 +1,23 @@
+# 임시
+scratchpad/
+
+# 받은 자료 사본(원본은 중앙 자료실). 만든 산출물 out/ 은 추적한다
+in/*
+!in/.gitkeep
+
+# 언어별 — 해당하는 줄만 남긴다
+node_modules/
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+
+# 비밀
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# 실행 기록
+logs/

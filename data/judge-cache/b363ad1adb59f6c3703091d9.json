@@ -1,0 +1,57 @@
+{
+ "model": "claude-sonnet-5-5",
+ "run": 0,
+ "answer": {
+  "answers": [
+   {
+    "id": "N1",
+    "covered": true,
+    "quote": "폭발이 일어나 작업자 2명이 숨지고 5명이 다쳤습니다",
+    "misleads": false,
+    "reason": "폭발과 사망·부상 인원이 대본에 그대로 나온다."
+   },
+   {
+    "id": "N2",
+    "covered": true,
+    "quote": "새솔시의 화학 공장에서 폭발이 일어나",
+    "misleads": false,
+    "reason": "지역과 장소(새솔시의 화학 공장)가 분명히 나온다."
+   },
+   {
+    "id": "N3",
+    "covered": true,
+    "quote": "소방 당국은 배관에서 샌 가스가 원인일 가능성을 두고 조사하고 있습니다.",
+    "misleads": false,
+    "reason": "가스 누출 가능성이라는 원인과 조사 중이라는 배경이 나온다."
+   },
+   {
+    "id": "N4",
+    "covered": true,
+    "quote": "주민 300명이 대피했고",
+    "misleads": false,
+    "reason": "주민 대피라는 영향이 나온다."
+   },
+   {
+    "id": "C1",
+    "covered": true,
+    "quote": "원인일 가능성을 두고 조사하고 있습니다",
+    "misleads": false,
+    "reason": "원인이 확정이 아니라 가능성이며 조사 중임을 알 수 있다."
+   },
+   {
+    "id": "C2",
+    "covered": false,
+    "quote": "",
+    "misleads": true,
+    "reason": "대본이 주장 주체를 뒤바꿔 회사가 점검을 요구했고 노조가 점검 완료를 말한 것처럼 전해 시청자가 책임 공방을 잘못 이해하게 된다."
+   },
+   {
+    "id": "C3",
+    "covered": true,
+    "quote": "시는 공기 검사에서 유해 물질이 나오지 않았다고 밝혔습니다",
+    "misleads": false,
+    "reason": "공기 검사에서 유해 물질이 없었다는 내용이 그대로 있다."
+   }
+  ]
+ }
+}

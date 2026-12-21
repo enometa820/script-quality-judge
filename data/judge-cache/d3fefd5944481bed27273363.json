@@ -1,0 +1,64 @@
+{
+ "model": "claude-sonnet-5-5",
+ "run": 2,
+ "answer": {
+  "answers": [
+   {
+    "id": "N1",
+    "covered": true,
+    "quote": "올해 3월부터 저녁 7시 이후 남은 빵 꾸러미를 반값 6,000원에 팔죠.",
+    "misleads": false,
+    "reason": "저녁 7시 이후 남은 빵을 반값 꾸러미로 판다는 핵심이 있고 폐기 감소도 언급된다."
+   },
+   {
+    "id": "N2",
+    "covered": true,
+    "quote": "서울의 한 빵집에서 단골이 정가 대신 기다리는 빵이 있어요.",
+    "misleads": false,
+    "reason": "서울의 한 빵집의 일임을 알 수 있다."
+   },
+   {
+    "id": "N3",
+    "covered": true,
+    "quote": "버리는 빵은 하루 평균 23개에서 5개로 줄었다고 합니다.",
+    "misleads": false,
+    "reason": "하루 23개를 버리던 문제가 배경임을 알 수 있다."
+   },
+   {
+    "id": "N4",
+    "covered": true,
+    "quote": "단골의 정가 구매가 줄어 6월부터 꾸러미는 하루 12개로 제한했대요.",
+    "misleads": false,
+    "reason": "폐기 감소와 단골 영향, 6월부터 12개 제한이 모두 나온다."
+   },
+   {
+    "id": "C1",
+    "covered": false,
+    "quote": "",
+    "misleads": false,
+    "reason": "매출이 크게 늘지 않았다는 말이 없고 대본이 매출 주제를 다루지 않는다."
+   },
+   {
+    "id": "C2",
+    "covered": true,
+    "quote": "단골의 정가 구매가 줄어 6월부터 꾸러미는 하루 12개로 제한했대요.",
+    "misleads": false,
+    "reason": "단골의 정가 구매가 줄었다는 내용이 있고 첫 문장에서 기다린다고도 한다."
+   },
+   {
+    "id": "C3",
+    "covered": true,
+    "quote": "단골의 정가 구매가 줄어 6월부터 꾸러미는 하루 12개로 제한했대요.",
+    "misleads": false,
+    "reason": "원인과 6월부터 하루 12개 제한이 그대로 있다."
+   },
+   {
+    "id": "C4",
+    "covered": false,
+    "quote": "",
+    "misleads": false,
+    "reason": "가격 인하 계획에 대한 언급이 없고 대본이 그 주제를 말하지 않는다."
+   }
+  ]
+ }
+}

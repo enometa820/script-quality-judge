@@ -1,0 +1,114 @@
+{
+ "id": "s048",
+ "kind": "news",
+ "style": "안내",
+ "round": 4,
+ "source_text": "가상의 새솔시가 전기 자전거를 사는 시민에게 보조금을 준다. 새솔시에 1년 넘게 산 만 19세 이상 시민이 대상이고 한 사람에 한 대만 된다. 자전거 값의 30%를 주되 30만 원을 넘지 않는다. 신청은 6월 2일부터 13일까지 시 누리집에서 받는다. 신청자가 500명을 넘으면 추첨한다. 뽑힌 사람은 두 달 안에 자전거를 사서 영수증을 올려야 보조금을 받는다. 보조금을 받고 2년 안에 자전거를 팔면 돈을 돌려줘야 한다. 시는 자동차 이용을 줄이려는 사업이라고 설명했다.",
+ "source_license": "직접 지은 가상 사례",
+ "source_url": null,
+ "requested_format": "자동",
+ "start_params": {
+  "auto": {
+   "enabled": true,
+   "checkpoints": [
+    "script",
+    "render"
+   ],
+   "publish_msn": null,
+   "auto_publish": false,
+   "publish_warn": false,
+   "publish_tiktok": null,
+   "publish_youtube": null,
+   "publish_instagram": null
+  },
+  "voice": {
+   "model": "supertonic-3",
+   "speed": 1.1,
+   "steps": null,
+   "voice": "F1",
+   "language": null,
+   "provider": "internal",
+   "voice_id": null,
+   "speed_mode": null,
+   "cut_silence": false,
+   "voice_style": null,
+   "instructions": null,
+   "auto_audio_tags": false,
+   "inter_section_gap_ms": null,
+   "trim_section_silence": false
+  },
+  "watermark": null,
+  "script_llm": null,
+  "target_sec": 60,
+  "title_font": null,
+  "script_mode": "rewrite",
+  "caption_font": null,
+  "script_format": null,
+  "subject_layer": null,
+  "visual_source": "video",
+  "compose_format": "recommend",
+  "hook_intensity": "medium",
+  "verbatim_split": "sentence",
+  "wide_image_fit": "cover",
+  "prompt_override": null,
+  "reading_suggest": false,
+  "template_inputs": null,
+  "captions_enabled": null,
+  "render_preset_id": null,
+  "use_source_media": true,
+  "caption_highlight": null,
+  "reuse_source_media": false,
+  "compose_format_requested": null
+ },
+ "target_sec": 60,
+ "applied_format": "auto",
+ "collected_at": "2026-12-22 04:51:34",
+ "script": {
+  "id": "38911264-0dbe-44af-bc3e-d2a1261df23a",
+  "text_source_id": "070bf433-4dfa-4ae0-9d4d-320115359334",
+  "status": "draft",
+  "full_text": "새솔시 전기 자전거 보조금에는 산 뒤에도 지킬 조건이 있어요. 새솔시가 전기 자전거 값의 30%를 최대 30만 원까지 지원합니다. 보조금을 받고 2년 안에 자전거를 팔면 돈을 돌려줘야 하죠. 뽑힌 사람은 두 달 안에 자전거를 사서 영수증을 올려야 보조금을 받아요.",
+  "sections": [
+   {
+    "role": "hook",
+    "text": "새솔시 전기 자전거 보조금에는 산 뒤에도 지킬 조건이 있어요.",
+    "estimated_sec": 6.0,
+    "ungrounded_numbers": [],
+    "ungrounded_facts": []
+   },
+   {
+    "role": "point",
+    "text": "새솔시가 전기 자전거 값의 30%를 최대 30만 원까지 지원합니다.",
+    "estimated_sec": 6.2,
+    "ungrounded_numbers": [],
+    "ungrounded_facts": []
+   },
+   {
+    "role": "point",
+    "text": "보조금을 받고 2년 안에 자전거를 팔면 돈을 돌려줘야 하죠.",
+    "estimated_sec": 5.8,
+    "ungrounded_numbers": [],
+    "ungrounded_facts": []
+   },
+   {
+    "role": "cta",
+    "text": "뽑힌 사람은 두 달 안에 자전거를 사서 영수증을 올려야 보조금을 받아요.",
+    "estimated_sec": 6.9,
+    "ungrounded_numbers": [],
+    "ungrounded_facts": []
+   }
+  ],
+  "estimated_duration_sec": 24.9,
+  "narration_sec": 20.571428571428573,
+  "narration_max_sec": 100.0,
+  "provider": "agent",
+  "error": null,
+  "translation": null,
+  "credit_quote": {
+   "credits": 12,
+   "max_credits": 14,
+   "ai_chars": 110
+  },
+  "start_translate": null
+ }
+}

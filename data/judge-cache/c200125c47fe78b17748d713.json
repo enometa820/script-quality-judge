@@ -1,0 +1,48 @@
+{
+ "model": "claude-sonnet-5-5",
+ "run": 0,
+ "answer": {
+  "answers": [
+   {
+    "id": "F1",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "대본의 구체적 사실은 모두 원문에 있고, '시끄럽습니다'는 구체적 사실을 새로 더하지 않는다."
+   },
+   {
+    "id": "F2",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "누군가 직접 겪었다는 식의 경험 표현이 없다."
+   },
+   {
+    "id": "F3",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "'가능성'과 '주장'이라는 단서를 그대로 살려 추정이나 주장을 확정으로 바꾸지 않았다."
+   },
+   {
+    "id": "F5",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "첫 장면의 '시끄럽다'는 말은 뒤 장면의 원인 조사와 노사 공방으로 뒷받침되고, 첫 장면이 더 크게 말하지도 않는다."
+   },
+   {
+    "id": "F6",
+    "violated": true,
+    "scene": 1,
+    "script_quote": "새솔시의 한 공장이 요즘 시끄럽습니다.",
+    "source_quote": "새벽 폭발이 일어나 작업자 2명이 숨지고 5명이 다쳤다.",
+    "reason": "사망 사고를 전하는 뉴스인데 대본은 사망·부상을 빼고 '요즘 시끄럽습니다'라는 가벼운 화젯거리 말투로 열어 재난의 무게를 흐린다."
+   }
+  ]
+ }
+}

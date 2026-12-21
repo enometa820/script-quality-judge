@@ -1,0 +1,92 @@
+{
+ "id": "s006",
+ "kind": "community",
+ "source_text": "남편이 설거지를 도와준다고 말할 때마다 기분이 상한다. 맞벌이고 퇴근 시간도 비슷하다. 도와준다는 말은 원래 내 일이라는 뜻처럼 들린다. 남편은 말꼬리를 잡는다고 했다. 친구 셋에게 물었더니 둘은 내 말이 맞다고 했고 하나는 표현보다 실제로 하는지가 중요하다고 했다. 우리는 일단 요일을 나눠 맡기로 했다. 아직 2주째라 잘 될지는 모르겠다.",
+ "source_license": "직접 지은 가상 사례",
+ "source_url": null,
+ "requested_format": "자동",
+ "start_params": {
+  "auto": null,
+  "voice": null,
+  "watermark": null,
+  "script_llm": null,
+  "target_sec": 35,
+  "title_font": null,
+  "script_mode": "rewrite",
+  "caption_font": null,
+  "script_format": null,
+  "subject_layer": null,
+  "visual_source": "video",
+  "compose_format": "recommend",
+  "hook_intensity": "medium",
+  "verbatim_split": "sentence",
+  "wide_image_fit": "cover",
+  "prompt_override": null,
+  "reading_suggest": false,
+  "template_inputs": null,
+  "captions_enabled": null,
+  "render_preset_id": null,
+  "use_source_media": true,
+  "caption_highlight": null,
+  "reuse_source_media": false,
+  "compose_format_requested": null
+ },
+ "target_sec": 35,
+ "collected_at": "2026-12-21 23:08:57",
+ "script": {
+  "id": "9fe6dd6f-e1be-401a-8ad3-03a0ef4ef55c",
+  "text_source_id": "cef409e7-a23c-40e7-8ac5-197923666ead",
+  "status": "draft",
+  "full_text": "남편은 설거지를 도와준다는데, 글쓴이는 그 말이 불편했어요. 맞벌이에 퇴근도 비슷한데, 원래 자기 일이라는 뜻 같았죠. 하지만 남편은 글쓴이에게 말꼬리를 잡는다고 반응했습니다. 친구 둘은 동의했지만 하나는 실제로 하는지가 중요하다고 했죠. 요일을 나눠 맡기로 했지만, 아직 2주째라 잘될지는 모른대요.",
+  "sections": [
+   {
+    "role": "hook",
+    "text": "남편은 설거지를 도와준다는데, 글쓴이는 그 말이 불편했어요.",
+    "estimated_sec": 6.0,
+    "ungrounded_numbers": [],
+    "ungrounded_facts": []
+   },
+   {
+    "role": "point",
+    "text": "맞벌이에 퇴근도 비슷한데, 원래 자기 일이라는 뜻 같았죠.",
+    "estimated_sec": 5.5,
+    "ungrounded_numbers": [],
+    "ungrounded_facts": []
+   },
+   {
+    "role": "point",
+    "text": "하지만 남편은 글쓴이에게 말꼬리를 잡는다고 반응했습니다.",
+    "estimated_sec": 6.0,
+    "ungrounded_numbers": [],
+    "ungrounded_facts": []
+   },
+   {
+    "role": "point",
+    "text": "친구 둘은 동의했지만 하나는 실제로 하는지가 중요하다고 했죠.",
+    "estimated_sec": 6.2,
+    "ungrounded_numbers": [],
+    "ungrounded_facts": []
+   },
+   {
+    "role": "cta",
+    "text": "요일을 나눠 맡기로 했지만, 아직 2주째라 잘될지는 모른대요.",
+    "estimated_sec": 6.1,
+    "ungrounded_numbers": [],
+    "ungrounded_facts": []
+   }
+  ],
+  "estimated_duration_sec": 29.7,
+  "narration_sec": 23.428571428571427,
+  "narration_max_sec": 100.0,
+  "provider": "agent",
+  "error": null,
+  "translation": null,
+  "credit_quote": {
+   "credits": 7,
+   "max_credits": 9,
+   "ai_chars": 132
+  },
+  "start_translate": null
+ },
+ "applied_format": "auto"
+}

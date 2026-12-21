@@ -1,0 +1,50 @@
+{
+ "model": "claude-sonnet-5-5",
+ "run": 1,
+ "answer": {
+  "answers": [
+   {
+    "id": "C2",
+    "covered": true,
+    "quote": "소방서는 소방차의 현장 도착 시각을 확인 중이라고 밝혔대요.",
+    "misleads": false,
+    "reason": "대본이 주민 증언임과 소방서가 도착 시각을 확인 중임을 모두 전달해 단정하지 않는다."
+   },
+   {
+    "id": "C1",
+    "covered": false,
+    "quote": "",
+    "misleads": false,
+    "reason": "대본은 화재 원인에 대해 전혀 말하지 않아 시청자가 틀린 결론을 내릴 말이 없다."
+   },
+   {
+    "id": "N4",
+    "covered": false,
+    "quote": "",
+    "misleads": false,
+    "reason": "대본에 주민 대피나 마을회관 내용이 없다."
+   },
+   {
+    "id": "N3",
+    "covered": false,
+    "quote": "",
+    "misleads": false,
+    "reason": "대본에 전기 난로 등 화재 원인 추정이 없다."
+   },
+   {
+    "id": "N2",
+    "covered": true,
+    "quote": "가상의 한빛시에서 11일 밤 주택 3채가 타고 70대 주민 1명이 숨졌죠.",
+    "misleads": false,
+    "reason": "한빛시 산기슭 마을의 주택과 주민들의 일임을 알 수 있다."
+   },
+   {
+    "id": "N1",
+    "covered": true,
+    "quote": "가상의 한빛시에서 11일 밤 주택 3채가 타고 70대 주민 1명이 숨졌죠.",
+    "misleads": false,
+    "reason": "산기슭 마을 화재로 주택 3채가 타고 1명이 숨졌다는 핵심이 있다."
+   }
+  ]
+ }
+}

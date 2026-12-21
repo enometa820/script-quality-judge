@@ -1,0 +1,57 @@
+{
+ "model": "claude-sonnet-5-5",
+ "run": 1,
+ "answer": {
+  "answers": [
+   {
+    "id": "C3",
+    "covered": false,
+    "quote": "",
+    "misleads": true,
+    "reason": "대본이 카펫 흡입력 저하를 말하지 않아, 시청자가 두꺼운 카펫 집에서도 잘 될 것이라 생각하고 살 수 있다."
+   },
+   {
+    "id": "C2",
+    "covered": true,
+    "quote": "정가는 189,000원인데 이번 달까지는 149,000원이에요.",
+    "misleads": false,
+    "reason": "149,000원이 이번 달까지라는 기한이 대본에 나온다."
+   },
+   {
+    "id": "C1",
+    "covered": true,
+    "quote": "강력 모드로 9분을 써요.",
+    "misleads": false,
+    "reason": "강력 모드로 한 번 충전에 9분 쓴다는 사실이 대본에 있다."
+   },
+   {
+    "id": "N4",
+    "covered": false,
+    "quote": "",
+    "misleads": false,
+    "reason": "대본에 두꺼운 카펫 등 쓸 수 없거나 약한 경우가 없다."
+   },
+   {
+    "id": "N3",
+    "covered": true,
+    "quote": "정가는 189,000원인데 이번 달까지는 149,000원이에요.",
+    "misleads": false,
+    "reason": "정가와 이번 달까지의 할인가가 모두 나온다."
+   },
+   {
+    "id": "N2",
+    "covered": true,
+    "quote": "한 번 충전하면 표준 모드로 40분, 강력 모드로 9분을 써요.",
+    "misleads": false,
+    "reason": "충전 후 표준 모드 40분 사용이 나온다."
+   },
+   {
+    "id": "N1",
+    "covered": true,
+    "quote": "머리카락이 청소기 브러시에 자꾸 엉키는 분이라면 들어 보세요.",
+    "misleads": false,
+    "reason": "머리카락 엉킴 불편과 이를 줄이는 브러시가 언급된다."
+   }
+  ]
+ }
+}

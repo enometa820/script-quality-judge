@@ -1,0 +1,114 @@
+{
+ "id": "s035",
+ "kind": "news",
+ "style": "정책",
+ "round": 3,
+ "source_text": "1기 신도시(일산, 분당, 평촌, 중동, 산본) 정비사업의 특별정비구역 지정 가능물량이 약 9만 9000호로 대폭 확대된다. 국토교통부는 경기도와 고양특례시, 성남시, 안양시, 부천시, 군포시 등 관할 지방정부와 주택수급협의체 회의를 열어 2027년도 특별정비구역 지정 가능물량을 확정했다고 21일 밝혔다. 국토부는 지난해 9.7대책을 통해 이주여력을 감안하여 지역별 기본계획에 명시된 단계적 추진계획 상 연도별 물량을 초과한 특별정비구역 지정을 허용하기로 한 바 있고, 올해부터 지역별 이주여력을 고려해 지정 가능물량 상한을 산정하고 있다. 경기도 성남 분당구 아파트 일대 모습. 2024.5.22. (ⓒ뉴스1, 무단 전재-재배포 금지) 특히 신속한 주택공급과 안정적인 이주를 위한 이주지원 방안의 일환으로 정비사업 추진기간과 생활권별 주택수급 여건 등을 종합적으로 고려해 지정 가능물량 산정 방식을 검토했다. 이번 회의에서 확정한 2027년 지정 가능물량은 9만 9017호로, 기본계획상 물량인 2만 2486호보다 약 7만 7000호 늘었다. 지역별로는 성남 분당이 1만 5420호, 고양 일산이 3만 1012호, 안양 평촌이 1만 3762호, 부천 중동이 2만 3568호, 군포 산본이 1만 5255호다. 이는 2026년도 특별정비구역 지정 가능물량인 약 7만 가구보다 약 2만 9000가구 늘어난 것으로, 1기 신도시 전반에서 2029년 이후 주택공급량이 늘어나는 추세를 반영했다. 특별정비구역 지정물량은 이주시점인 구역 지정 후 3~5년에 구역 인근 생활권에서 입주할 수 있는 주택공급량의 영향을 크게 받는다. 이에 따라 특별정비구역 지정을 기다리는 많은 단지가 당초 일정보다 더 빠르게 정비절차에 돌입할 수 있을 것으로 예상된다. 이번 회의에서 각 지방정부는 신도시 정비를 차질 없이 추진하고 신속한 주택공급과 관련한 가시적 성과를 내기 위한 향후 추진계획을 공유했다. 고양특례시는 백송마을(2732호) 지정을 완료했으며, 2027년 초 후곡마을(2564호)과 강촌·백마(2906호)를 추가 지정하고 문촌·후곡 등 1만 5000호 규모의 후속 특별정비구역 지정도 속도감 있게 진행할 계획이다. 성남시는 사전에 공표한 대로 5개 구역(1만 3429호)의 지정을 완료한 후, 이번에 발표된 가능물량에 따라 2027년도 특별정비구역 지정도 차질 없이 진행할 예정이다. 안양시는 지정이 완료된 3개 선도지구(5460호)의 통합심의 등 후속절차를 2027년에 진행하고, 6개 후속지구(1만 4102호)의 지정·고시는 기본계획 변경 후 신속히 마무리할 예정이다.",
+ "source_license": "공공누리 제1유형(텍스트)",
+ "source_url": "https://www.korea.kr/news/policyNewsView.do?newsId=148978399",
+ "requested_format": "자동",
+ "start_params": {
+  "auto": {
+   "enabled": true,
+   "checkpoints": [
+    "script",
+    "render"
+   ],
+   "publish_msn": null,
+   "auto_publish": false,
+   "publish_warn": false,
+   "publish_tiktok": null,
+   "publish_youtube": null,
+   "publish_instagram": null
+  },
+  "voice": {
+   "model": "supertonic-3",
+   "speed": 1.1,
+   "steps": null,
+   "voice": "F1",
+   "language": null,
+   "provider": "internal",
+   "voice_id": null,
+   "speed_mode": null,
+   "cut_silence": false,
+   "voice_style": null,
+   "instructions": null,
+   "auto_audio_tags": false,
+   "inter_section_gap_ms": null,
+   "trim_section_silence": false
+  },
+  "watermark": null,
+  "script_llm": null,
+  "target_sec": 35,
+  "title_font": null,
+  "script_mode": "rewrite",
+  "caption_font": null,
+  "script_format": null,
+  "subject_layer": null,
+  "visual_source": "video",
+  "compose_format": "recommend",
+  "hook_intensity": "medium",
+  "verbatim_split": "sentence",
+  "wide_image_fit": "cover",
+  "prompt_override": null,
+  "reading_suggest": false,
+  "template_inputs": null,
+  "captions_enabled": null,
+  "render_preset_id": null,
+  "use_source_media": true,
+  "caption_highlight": null,
+  "reuse_source_media": false,
+  "compose_format_requested": null
+ },
+ "target_sec": 35,
+ "applied_format": "auto",
+ "collected_at": "2026-12-22 04:14:25",
+ "script": {
+  "id": "7638a902-92dd-4037-9f90-6cde7ca707f6",
+  "text_source_id": "aa0a0b35-1e24-41f7-9848-a101837d9e61",
+  "status": "draft",
+  "full_text": "1기 신도시 정비구역 지정에는 이사 갈 집의 물량도 중요해요. 2027년 특별정비구역 지정 가능물량은 9만 9017호로 늘어납니다. 2029년 이후 주택공급량이 늘어나는 추세를 반영한 것이죠. 많은 단지가 당초 일정보다 빠르게 정비절차에 돌입할 것으로 예상된대요.",
+  "sections": [
+   {
+    "role": "hook",
+    "text": "1기 신도시 정비구역 지정에는 이사 갈 집의 물량도 중요해요.",
+    "estimated_sec": 6.1,
+    "ungrounded_numbers": [],
+    "ungrounded_facts": []
+   },
+   {
+    "role": "point",
+    "text": "2027년 특별정비구역 지정 가능물량은 9만 9017호로 늘어납니다.",
+    "estimated_sec": 6.3,
+    "ungrounded_numbers": [],
+    "ungrounded_facts": []
+   },
+   {
+    "role": "point",
+    "text": "2029년 이후 주택공급량이 늘어나는 추세를 반영한 것이죠.",
+    "estimated_sec": 5.6,
+    "ungrounded_numbers": [],
+    "ungrounded_facts": []
+   },
+   {
+    "role": "cta",
+    "text": "많은 단지가 당초 일정보다 빠르게 정비절차에 돌입할 것으로 예상된대요.",
+    "estimated_sec": 7.1,
+    "ungrounded_numbers": [],
+    "ungrounded_facts": []
+   }
+  ],
+  "estimated_duration_sec": 25.2,
+  "narration_sec": 20.571428571428573,
+  "narration_max_sec": 100.0,
+  "provider": "agent",
+  "error": null,
+  "translation": null,
+  "credit_quote": {
+   "credits": 7,
+   "max_credits": 9,
+   "ai_chars": 116
+  },
+  "start_translate": null
+ }
+}

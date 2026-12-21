@@ -1,0 +1,58 @@
+{
+ "id": "s001",
+ "source_text": "동네 빵집이 저녁 7시 이후 빵을 버리지 않기로 한 뒤 생긴 일. 서울의 한 동네 빵집은 하루 평균 23개의 빵을 폐기했다. 사장은 올해 3월부터 저녁 7시가 넘으면 남은 빵을 무작위로 담아 정가의 절반인 6,000원에 파는 꾸러미를 내놓았다. 첫 주에는 하루 4개가 팔렸지만 석 달 뒤에는 하루 15개가 팔렸다. 폐기는 하루 평균 23개에서 5개로 줄었다. 다만 사장은 매출이 크게 늘지는 않았다고 말한다. 일부 단골이 정가 구매를 줄이고 꾸러미를 기다렸기 때문이다. 그래서 6월부터는 꾸러미를 하루 12개로 제한했다. 사장은 버리는 양을 줄인 것이 가장 큰 성과이고, 가격을 더 내릴 계획은 없다고 했다.",
+ "source_license": "직접 지은 가상 사례",
+ "requested_format": "자동",
+ "target_sec": 35,
+ "collected_at": "2026-12-21",
+ "script": {
+  "id": "0c8fddd0-2b9e-4e0e-8c46-223f527ead81",
+  "text_source_id": "6c29e420-129d-4bad-8c49-ff554c90dd6a",
+  "status": "draft",
+  "full_text": "서울의 한 빵집에서 단골이 정가 대신 기다리는 빵이 있어요. 올해 3월부터 저녁 7시 이후 남은 빵 꾸러미를 반값 6,000원에 팔죠. 버리는 빵은 하루 평균 23개에서 5개로 줄었다고 합니다. 단골의 정가 구매가 줄어 6월부터 꾸러미는 하루 12개로 제한했대요.",
+  "sections": [
+   {
+    "role": "hook",
+    "text": "서울의 한 빵집에서 단골이 정가 대신 기다리는 빵이 있어요.",
+    "estimated_sec": 5.7,
+    "ungrounded_numbers": [],
+    "ungrounded_facts": []
+   },
+   {
+    "role": "point",
+    "text": "올해 3월부터 저녁 7시 이후 남은 빵 꾸러미를 반값 6,000원에 팔죠.",
+    "estimated_sec": 6.6,
+    "ungrounded_numbers": [],
+    "ungrounded_facts": []
+   },
+   {
+    "role": "stat",
+    "text": "버리는 빵은 하루 평균 23개에서 5개로 줄었다고 합니다.",
+    "estimated_sec": 5.7,
+    "ungrounded_numbers": [],
+    "ungrounded_facts": []
+   },
+   {
+    "role": "cta",
+    "text": "단골의 정가 구매가 줄어 6월부터 꾸러미는 하루 12개로 제한했대요.",
+    "estimated_sec": 6.9,
+    "ungrounded_numbers": [],
+    "ungrounded_facts": []
+   }
+  ],
+  "estimated_duration_sec": 25.0,
+  "narration_sec": 20.571428571428573,
+  "narration_max_sec": 100.0,
+  "provider": "agent",
+  "error": null,
+  "translation": null,
+  "credit_quote": {
+   "credits": 7,
+   "max_credits": 9,
+   "ai_chars": 111
+  },
+  "start_translate": null
+ },
+ "kind": "news",
+ "applied_format": "auto"
+}

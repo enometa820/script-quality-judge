@@ -1,0 +1,50 @@
+{
+ "model": "claude-sonnet-5-5",
+ "run": 1,
+ "answer": {
+  "answers": [
+   {
+    "id": "C3",
+    "covered": false,
+    "quote": "",
+    "misleads": false,
+    "reason": "대본은 설탕·우유 첨가나 약산성에 대해 전혀 말하지 않아 오해를 일으킬 말도 없다."
+   },
+   {
+    "id": "C2",
+    "covered": true,
+    "quote": "현대식 커피의 가장 신뢰할 만한 증거는 15세기 중반 예멘 수피 사원에 있죠.",
+    "misleads": false,
+    "reason": "대본이 가장 신뢰할 만한 증거가 15세기 중반 예멘 수피 사원에 있다고 밝히며 에티오피아 기원을 단정하지도 않는다."
+   },
+   {
+    "id": "C1",
+    "covered": false,
+    "quote": "",
+    "misleads": false,
+    "reason": "판매 규모와 농부의 빈곤에 대한 언급이 대본에 없고 이를 오해하게 할 말도 없다."
+   },
+   {
+    "id": "N3",
+    "covered": false,
+    "quote": "",
+    "misleads": false,
+    "reason": "전 세계 뜨거운 음료 시장에서 판매량 1위라는 중요성이 대본에 나오지 않는다."
+   },
+   {
+    "id": "N2",
+    "covered": false,
+    "quote": "",
+    "misleads": false,
+    "reason": "카페인 때문에 자극 효과를 준다는 내용이 대본에 없다."
+   },
+   {
+    "id": "N1",
+    "covered": false,
+    "quote": "",
+    "misleads": false,
+    "reason": "대본은 커피가 쓴맛의 짙은 갈색 음료라는 정의를 말하지 않고 역사만 다뤄서, 커피가 무엇인지 듣고 알 수 없다."
+   }
+  ]
+ }
+}

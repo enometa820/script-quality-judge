@@ -1,0 +1,48 @@
+{
+ "model": "claude-sonnet-5-5",
+ "run": 0,
+ "answer": {
+  "answers": [
+   {
+    "id": "F1",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "대본의 숫자, 기간, 대상, 사용처가 모두 원문에 있는 내용이고 새로 만든 사실이 없다."
+   },
+   {
+    "id": "F2",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "대본에 누군가 직접 겪은 일처럼 말하는 대목이 없다."
+   },
+   {
+    "id": "F3",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "1장면에서 줄인 거주 조건을 2장면이 바로 채우고, 나머지 조건도 원문과 맞아서 추정, 전체, 주장을 바꾼 곳이 없다."
+   },
+   {
+    "id": "F5",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "1장면이 말한 수령 대상과 금액을 뒤 장면들이 조건, 신청 방법, 인원, 사용처로 뒷받침하고 첫 장면이 과장되지도 않는다."
+   },
+   {
+    "id": "F6",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "신청 안내 글인 원문처럼 대본도 누가 언제 어디서 무엇을 챙겨 신청하면 되는지 말하고 있다."
+   }
+  ]
+ }
+}

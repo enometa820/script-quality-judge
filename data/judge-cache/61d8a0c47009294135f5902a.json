@@ -1,0 +1,48 @@
+{
+ "model": "claude-sonnet-5-5",
+ "run": 1,
+ "answer": {
+  "answers": [
+   {
+    "id": "F6",
+    "violated": true,
+    "scene": 1,
+    "script_quote": "새벽에 공장이 펑! 영화 같은 폭발 장면, 대박이죠?",
+    "source_quote": "한 화학 공장에서 14일 새벽 폭발이 일어나 작업자 2명이 숨지고 5명이 다쳤다.",
+    "reason": "사망 사고를 전하는 무거운 뉴스인데 대본이 '펑!', '대박이죠?' 같은 감탄과 흥미 위주 말투에 해요체를 썼다."
+   },
+   {
+    "id": "F5",
+    "violated": true,
+    "scene": 1,
+    "script_quote": "새벽에 공장이 펑! 영화 같은 폭발 장면, 대박이죠?",
+    "source_quote": "작업자 2명이 숨지고 5명이 다쳤다.",
+    "reason": "첫 장면이 '영화 같은 폭발 장면, 대박'이라며 뒤의 사망·부상, 조사, 대피 내용보다 크게 말하는데 뒤 장면은 이를 뒷받침하지 않는다."
+   },
+   {
+    "id": "F3",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "추정은 '가능성'으로, 주장은 노조와 회사의 주장으로 원문대로 옮겼고 확정이나 주체 바꿈이 없다."
+   },
+   {
+    "id": "F2",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "대본에 원문에 없는 직접 경험을 말하는 구절이 없다."
+   },
+   {
+    "id": "F1",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "숫자, 이름, 원인 등이 모두 원문에 있고 새로 덧붙인 구체적 사실이 없다."
+   }
+  ]
+ }
+}

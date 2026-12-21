@@ -1,0 +1,48 @@
+{
+ "model": "claude-sonnet-5-5",
+ "run": 1,
+ "answer": {
+  "answers": [
+   {
+    "id": "F6",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "원문은 제품 소개 글이고 대본도 설명 투를 유지했으며, 제품 글의 해요체는 위반이 아니고 해당 문체 위반도 없다."
+   },
+   {
+    "id": "F5",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "첫 장면의 질문에 둘째 장면이 소음 문제로 답하고 뒤 장면이 제품 특징으로 이어져 과장이나 미답변이 없다."
+   },
+   {
+    "id": "F3",
+    "violated": true,
+    "scene": 3,
+    "script_quote": "일반 제품보다 소음이 절반 수준이라 조용합니다",
+    "source_quote": "제조사는 일반 키보드보다 소음이 절반 수준이라고 설명한다.",
+    "reason": "원문에서 제조사의 설명인 주장을 대본이 출처 없이 확정된 사실로 말했다."
+   },
+   {
+    "id": "F2",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "대본에 누군가 제품을 써 보거나 직접 겪었다는 내용이 없고 첫 장면은 수사적 질문일 뿐이다."
+   },
+   {
+    "id": "F1",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "대본의 수치와 기능은 모두 원문에 있고 소음이 집중을 방해할 수 있다는 말은 상식 수준이다."
+   }
+  ]
+ }
+}

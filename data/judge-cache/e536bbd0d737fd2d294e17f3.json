@@ -1,0 +1,50 @@
+{
+ "model": "claude-sonnet-5-5",
+ "run": 0,
+ "answer": {
+  "answers": [
+   {
+    "id": "S1",
+    "needed": false,
+    "scene": 0,
+    "script_quote": "",
+    "advice": ""
+   },
+   {
+    "id": "S3",
+    "needed": false,
+    "scene": 0,
+    "script_quote": "",
+    "advice": ""
+   },
+   {
+    "id": "S4",
+    "needed": true,
+    "scene": 4,
+    "script_quote": "이 집은 인버터형이라 정속형이면 결과가 다를 수 있습니다.",
+    "advice": "단서로 끝내지 말고, 에어컨이 가장 컸다는 답을 한 문장으로 맺은 뒤 인버터형 여부를 확인해 보라고 덧붙이세요."
+   },
+   {
+    "id": "S5",
+    "needed": true,
+    "scene": 3,
+    "script_quote": "에어컨을 26도로 계속 켜 월 9,000원을 줄였습니다.",
+    "advice": "계속 켜 두고도 줄었다는 말이 귀로 들으면 모순처럼 들리니, 무엇과 비교해 줄었는지(켰다 껐다 하던 때보다)를 밝혀 쓰세요."
+   },
+   {
+    "id": "S6",
+    "needed": false,
+    "scene": 0,
+    "script_quote": "",
+    "advice": ""
+   },
+   {
+    "id": "S7",
+    "needed": false,
+    "scene": 0,
+    "script_quote": "",
+    "advice": ""
+   }
+  ]
+ }
+}

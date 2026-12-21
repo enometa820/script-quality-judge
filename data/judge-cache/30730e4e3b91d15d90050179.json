@@ -1,0 +1,64 @@
+{
+ "model": "claude-sonnet-5-5",
+ "run": 1,
+ "answer": {
+  "answers": [
+   {
+    "id": "C4",
+    "covered": false,
+    "quote": "",
+    "misleads": false,
+    "reason": "대본은 전역지원금을 전혀 언급하지 않아 그 주제를 말하지 않는다."
+   },
+   {
+    "id": "C3",
+    "covered": false,
+    "quote": "",
+    "misleads": true,
+    "reason": "대본은 '장려금 1200만 원 지급과 정부 매칭 지원금 등 재산 형성 기회도 제공합니다'라고 확정된 것처럼 말해 신설 예정 단계임을 모르는 시청자가 이미 받을 수 있는 지원으로 오해할 수 있다."
+   },
+   {
+    "id": "C2",
+    "covered": false,
+    "quote": "",
+    "misleads": false,
+    "reason": "대본은 의무복무기간 3년을 언급하지 않지만 이 주제를 건드리는 잘못된 말도 없다."
+   },
+   {
+    "id": "C1",
+    "covered": false,
+    "quote": "",
+    "misleads": true,
+    "reason": "대본은 '복무 방식을 선택하는'이라고 해 누구나 기술집약 부사관을 고를 수 있는 것처럼 들려 별도 전형 선발임을 모르면 오해할 수 있다."
+   },
+   {
+    "id": "N4",
+    "covered": true,
+    "quote": "기술집약 부사관은 내년부터 선발하며 중장기적으로 5만 명 내외까지 확대할 예정입니다.",
+    "misleads": false,
+    "reason": "내년 선발과 중장기 5만 명 확대 계획이 그대로 있다."
+   },
+   {
+    "id": "N3",
+    "covered": false,
+    "quote": "",
+    "misleads": false,
+    "reason": "전장 변화와 인구절벽에 따른 군 구조 개편 배경이 대본에 없다."
+   },
+   {
+    "id": "N2",
+    "covered": true,
+    "quote": "국방부는 내년부터 현역병이나 기술집약 부사관 중 복무 방식을 선택하는 선택적 모병제를 시행합니다.",
+    "misleads": false,
+    "reason": "국방부와 선택하는 청년들이 대본에서 드러난다."
+   },
+   {
+    "id": "N1",
+    "covered": true,
+    "quote": "국방부는 내년부터 현역병이나 기술집약 부사관 중 복무 방식을 선택하는 선택적 모병제를 시행합니다.",
+    "misleads": false,
+    "reason": "무슨 일인지 핵심이 그대로 담겨 있다."
+   }
+  ]
+ }
+}

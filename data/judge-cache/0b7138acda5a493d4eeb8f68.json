@@ -1,0 +1,36 @@
+{
+ "model": "claude-sonnet-5-5",
+ "run": 0,
+ "answer": {
+  "answers": [
+   {
+    "id": "S1",
+    "needed": false,
+    "scene": 0,
+    "script_quote": "",
+    "advice": ""
+   },
+   {
+    "id": "S3",
+    "needed": false,
+    "scene": 0,
+    "script_quote": "",
+    "advice": ""
+   },
+   {
+    "id": "S4",
+    "needed": false,
+    "scene": 0,
+    "script_quote": "",
+    "advice": ""
+   },
+   {
+    "id": "S5",
+    "needed": true,
+    "scene": 3,
+    "script_quote": "글쓴이가 손잡이의 고양이 스티커를 설명하자 여섯 번째 우산에서 발견됐습니다.",
+    "advice": "매 장면 반복되는 '글쓴이는/가'를 빼고 '고양이 스티커를 말하자 여섯 번째 우산에서 찾았어요'처럼 누가 찾았는지 분명한 능동형 짧은 문장으로 바꾼다."
+   }
+  ]
+ }
+}

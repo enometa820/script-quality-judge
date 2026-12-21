@@ -1,0 +1,64 @@
+{
+ "model": "claude-sonnet-5-5",
+ "run": 0,
+ "answer": {
+  "answers": [
+   {
+    "id": "N1",
+    "covered": true,
+    "quote": "내년 집단기초연구에 총 4693억 원을 투입해 신규 과제 142개를 포함한 총 505개 과제를 지원합니다.",
+    "misleads": false,
+    "reason": "무슨 일인지 대본에 직접 나와 있다."
+   },
+   {
+    "id": "N2",
+    "covered": true,
+    "quote": "정부가 기초연구 사업의 체계를 대대적으로 개편하며 새로운 연구 트랙을 도입했어요.",
+    "misleads": false,
+    "reason": "정부가 주체임을 알 수 있고 선도연구센터·미래연구센터도 언급되어 누구의 일인지 알 수 있다."
+   },
+   {
+    "id": "N3",
+    "covered": true,
+    "quote": "기초 연구가 새로운 미래를 만들어가는 원동력이 될 것이라고 설명했습니다.",
+    "misleads": false,
+    "reason": "기초연구가 미래의 원동력이라는 배경 이유가 있다."
+   },
+   {
+    "id": "N4",
+    "covered": false,
+    "quote": "",
+    "misleads": false,
+    "reason": "21일부터 공모가 시작된다는 다음 일정이 대본에 없다."
+   },
+   {
+    "id": "C1",
+    "covered": true,
+    "quote": "신규 과제 142개를 포함한 총 505개 과제를 지원합니다.",
+    "misleads": false,
+    "reason": "142개가 신규이고 505개가 그를 포함한 총 과제라는 구분을 알 수 있다."
+   },
+   {
+    "id": "C2",
+    "covered": false,
+    "quote": "",
+    "misleads": false,
+    "reason": "개편은 언급하나 새 선정평가 방식 도입은 없고, 틀린 결론을 낼 말도 없다."
+   },
+   {
+    "id": "C3",
+    "covered": false,
+    "quote": "",
+    "misleads": false,
+    "reason": "국가연구소 내용이 대본에 전혀 없어 오해를 부를 말도 없다."
+   },
+   {
+    "id": "C4",
+    "covered": false,
+    "quote": "",
+    "misleads": false,
+    "reason": "심화형 지역대학 비율이 대본에 없고 이 주제를 말하지 않는다."
+   }
+  ]
+ }
+}

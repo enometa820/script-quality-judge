@@ -1,0 +1,48 @@
+{
+ "model": "claude-sonnet-5-5",
+ "run": 0,
+ "answer": {
+  "answers": [
+   {
+    "id": "F1",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "대본의 날짜, 인명 피해, 원인 조사, 노조와 회사의 주장은 모두 원문에 있는 내용이고 새로 덧붙인 사실이 없다."
+   },
+   {
+    "id": "F2",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "누군가 직접 겪은 일로 바꾼 표현이 없다."
+   },
+   {
+    "id": "F3",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "원인은 '가능성'으로, 노조와 회사의 말은 '주장'과 '반박'으로 원문대로 옮겼다."
+   },
+   {
+    "id": "F5",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "첫 장면의 폭발과 사상자 사실을 뒤 장면의 원인 조사와 노조·회사 공방이 이어받아 뒷받침하며, 첫 장면이 과장되지 않았다."
+   },
+   {
+    "id": "F6",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "사망 사고를 전하는 뉴스인데 대본은 '~했습니다' 같은 합니다체로 차분하게 전하며 농담이나 해요체가 없다."
+   }
+  ]
+ }
+}

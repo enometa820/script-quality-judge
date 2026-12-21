@@ -1,0 +1,36 @@
+{
+ "model": "claude-sonnet-5-5",
+ "run": 0,
+ "answer": {
+  "answers": [
+   {
+    "id": "S1",
+    "needed": false,
+    "scene": 0,
+    "script_quote": "",
+    "advice": ""
+   },
+   {
+    "id": "S3",
+    "needed": true,
+    "scene": 5,
+    "script_quote": "글쓴이는 연봉을 낮추지 않았고 결국 입사를 포기했습니다.",
+    "advice": "이 이야기가 듣는 사람의 연봉 협상이나 이직에 어떤 시사점을 주는지 한 문장으로 덧붙이세요."
+   },
+   {
+    "id": "S4",
+    "needed": false,
+    "scene": 0,
+    "script_quote": "",
+    "advice": ""
+   },
+   {
+    "id": "S5",
+    "needed": false,
+    "scene": 0,
+    "script_quote": "",
+    "advice": ""
+   }
+  ]
+ }
+}

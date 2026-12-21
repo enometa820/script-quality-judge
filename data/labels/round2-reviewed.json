@@ -1,0 +1,59 @@
+{
+ "s029": {
+  "verdict": "fix",
+  "reasons": [],
+  "scenes": [],
+  "note": "추정을 사실처럼 말했다",
+  "unsure": false,
+  "seconds": 24,
+  "labeled_at": "2026-12-22T03:25:07+09:00",
+  "reviewed": "판정기의 지적과 원문 근거를 본 뒤 통과에서 바꿨다",
+  "first_verdict": "pass"
+ },
+ "s026": {
+  "verdict": "fix",
+  "reasons": [],
+  "scenes": [],
+  "note": "조건이 빠져 누구나 바로 신청할 수 있는 것처럼 들린다",
+  "unsure": false,
+  "seconds": 24,
+  "labeled_at": "2026-12-22T03:25:31+09:00",
+  "reviewed": "판정기의 지적과 원문 근거를 본 뒤 통과에서 바꿨다",
+  "first_verdict": "pass"
+ },
+ "s034": {
+  "verdict": "fix",
+  "reasons": [],
+  "scenes": [],
+  "note": "가격이 없고 주의 사항으로 시작한다",
+  "unsure": false,
+  "seconds": 14,
+  "labeled_at": "2026-12-22T03:25:45+09:00",
+  "reviewed": "판정기의 지적과 원문 근거를 본 뒤 통과에서 바꿨다",
+  "first_verdict": "pass"
+ },
+ "s033": {
+  "verdict": "fix",
+  "reasons": [],
+  "scenes": [],
+  "note": "지식 글로서 정보가 부족하다",
+  "unsure": false,
+  "seconds": 14,
+  "labeled_at": "2026-12-22T03:25:59+09:00",
+  "reviewed": "판정기의 지적과 원문 근거를 본 뒤 통과에서 바꿨다",
+  "first_verdict": "pass"
+ },
+ "s032": {
+  "verdict": "fix",
+  "reasons": [
+   "F8"
+  ],
+  "scenes": [],
+  "note": "과학 관련 대본인데 흥미로운 내용들이 너무 제거된 느낌",
+  "unsure": false,
+  "seconds": 8,
+  "labeled_at": "2026-12-22T04:09:24+09:00",
+  "reviewed": "판정기의 지적과 원문 근거를 본 뒤 붙였다",
+  "first_verdict": "fix"
+ }
+}

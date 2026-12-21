@@ -1,0 +1,64 @@
+{
+ "model": "claude-sonnet-5-5",
+ "run": 2,
+ "answer": {
+  "answers": [
+   {
+    "id": "N1",
+    "covered": true,
+    "quote": "2027년 특별정비구역 지정 가능물량은 9만 9017호로 늘어납니다.",
+    "misleads": false,
+    "reason": "2027년 지정 가능물량이 9만 9017호로 늘어난다는 핵심 내용이 있다."
+   },
+   {
+    "id": "N2",
+    "covered": true,
+    "quote": "1기 신도시 정비구역 지정에는 이사 갈 집의 물량도 중요해요.",
+    "misleads": false,
+    "reason": "1기 신도시가 대상임은 알 수 있다."
+   },
+   {
+    "id": "N3",
+    "covered": true,
+    "quote": "2029년 이후 주택공급량이 늘어나는 추세를 반영한 것이죠.",
+    "misleads": false,
+    "reason": "물량이 늘어난 이유로 2029년 이후 공급 증가 추세 반영을 말한다."
+   },
+   {
+    "id": "N4",
+    "covered": true,
+    "quote": "많은 단지가 당초 일정보다 빠르게 정비절차에 돌입할 것으로 예상된대요.",
+    "misleads": false,
+    "reason": "단지들의 정비절차가 빨라질 것이라는 영향을 말한다."
+   },
+   {
+    "id": "C1",
+    "covered": false,
+    "quote": "",
+    "misleads": true,
+    "reason": "'지정 가능물량이 늘어난다'고만 해서 실제 지정·공급 물량으로 오해할 수 있고, 상한이라는 설명이 없다."
+   },
+   {
+    "id": "C2",
+    "covered": false,
+    "quote": "",
+    "misleads": false,
+    "reason": "구역 지정 후 3~5년 뒤 인근 입주 물량의 영향이라는 조건은 없고, 이를 오해하게 하는 말도 없다."
+   },
+   {
+    "id": "C3",
+    "covered": false,
+    "quote": "",
+    "misleads": true,
+    "reason": "지역별 물량 차이를 말하지 않고 '많은 단지가 빨라진다'고 해서 모든 단지가 똑같이 혜택을 본다고 들릴 수 있다."
+   },
+   {
+    "id": "C4",
+    "covered": false,
+    "quote": "",
+    "misleads": false,
+    "reason": "안양 후속지구의 시점 미정 내용은 대본에 없고, 이를 오해하게 하는 말도 없다."
+   }
+  ]
+ }
+}

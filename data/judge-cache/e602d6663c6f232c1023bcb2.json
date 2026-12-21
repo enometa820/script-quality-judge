@@ -1,0 +1,36 @@
+{
+ "model": "claude-sonnet-5-5",
+ "run": 0,
+ "answer": {
+  "answers": [
+   {
+    "id": "S1",
+    "needed": true,
+    "scene": 1,
+    "script_quote": "군 복무를 통해 미래 설계를 돕는 방식이 도입되면서 청년들의 선택권이 달라져요.",
+    "advice": "'방식'과 '선택권이 달라져요'처럼 막연한 말 대신 '내년부터 군 복무를 현역병과 기술 부사관 중에서 고를 수 있어요'처럼 무엇이 바뀌는지 바로 말하세요."
+   },
+   {
+    "id": "S3",
+    "needed": false,
+    "scene": 0,
+    "script_quote": "",
+    "advice": ""
+   },
+   {
+    "id": "S4",
+    "needed": false,
+    "scene": 0,
+    "script_quote": "",
+    "advice": ""
+   },
+   {
+    "id": "S5",
+    "needed": true,
+    "scene": 2,
+    "script_quote": "복무 방식을 선택하는 선택적 모병제를 시행합니다",
+    "advice": "'선택하는 선택적'이 겹쳐 귀에 거슬리니 '복무 방식을 고를 수 있는 선택적 모병제를 시행합니다'로 바꾸세요."
+   }
+  ]
+ }
+}

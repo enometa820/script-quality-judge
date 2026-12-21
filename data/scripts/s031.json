@@ -1,0 +1,121 @@
+{
+ "id": "s031",
+ "kind": "community",
+ "style": "경험담",
+ "round": 2,
+ "source_text": "중고 거래로 자전거를 팔았다. 사러 온 분이 초등학생 딸을 데려왔는데, 아이가 자전거를 보자마자 색이 마음에 안 든다고 울었다. 아버님이 난처해하며 5천 원만 깎아 달라고 했다. 나는 깎아 주는 대신 집에 있던 스프레이 페인트를 꺼내 왔다. 아이가 고른 하늘색으로 그 자리에서 같이 칠했다. 한 시간이 걸렸고 내 손톱은 지금도 하늘색이다. 값은 제값을 받았다. 며칠 뒤 아이가 자전거 타는 사진이 문자로 왔다. 내가 판 물건 중에 제일 잘 판 것 같다.",
+ "source_license": "직접 지은 가상 사례",
+ "source_url": null,
+ "requested_format": "자동",
+ "start_params": {
+  "auto": {
+   "enabled": true,
+   "checkpoints": [
+    "script",
+    "render"
+   ],
+   "publish_msn": null,
+   "auto_publish": false,
+   "publish_warn": false,
+   "publish_tiktok": null,
+   "publish_youtube": null,
+   "publish_instagram": null
+  },
+  "voice": {
+   "model": "supertonic-3",
+   "speed": 1.1,
+   "steps": null,
+   "voice": "F1",
+   "language": null,
+   "provider": "internal",
+   "voice_id": null,
+   "speed_mode": null,
+   "cut_silence": false,
+   "voice_style": null,
+   "instructions": null,
+   "auto_audio_tags": false,
+   "inter_section_gap_ms": null,
+   "trim_section_silence": false
+  },
+  "watermark": null,
+  "script_llm": null,
+  "target_sec": 60,
+  "title_font": null,
+  "script_mode": "rewrite",
+  "caption_font": null,
+  "script_format": null,
+  "subject_layer": null,
+  "visual_source": "video",
+  "compose_format": "recommend",
+  "hook_intensity": "medium",
+  "verbatim_split": "sentence",
+  "wide_image_fit": "cover",
+  "prompt_override": null,
+  "reading_suggest": false,
+  "template_inputs": null,
+  "captions_enabled": null,
+  "render_preset_id": null,
+  "use_source_media": true,
+  "caption_highlight": null,
+  "reuse_source_media": false,
+  "compose_format_requested": null
+ },
+ "target_sec": 60,
+ "applied_format": "auto",
+ "collected_at": "2026-12-22 03:07:08",
+ "script": {
+  "id": "a6b479fb-023f-4fe6-9725-e5175b9dc0a1",
+  "text_source_id": "b01d17a6-f93d-4093-928f-5944d5ce4e67",
+  "status": "draft",
+  "full_text": "자전거를 사러 온 초등학생이 마음에 안 든다며 울기 시작했어요. 글쓴이는 중고 거래를 통해 자전거를 팔려고 준비 중이었습니다. 아버지는 난처해하며 단돈 5천 원만 깎아달라고 부탁을 했죠. 글쓴이는 깎아주는 대신 스프레이를 가져와 아이가 원하는 하늘색으로 칠해줬습니다. 며칠 뒤 아이가 자전거를 타는 사진을 보내와서 가장 잘 판 물건이 되었대요.",
+  "sections": [
+   {
+    "role": "hook",
+    "text": "자전거를 사러 온 초등학생이 마음에 안 든다며 울기 시작했어요.",
+    "estimated_sec": 6.2,
+    "ungrounded_numbers": [],
+    "ungrounded_facts": []
+   },
+   {
+    "role": "point",
+    "text": "글쓴이는 중고 거래를 통해 자전거를 팔려고 준비 중이었습니다.",
+    "estimated_sec": 6.2,
+    "ungrounded_numbers": [],
+    "ungrounded_facts": []
+   },
+   {
+    "role": "point",
+    "text": "아버지는 난처해하며 단돈 5천 원만 깎아달라고 부탁을 했죠.",
+    "estimated_sec": 6.1,
+    "ungrounded_numbers": [],
+    "ungrounded_facts": []
+   },
+   {
+    "role": "point",
+    "text": "글쓴이는 깎아주는 대신 스프레이를 가져와 아이가 원하는 하늘색으로 칠해줬습니다.",
+    "estimated_sec": 8.3,
+    "ungrounded_numbers": [],
+    "ungrounded_facts": []
+   },
+   {
+    "role": "cta",
+    "text": "며칠 뒤 아이가 자전거를 타는 사진을 보내와서 가장 잘 판 물건이 되었대요.",
+    "estimated_sec": 7.1,
+    "ungrounded_numbers": [],
+    "ungrounded_facts": []
+   }
+  ],
+  "estimated_duration_sec": 33.9,
+  "narration_sec": 26.857142857142858,
+  "narration_max_sec": 100.0,
+  "provider": "agent",
+  "error": null,
+  "translation": null,
+  "credit_quote": {
+   "credits": 12,
+   "max_credits": 14,
+   "ai_chars": 147
+  },
+  "start_translate": null
+ }
+}

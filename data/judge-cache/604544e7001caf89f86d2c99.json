@@ -1,0 +1,48 @@
+{
+ "model": "claude-sonnet-5-5",
+ "run": 1,
+ "answer": {
+  "answers": [
+   {
+    "id": "F6",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "원문은 백과사전식 설명문이고 대본도 설명 문체를 유지했으며 사망·재난 뉴스나 안내 글이 아니다."
+   },
+   {
+    "id": "F5",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "첫 장면의 기묘한 현상 예고를 2~3장면이 사건의 지평선 너머 물체의 모습으로 뒷받침한다."
+   },
+   {
+    "id": "F3",
+    "violated": true,
+    "scene": 5,
+    "script_quote": "블랙홀은 강력한 중력으로 시공간을 뒤틀어 빛조차 빠져나올 수 없는 영역을 만듭니다.",
+    "source_quote": "일반 상대성이론은 충분히 밀집된 질량이 시공을 뒤틀어 블랙홀을 형성할 수 있음을 예측한다.",
+    "reason": "원문에서 이론이 예측한 가능성(밀집된 질량이 시공을 뒤틀어 블랙홀을 형성)을 대본은 블랙홀이 시공간을 뒤틀어 영역을 만든다는 확정적 사실로 바꿨다."
+   },
+   {
+    "id": "F2",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "대본에 누군가 직접 겪은 경험으로 바뀐 서술이 없다."
+   },
+   {
+    "id": "F1",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "대본의 모든 내용이 원문에 있는 사실이며 새 숫자·이름·원인은 없다."
+   }
+  ]
+ }
+}

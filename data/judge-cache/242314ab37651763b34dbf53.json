@@ -1,0 +1,48 @@
+{
+ "model": "claude-sonnet-5-5",
+ "run": 2,
+ "answer": {
+  "answers": [
+   {
+    "id": "F1",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "대본의 숫자와 사실은 모두 원문에 있고, '가볍게 사용할 수 있다'는 상식 수준의 연결이다."
+   },
+   {
+    "id": "F2",
+    "violated": true,
+    "scene": 1,
+    "script_quote": "안내를 받았습니다",
+    "source_quote": "제조사가 안내한다",
+    "reason": "원문은 제조사가 안내한다고만 했는데 대본은 말하는 사람이 안내를 받은 경험으로 바꿨다."
+   },
+   {
+    "id": "F3",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "추정을 확정으로 바꾼 곳이나 일부를 전체로 바꾼 곳이 없다."
+   },
+   {
+    "id": "F5",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "첫 장면은 카펫에서 흡입력이 떨어진다는 원문 사실을 말할 뿐이고, 크게 말하거나 답 없이 남기는 질문이 아니다."
+   },
+   {
+    "id": "F6",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "원문은 제품 설명 글이고 대본도 합쇼체로 설명하므로 장르를 해치지 않았다."
+   }
+  ]
+ }
+}

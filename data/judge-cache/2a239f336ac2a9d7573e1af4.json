@@ -1,0 +1,64 @@
+{
+ "model": "claude-sonnet-5-5",
+ "run": 2,
+ "answer": {
+  "answers": [
+   {
+    "id": "N1",
+    "covered": true,
+    "quote": "저녁 7시가 넘으면 남은 빵을 담아 반값인 6,000원에 팔았죠.",
+    "misleads": false,
+    "reason": "저녁 7시 이후 남은 빵을 반값 꾸러미로 팔아 폐기를 줄였다는 내용이 있다."
+   },
+   {
+    "id": "N2",
+    "covered": true,
+    "quote": "서울의 한 동네 빵집은 하루 평균 23개의 빵을 버리고 있었어요.",
+    "misleads": false,
+    "reason": "서울의 동네 빵집과 사장의 일임을 알 수 있다."
+   },
+   {
+    "id": "N3",
+    "covered": true,
+    "quote": "하루 평균 23개의 빵을 버리고 있었어요.",
+    "misleads": false,
+    "reason": "하루 23개 폐기라는 문제가 배경으로 나온다."
+   },
+   {
+    "id": "N4",
+    "covered": true,
+    "quote": "석 달 뒤 버리는 빵은 하루 5개로 줄었어요.",
+    "misleads": false,
+    "reason": "폐기 감소와 6월부터 꾸러미를 제한한 후속 조치가 모두 있다."
+   },
+   {
+    "id": "C1",
+    "covered": true,
+    "quote": "매출은 크게 늘지 않았대요.",
+    "misleads": false,
+    "reason": "매출이 크게 늘지 않았다고 직접 말한다."
+   },
+   {
+    "id": "C2",
+    "covered": false,
+    "quote": "",
+    "misleads": true,
+    "reason": "대본은 '모든 단골'이 기다렸다고 해 원문의 '일부 단골'과 달라서, 시청자가 단골 전체가 정가 구매를 중단했다고 오해할 수 있다."
+   },
+   {
+    "id": "C3",
+    "covered": true,
+    "quote": "6월부터 꾸러미를 하루 12개로 제한했고",
+    "misleads": false,
+    "reason": "6월부터 하루 12개로 제한했다고 말한다."
+   },
+   {
+    "id": "C4",
+    "covered": false,
+    "quote": "",
+    "misleads": false,
+    "reason": "가격 인하 계획에 대한 언급이 없고 이 때문에 틀린 결론을 낼 내용도 없다."
+   }
+  ]
+ }
+}

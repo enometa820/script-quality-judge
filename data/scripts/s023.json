@@ -1,0 +1,92 @@
+{
+ "id": "s023",
+ "kind": "news",
+ "source_text": "국방부가 내년부터 '선택적 모병제'를 시행한다고 21일 밝혔다. 이를 통해 청년들의 병역 선택권을 강화한다는 계획이다. '선택적 모병제'는 청년들이 '현역병' 또는 '기술집약 부사관'으로 복무방식을 선택하고, '기술집약 부사관'으로 복무시 군에서 쌓은 경력이 전역 후 미래설계에 도움이 될 수 있도록 설계된 복무제도다. '기술집약 부사관'은 드론, 사이버, 위성 및 최신 무기체계 등 첨단 기술분야 전문성을 갖춘 부사관으로서 별도의 전형을 통해 선발되어 첨단무기 또는 장비를 운용하는 부대를 중심으로 복무할 예정이다. 2026년도 첫 병역판정검사가 시작된 15일 오전 부산 수영구 부산울산지방병무청에서 입영대상자들이 신체검사를 받고 있다. 2026.1.15 (ⓒ뉴스1, 무단 전재-재배포 금지) 국방부는 '선택적 모병제'가 군 복무를 생산적 시간으로 만드는 '청년 중심'의 제도가 되도록 한다는 계획이다. 이를 위해 먼저, '기술집약 부사관'을 선택한 청년들을 군의 첨단 무기체계 및 장비를 운용하고 정비하는 직위에서 복무하게 하여 기술분야의 전문성을 기를 수 있는 기회를 부여한다. 국방부는 최근 무인 전투체계를 적극 활용하는 전장상황 변화, 인구절벽으로 인한 병역자원 감소 등에 대비하여 첨단 과학기술 중심으로 군 구조를 개편하고, 이를 운용할 인력을 간부 중심으로 편성하는 병력구조 개편을 추진하고 있다. 이러한 군 구조 개편과 연계해 '기술집약 부사관'은 드론, 사이버, 위성 및 최신 무기체계 등 첨단 장비를 실제로 운용하고 정비해 나가면서 첨단 기술을 현장에서 배우고 익혀 전역 후 사회에 진출해서도 유사한 분야에서 역량을 발휘할 수 있도록 전문성과 적응력을 높여나갈 수 있을 것으로 기대하고 있다. '기술집약 부사관'은 내년부터 선발할 계획이며, 인력 운용 규모는 군 구조 및 병력구조 개편과 연계하여 중·장기적으로는 5만 명 내외로 확대해 나갈 예정이다. 아울러 '기술집약 부사관' 의무복무기간은 3년으로 하여 현역병과의 격차를 최소화함으로써 부사관 복무의 진입장벽을 낮추고, 청년들의 군 복무에 대한 부담도 줄여나간다는 계획이다. '기술집약 부사관'을 선택한 청년들에게 안정적 재산형성의 기회를 제공하기 위해 장려금 1200만 원 지급 및 '부사관 단기복무 지원금'(3년 만기 적금으로 월 최대 30만원 납입시 월 최대 30만원을 정부가 매칭 지원)을 신설할 예정이다. 추가로 전역 후 취업 준비를 지원할 수 있도록 '전역지원금' 신설도 검토한다.",
+ "source_license": "공공누리 제1유형(텍스트)",
+ "source_url": "https://www.korea.kr/news/policyNewsView.do?newsId=148978421",
+ "requested_format": "자동",
+ "start_params": {
+  "auto": null,
+  "voice": null,
+  "watermark": null,
+  "script_llm": null,
+  "target_sec": 35,
+  "title_font": null,
+  "script_mode": "rewrite",
+  "caption_font": null,
+  "script_format": null,
+  "subject_layer": null,
+  "visual_source": "video",
+  "compose_format": "recommend",
+  "hook_intensity": "medium",
+  "verbatim_split": "sentence",
+  "wide_image_fit": "cover",
+  "prompt_override": null,
+  "reading_suggest": false,
+  "template_inputs": null,
+  "captions_enabled": null,
+  "render_preset_id": null,
+  "use_source_media": true,
+  "caption_highlight": null,
+  "reuse_source_media": false,
+  "compose_format_requested": null
+ },
+ "target_sec": 35,
+ "collected_at": "2026-12-21 23:25:41",
+ "script": {
+  "id": "da90d364-c73b-4156-b6fc-a01b573a2d23",
+  "text_source_id": "999b617f-b321-4f4f-9cef-3b61706aee41",
+  "status": "draft",
+  "full_text": "군 복무를 통해 미래 설계를 돕는 방식이 도입되면서 청년들의 선택권이 달라져요. 국방부는 내년부터 현역병이나 기술집약 부사관 중 복무 방식을 선택하는 선택적 모병제를 시행합니다. 드론이나 사이버 등 첨단 기술을 배우고 전역 후 사회에서도 역량을 발휘하도록 설계했죠. 기술집약 부사관은 내년부터 선발하며 중장기적으로 5만 명 내외까지 확대할 예정입니다. 장려금 1200만 원 지급과 정부 매칭 지원금 등 재산 형성 기회도 제공합니다.",
+  "sections": [
+   {
+    "role": "hook",
+    "text": "군 복무를 통해 미래 설계를 돕는 방식이 도입되면서 청년들의 선택권이 달라져요.",
+    "estimated_sec": 7.9,
+    "ungrounded_numbers": [],
+    "ungrounded_facts": []
+   },
+   {
+    "role": "point",
+    "text": "국방부는 내년부터 현역병이나 기술집약 부사관 중 복무 방식을 선택하는 선택적 모병제를 시행합니다.",
+    "estimated_sec": 10.0,
+    "ungrounded_numbers": [],
+    "ungrounded_facts": []
+   },
+   {
+    "role": "point",
+    "text": "드론이나 사이버 등 첨단 기술을 배우고 전역 후 사회에서도 역량을 발휘하도록 설계했죠.",
+    "estimated_sec": 8.6,
+    "ungrounded_numbers": [],
+    "ungrounded_facts": []
+   },
+   {
+    "role": "stat",
+    "text": "기술집약 부사관은 내년부터 선발하며 중장기적으로 5만 명 내외까지 확대할 예정입니다.",
+    "estimated_sec": 8.9,
+    "ungrounded_numbers": [],
+    "ungrounded_facts": []
+   },
+   {
+    "role": "cta",
+    "text": "장려금 1200만 원 지급과 정부 매칭 지원금 등 재산 형성 기회도 제공합니다.",
+    "estimated_sec": 7.0,
+    "ungrounded_numbers": [],
+    "ungrounded_facts": []
+   }
+  ],
+  "estimated_duration_sec": 42.4,
+  "narration_sec": 33.857142857142854,
+  "narration_max_sec": 100.0,
+  "provider": "agent",
+  "error": null,
+  "translation": null,
+  "credit_quote": {
+   "credits": 7,
+   "max_credits": 9,
+   "ai_chars": 185
+  },
+  "start_translate": null
+ },
+ "applied_format": "auto"
+}

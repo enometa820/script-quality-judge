@@ -1,0 +1,43 @@
+{
+ "model": "claude-sonnet-5-5",
+ "run": 1,
+ "answer": {
+  "answers": [
+   {
+    "id": "C1",
+    "covered": false,
+    "quote": "",
+    "misleads": false,
+    "reason": "대본은 엄마에게 아직 말하지 못했다는 점을 언급하지 않으며, 그 주제를 말하지 않아 시청자가 틀린 결론을 내리게 하지는 않는다."
+   },
+   {
+    "id": "N4",
+    "covered": false,
+    "quote": "",
+    "misleads": false,
+    "reason": "대본에는 눈물이 핑 돌았다는 등 우산을 찾았을 때의 감정이 없다."
+   },
+   {
+    "id": "N3",
+    "covered": false,
+    "quote": "",
+    "misleads": false,
+    "reason": "대본은 열한 개의 우산이 있다는 데서 끝나 스티커로 우산을 찾은 결말이 없다."
+   },
+   {
+    "id": "N2",
+    "covered": false,
+    "quote": "",
+    "misleads": false,
+    "reason": "유실물 센터에 간 것과 노란 우산이 열한 개라는 것은 있지만, 고양이 스티커로 자기 우산을 찾았다는 핵심이 없다."
+   },
+   {
+    "id": "N1",
+    "covered": true,
+    "quote": "출근길 지하철에 우산을 두고 내렸어요. 엄마가 3년 전에 사 준 노란 우산인데요.",
+    "misleads": false,
+    "reason": "출근길 지하철에 엄마가 3년 전 사 준 노란 우산을 두고 내린 상황이 그대로 나온다."
+   }
+  ]
+ }
+}

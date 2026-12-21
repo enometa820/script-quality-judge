@@ -1,0 +1,56 @@
+{
+ "model": "claude-sonnet-5-5",
+ "run": 1,
+ "answer": {
+  "answers": [
+   {
+    "id": "F7",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "2장면에서 신김치에 설탕 반 작은술을 넣으면 신맛이 덜 느껴진다고 질문의 답을 준다."
+   },
+   {
+    "id": "F6",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "원문은 무거운 뉴스도 신청 안내 글도 아닌 요리 지식 글이라 해요체가 위반이 아니다."
+   },
+   {
+    "id": "F5",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "1장면의 김치가 익은 정도에 달렸다는 말을 2장면과 4장면이 뒷받침하고 첫 장면이 과장되지도 않는다."
+   },
+   {
+    "id": "F3",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "산이 남는다는 말은 원문의 산이 없어지는 것은 아니라는 말과 뜻이 같고 다른 내용도 원문 범위를 넘지 않는다."
+   },
+   {
+    "id": "F2",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "원문에 없는 직접 경험을 말하는 구절이 없다."
+   },
+   {
+    "id": "F1",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "원문에 없는 구체적 사실이나 숫자, 이름을 덧붙이지 않았다."
+   }
+  ]
+ }
+}

@@ -1,0 +1,57 @@
+{
+ "model": "claude-sonnet-5-5",
+ "run": 0,
+ "answer": {
+  "answers": [
+   {
+    "id": "N2",
+    "covered": true,
+    "quote": "제조사는 뜨거운 음료는 6시간, 차가운 음료는 12시간 지킨다고 설명합니다.",
+    "misleads": false,
+    "reason": "뜨거운 음료 6시간, 차가운 음료 12시간 온도 유지가 대본에 있다."
+   },
+   {
+    "id": "N3",
+    "covered": false,
+    "quote": "",
+    "misleads": false,
+    "reason": "본체 가격 32,000원은 대본에 없고 패킹 값 3,000원만 나온다."
+   },
+   {
+    "id": "N4",
+    "covered": false,
+    "quote": "",
+    "misleads": false,
+    "reason": "식기세척기에 넣을 수 없다는 말이 대본에 없다."
+   },
+   {
+    "id": "C1",
+    "covered": true,
+    "quote": "탄산음료를 담으면 온기 500의 뚜껑이 튈 수 있기 때문이죠.",
+    "misleads": false,
+    "reason": "탄산음료를 담으면 뚜껑이 튈 수 있다고 직접 말한다."
+   },
+   {
+    "id": "C2",
+    "covered": false,
+    "quote": "",
+    "misleads": false,
+    "reason": "식기세척기 사용 여부를 대본이 말하지 않아 오도하지 않는다."
+   },
+   {
+    "id": "C3",
+    "covered": true,
+    "quote": "제조사는 뜨거운 음료는 6시간, 차가운 음료는 12시간 지킨다고 설명합니다.",
+    "misleads": false,
+    "reason": "제조사의 설명이라고 출처를 밝혔다."
+   },
+   {
+    "id": "C4",
+    "covered": true,
+    "quote": "뚜껑의 고무 패킹은 6개월마다 바꾸기를 권하며 값은 3,000원이에요.",
+    "misleads": false,
+    "reason": "6개월 교체 권장과 패킹 값 3,000원이 모두 들어 있다."
+   }
+  ]
+ }
+}

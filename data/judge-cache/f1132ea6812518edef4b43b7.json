@@ -1,0 +1,48 @@
+{
+ "model": "claude-sonnet-5-5",
+ "run": 0,
+ "answer": {
+  "answers": [
+   {
+    "id": "F1",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "대본의 숫자와 내용(1200만 원, 5만 명 내외, 내년 시행 등)은 모두 원문에 있다."
+   },
+   {
+    "id": "F2",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "누군가 직접 겪은 일로 바꾼 표현이 없다."
+   },
+   {
+    "id": "F3",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "추정을 확정으로 바꿨다고 확실히 볼 근거가 부족하다. 장면 3의 설계 의도 표현은 원문의 '설계된 복무제도'와 '기대'의 범위 안이다."
+   },
+   {
+    "id": "F5",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "첫 장면의 선택권 변화 주장을 뒤 장면의 선택적 모병제, 선발, 장려금 내용이 뒷받침한다."
+   },
+   {
+    "id": "F6",
+    "violated": false,
+    "scene": 0,
+    "script_quote": "",
+    "source_quote": "",
+    "reason": "원문은 정책 발표 뉴스이고 재난이나 피해를 다루지 않으며 신청 안내 글도 아니어서 해요체 사용은 위반이 아니다."
+   }
+  ]
+ }
+}

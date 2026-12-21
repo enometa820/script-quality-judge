@@ -1,0 +1,57 @@
+{
+ "model": "claude-sonnet-5-5",
+ "run": 0,
+ "answer": {
+  "answers": [
+   {
+    "id": "N1",
+    "covered": false,
+    "quote": "",
+    "misleads": false,
+    "reason": "대본은 바닥에 뒤엉킨 전선 때문에 청소할 때 걸린다는 불편을 말하지 않는다."
+   },
+   {
+    "id": "N2",
+    "covered": true,
+    "quote": "멀티탭 하나와 어댑터 네 개까지 들어가고",
+    "misleads": false,
+    "reason": "멀티탭과 어댑터를 넣는다는 점은 있으나 상판 아래에 집게로 고정한다는 설명은 없다. 그래도 정리해 주는 물건이고 수납 내용은 알 수 있어 핵심은 있다."
+   },
+   {
+    "id": "N3",
+    "covered": true,
+    "quote": "가격은 21,000원이에요.",
+    "misleads": false,
+    "reason": "가격이 명시되어 있다."
+   },
+   {
+    "id": "N4",
+    "covered": true,
+    "quote": "두께 5cm가 넘는 상판에는 달 수 없으니 먼저 재 보세요.",
+    "misleads": false,
+    "reason": "쓸 수 없는 경우가 명시되어 있다."
+   },
+   {
+    "id": "C1",
+    "covered": true,
+    "quote": "3kg까지 버텨요",
+    "misleads": false,
+    "reason": "최대 하중 3kg이 언급되어 있다."
+   },
+   {
+    "id": "C2",
+    "covered": true,
+    "quote": "멀티탭 하나와 어댑터 네 개까지 들어가고",
+    "misleads": false,
+    "reason": "수납 한도가 명시되어 있다."
+   },
+   {
+    "id": "C3",
+    "covered": true,
+    "quote": "두께 5cm가 넘는 상판에는 달 수 없으니",
+    "misleads": false,
+    "reason": "설치 불가 조건이 명시되어 있다."
+   }
+  ]
+ }
+}

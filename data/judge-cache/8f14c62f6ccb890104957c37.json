@@ -1,0 +1,50 @@
+{
+ "model": "claude-sonnet-5-5",
+ "run": 0,
+ "answer": {
+  "answers": [
+   {
+    "id": "S1",
+    "needed": false,
+    "scene": 0,
+    "script_quote": "",
+    "advice": ""
+   },
+   {
+    "id": "S3",
+    "needed": false,
+    "scene": 0,
+    "script_quote": "",
+    "advice": ""
+   },
+   {
+    "id": "S4",
+    "needed": false,
+    "scene": 0,
+    "script_quote": "",
+    "advice": ""
+   },
+   {
+    "id": "S5",
+    "needed": false,
+    "scene": 0,
+    "script_quote": "",
+    "advice": ""
+   },
+   {
+    "id": "S6",
+    "needed": true,
+    "scene": 3,
+    "script_quote": "세종대왕이 집현전 학자들에게 발간을 명한 창제원리와 사용법 해설서입니다.",
+    "advice": "이 책이 무엇인지 알려 주는 이 장면을 맨 앞의 기록만 있고 전해지지 않았다는 말 앞이나 바로 뒤로 옮겨, 듣는 사람이 책이 무엇인지 안 뒤에 발견 이야기를 듣게 한다."
+   },
+   {
+    "id": "S7",
+    "needed": false,
+    "scene": 0,
+    "script_quote": "",
+    "advice": ""
+   }
+  ]
+ }
+}
