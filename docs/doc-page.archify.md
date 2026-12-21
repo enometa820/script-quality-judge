@@ -10,7 +10,7 @@
 @answer scope="쇼더스 대본 53개 · 기준 버전 7 · 2026-12-22"
 @meta locale=ko
 @source repo title="GitHub 저장소" url=https://github.com/enometa820/script-quality-judge
-@source log title="결정 기록 전체(D0 ~ D43)" url=https://github.com/enometa820/script-quality-judge/blob/main/docs/decision-log.md
+@source log title="결정 기록 전체(D0 ~ D44)" url=https://github.com/enometa820/script-quality-judge/blob/main/docs/decision-log.md
 @source sub title="제출 문서: 기준, 판정 방식, 검증" url=https://github.com/enometa820/script-quality-judge/blob/main/docs/submission.md
 
 ## 좋은 대본은 무엇인가 {#criteria}
@@ -28,9 +28,11 @@
 | 형식의 핵심 장면 | 형식이 정한 핵심 장면이 없습니다 |
 | 장르에 맞는 정보량 | 원문에 답이 있는 필수 정보가 대본에 없습니다 |
 
-@callout level=note title="판정에 쓰지 않는 것"
-| 재미, 길이, 조회수는 판정에 쓰지 않습니다. 재미와 구성은 개선 제안으로만 냅니다. |
-| 쇼더스 대본 23개를 읽어 보니 문제는 지어낸 말이 아니라 빠진 말이었습니다. 원문이 185자든 1,130자든 대본은 160자 안팎이었습니다. |
+왜 이 기준인지는 세 가지로 답합니다.
+
+- **대본을 읽고 정했습니다.** 쇼더스 대본 23개에 원문에 없는 숫자는 0개였습니다. 대신 원문이 185자든 1,130자든 대본은 160자 안팎이었고, 「왜」와 「무엇」이 빠졌습니다.
+- **근거가 있는 것만 뒀습니다.** 단정, 지어낸 체험, 과장된 첫 문장은 방송심의에 관한 규정, 추천·보증 심사지침, 신문윤리실천요강에 근거가 있습니다.
+- **근거를 못 찾은 것은 뺐습니다.** 재미를 재는 믿을 만한 기준은 찾지 못했습니다. 재미, 길이, 조회수는 판정에 쓰지 않고 개선 제안으로만 냅니다.
 
 ## 어떻게 판정하나 {#method}
 
@@ -88,7 +90,7 @@
 
 ## 결정은 어떻게 바뀌었나 {#decisions}
 
-뒤집은 결정 다섯 개입니다. 결정 43개 전체는 [결정 기록](source:log)에 시간순으로 있습니다.
+뒤집은 결정 다섯 개입니다. 결정 45개 전체는 [결정 기록](source:log)에 시간순으로 있습니다.
 
 | 처음 | 바꾼 뒤 | 이유 |
 | --- | --- | --- |
@@ -102,6 +104,7 @@
 
 @facts
 | 사용 시간 | 약 7시간 45분 (권장 8시간) |
+| 먼저 쓰기로 한 곳 | 기준과 검증. 기능은 늘리지 않았습니다 |
 | 가장 많이 쓴 곳 | 계획에 없던 재측정 |
 | 만들지 않은 것 | 대본 다시 쓰기, 가중 점수 |
 

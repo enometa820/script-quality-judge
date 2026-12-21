@@ -1,21 +1,21 @@
 {
   "schemaVersion": 1,
-  "receiptId": "3757691f-eab4-4aff-8fe6-fdc5eb68b029",
+  "receiptId": "688b2878-1bee-4919-8fe1-8b2693c86d3d",
   "status": "current",
   "command": "deliver",
   "type": "explainer",
   "input": "/Volumes/External/projects/script-quality-judge/docs/doc-page.archify.md",
   "output": "/Volumes/External/projects/script-quality-judge/docs/doc-page.html",
   "specification": {
-    "sha256": "7e59667f525d248ebcedb2dccfbe3fb12f072b91b9b35b8390341f2202fa7bc3",
-    "bytes": 7739
+    "sha256": "572cbb4510d4cb3e81d3148a62820feaee70ca82d6910191e36a1e675c753448",
+    "bytes": 8159
   },
   "artifact": {
-    "sha256": "289ff5900357fa91983802c7ff056bc659afbd487d69c80364aaedd5477ba4c4",
-    "bytes": 672996
+    "sha256": "bf322fb55b75583f97862deeb131481b5f42cf8e85bde16e5cd16d818b905b71",
+    "bytes": 675220
   },
   "explainer": {
-    "preparedSha256": "436af1dbb2cf7b0850600145a94326a5585734abf4d557ae512676dc7927f24c",
+    "preparedSha256": "983481a61da6265fc800f65f56f40ad6187039f093edf0f7a1f621779c746756",
     "dependencies": [
       {
         "kind": "diagram-spec",
